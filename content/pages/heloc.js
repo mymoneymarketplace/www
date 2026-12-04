@@ -1,0 +1,115 @@
+module.exports = {
+    path: '/heloc/',
+    type: 'article',
+    title: 'HELOC Guide for 2027: How Home Equity Lines Work',
+    metaDesc: 'How a HELOC works in 2027: draw and repayment periods, CLTV limits, what lenders check, true costs, and how to compare HELOC offers before you apply.',
+    kicker: 'HELOCs & Home Equity',
+    h1: 'HELOC Guide for 2027: How a Home Equity Line of Credit Works',
+    dek: 'A plain-English guide to borrowing against your home: how the line is sized, what lenders check, what it really costs, and when a HELOC is the wrong tool.',
+    crumbs: [['Resources', '/resources/'], ['HELOC Guide', null]],
+    published: '2026-12-04',
+    modified: '2026-12-04',
+    body: `
+<div class="toc"><strong>In this guide</strong><ol>
+<li><a href="#what">What a HELOC is</a></li>
+<li><a href="#sizing">How lenders size your line</a></li>
+<li><a href="#qualify">What lenders check</a></li>
+<li><a href="#costs">Rates and costs</a></li>
+<li><a href="#phases">Draw and repayment periods</a></li>
+<li><a href="#compare">HELOC vs. other options</a></li>
+<li><a href="#business">Using home equity for a business</a></li>
+<li><a href="#2027">Planning for 2027</a></li>
+</ol></div>
+
+<h2 id="what">What a HELOC is</h2>
+<p>A home equity line of credit (HELOC) is a revolving credit line secured by your home. The lender approves a maximum line, and you draw what you need, when you need it, during a set <strong>draw period</strong>. You pay interest only on the balance you have actually drawn, not on the full line.</p>
+<p>Because the line is secured by your property, HELOCs usually carry lower rates than unsecured credit such as credit cards or personal loans. The trade-off is the collateral: if you cannot repay, the lender can foreclose. That single fact should shape how much you borrow and what you use the money for.</p>
+<p>Most HELOCs sit in <strong>second position</strong> behind your existing first mortgage, which means you keep your current mortgage and its rate. That is the main reason homeowners with a low first-mortgage rate often look at a HELOC instead of refinancing.</p>
+
+<h2 id="sizing">How lenders size your line</h2>
+<p>Lenders size a HELOC with the <strong>combined loan-to-value ratio (CLTV)</strong>: everything secured by the home, divided by the home&rsquo;s value. The lender sets a maximum CLTV, and your line is whatever room is left under that cap after your existing mortgage.</p>
+<div class="callout"><p><strong>Formula:</strong> Maximum line = (Home value &times; maximum CLTV) &minus; existing mortgage balance(s)</p>
+<p><strong>Example:</strong> A $500,000 home with a $250,000 mortgage and an 80% CLTV cap: $500,000 &times; 0.80 = $400,000, minus $250,000 = a maximum line of about <strong>$150,000</strong>. At an 85% cap, the same home supports about $175,000.</p></div>
+<p>Many lenders cap CLTV somewhere between 80% and 90% for an owner-occupied primary residence. Caps are usually lower for second homes and investment properties, and some lenders do not offer HELOCs on investment properties at all. The appraised value the lender uses, not the value you have in mind, sets the ceiling, so treat online value estimates as a starting point.</p>
+<p>Run your own numbers with our <a href="/calculators/heloc/">HELOC borrowing calculator</a>.</p>
+
+{{CTA:heloc:after-sizing}}
+
+<h2 id="qualify">What lenders check</h2>
+<p>HELOC underwriting looks at the property and the borrower. Exact thresholds vary by lender and change over time, so treat these as the factors to prepare rather than fixed cut-offs. We cover each one in more depth in <a href="/heloc/requirements/">HELOC qualification requirements</a>.</p>
+<ul>
+<li><strong>Equity and CLTV.</strong> You need enough equity that the new line fits under the lender&rsquo;s CLTV cap.</li>
+<li><strong>Credit history.</strong> Higher scores generally unlock higher CLTV limits and lower rate margins. Recent late payments, especially on a mortgage, weigh heavily.</li>
+<li><strong>Debt-to-income ratio (DTI).</strong> Lenders compare your monthly debt payments, including an assumed payment on the new line, with your verified income.</li>
+<li><strong>Income documentation.</strong> Expect pay stubs and W-2s, or tax returns if you are self-employed. Some lenders offer alternative documentation programs, usually with tighter limits or higher pricing.</li>
+<li><strong>Property type and occupancy.</strong> Single-family primary residences are the easiest to finance; condos, multi-unit homes, rural properties and investment properties can face extra rules.</li>
+<li><strong>Title and existing liens.</strong> The lender confirms that the title is clear apart from your first mortgage.</li>
+</ul>
+
+<h2 id="costs">Rates and costs</h2>
+<p>Most HELOCs carry a <strong>variable rate</strong> made up of an index plus a margin. The index is commonly the prime rate, which tends to move when the Federal Reserve changes its policy rate. The margin is set at approval, based on your credit, CLTV and the lender&rsquo;s pricing, and normally stays fixed for the life of the line. When the index moves, your rate and payment move with it.</p>
+<p>When you compare offers, look beyond the headline rate:</p>
+<div class="table-wrap"><table>
+<tr><th>Cost item</th><th>What to ask</th></tr>
+<tr><td>Introductory rate</td><td>How long it lasts and what the rate becomes afterwards (index + margin)</td></tr>
+<tr><td>Margin</td><td>The fixed amount added to the index. It drives your long-run cost more than any teaser rate does.</td></tr>
+<tr><td>Rate caps</td><td>The lifetime maximum rate, and whether there are periodic caps</td></tr>
+<tr><td>Closing costs</td><td>Appraisal, title, recording and origination fees, and whether the lender pays any of them</td></tr>
+<tr><td>Ongoing fees</td><td>Annual fees, inactivity fees, minimum-draw requirements</td></tr>
+<tr><td>Early-closure fee</td><td>Some lenders charge a fee if you close the line within the first few years, often to recapture closing costs they paid</td></tr>
+<tr><td>Fixed-rate option</td><td>Whether you can lock part of the balance at a fixed rate, and what that costs</td></tr>
+</table></div>
+<p>Interest on home equity debt is generally tax-deductible only when the money is used to buy, build or substantially improve the home that secures the loan, and only within IRS limits. Using a HELOC for other purposes, such as debt consolidation or a business, usually does not create a mortgage-interest deduction. Confirm your situation with a tax professional.</p>
+
+<h2 id="phases">Draw and repayment periods</h2>
+<p>A HELOC has two phases. During the <strong>draw period</strong>, often around 10 years, you can borrow, repay and borrow again, and many lenders require only interest payments. During the <strong>repayment period</strong>, often 10 to 20 years, you can no longer draw, and the balance is amortized, so you pay principal plus interest.</p>
+<div class="callout warn"><p><strong>Plan for payment shock.</strong> Moving from interest-only to fully amortizing payments can raise the monthly payment sharply, even if rates are unchanged. If you carry a large balance late in the draw period, model the repayment-period payment before it arrives.</p></div>
+<p>Federal rules give you a three-business-day right to cancel (rescind) a HELOC secured by your principal residence after closing. The lender must give you the details in writing.</p>
+
+<h2 id="compare">HELOC vs. other ways to tap equity</h2>
+<div class="table-wrap"><table>
+<tr><th></th><th>HELOC</th><th>Home equity loan</th><th>Cash-out refinance</th></tr>
+<tr><td>How you receive funds</td><td>Revolving line, draw as needed</td><td>Lump sum</td><td>Lump sum</td></tr>
+<tr><td>Rate type</td><td>Usually variable</td><td>Usually fixed</td><td>Fixed or adjustable</td></tr>
+<tr><td>Effect on first mortgage</td><td>Kept as is</td><td>Kept as is</td><td>Replaced with a new, larger mortgage</td></tr>
+<tr><td>Best fit</td><td>Costs spread over time or uncertain in size</td><td>One known expense, payment certainty</td><td>When the new first-mortgage rate is acceptable for the whole balance</td></tr>
+</table></div>
+<p>For a deeper comparison, read <a href="/heloc/heloc-vs-cash-out-refinance/">HELOC vs. cash-out refinance</a>.</p>
+
+<h2 id="business">Using home equity for a business</h2>
+<p>Some business owners use a HELOC to fund working capital, equipment or a business purchase because the rate can be lower than unsecured business credit. It can work, but understand the trade-offs first:</p>
+<ul>
+<li><strong>Your home becomes business collateral.</strong> If the business struggles, the risk lands on your house.</li>
+<li><strong>Underwriting is personal.</strong> The lender qualifies you on your personal income and credit, not the business&rsquo;s cash flow.</li>
+<li><strong>Some lenders restrict business use</strong> or treat it differently. Disclose the purpose honestly.</li>
+<li><strong>Interest is usually not deductible as mortgage interest</strong> when the money funds a business. Business-interest treatment may apply instead; ask a tax professional how to trace and document the use of funds.</li>
+</ul>
+<p>Compare the HELOC against business financing that does not put your home on the line, such as an <a href="/line-of-credit/">unsecured business line of credit</a>, <a href="/equipment-financing/">equipment financing</a> secured by the equipment itself, or an <a href="/sba-loans/">SBA loan</a>.</p>
+
+<h2 id="2027">Planning a HELOC in 2027</h2>
+<p>We do not forecast where HELOC rates will be in 2027; nobody can know that with confidence. What you can control is how resilient your plan is to rate changes:</p>
+<ol>
+<li><strong>Stress-test the payment.</strong> Work out your payment if the rate were 2 to 3 percentage points higher than your starting rate, and during the repayment period.</li>
+<li><strong>Compare margins, not teaser rates.</strong> The margin follows you for the life of the line.</li>
+<li><strong>Borrow for a purpose, not a limit.</strong> An approved line is not a target. Draw only what the project needs.</li>
+<li><strong>Get at least two or three quotes.</strong> Pricing, CLTV caps and fees vary meaningfully between lenders.</li>
+<li><strong>Read the fee schedule</strong> for annual, inactivity and early-closure fees before you sign.</li>
+</ol>
+
+{{CTA:heloc:end}}
+`,
+    faqs: [
+        { q: 'How much can I borrow with a HELOC?', a: 'Lenders typically take your home value, multiply it by their maximum combined loan-to-value ratio (often 80% to 90% for a primary residence), and subtract your existing mortgage balance. A $500,000 home with a $250,000 mortgage and an 80% cap supports a line of about $150,000. Use the <a href="/calculators/heloc/">HELOC calculator</a> to estimate yours.' },
+        { q: 'Is HELOC interest fixed or variable?', a: 'Most HELOCs have a variable rate equal to an index, commonly the prime rate, plus a margin set at approval. Some lenders let you lock all or part of your balance at a fixed rate, sometimes for a fee.' },
+        { q: 'Does a HELOC replace my current mortgage?', a: 'No. A HELOC is usually a second lien that sits behind your existing first mortgage, so your current mortgage rate and terms stay the same. A cash-out refinance, by contrast, replaces your first mortgage.' },
+        { q: 'What happens when the HELOC draw period ends?', a: 'You can no longer draw new funds, and the remaining balance is usually repaid over the repayment period with principal and interest payments. That can raise the monthly payment significantly compared with interest-only payments during the draw period.' },
+        { q: 'Is HELOC interest tax-deductible?', a: 'Generally only when the funds are used to buy, build or substantially improve the home that secures the line, and within IRS limits. Money used for other purposes usually does not qualify for the mortgage-interest deduction. Consult a tax professional about your situation.' },
+        { q: 'Can I use a HELOC to fund my business?', a: 'Often yes, but your home becomes the collateral for a business risk, the lender qualifies you on personal income and credit, and some lenders restrict business use. Compare it against business financing that does not require your home as collateral.' },
+    ],
+    related: [
+        { href: '/heloc/requirements/', title: 'HELOC qualification requirements', desc: 'Equity, credit, DTI and documents lenders review.' },
+        { href: '/heloc/heloc-vs-cash-out-refinance/', title: 'HELOC vs. cash-out refinance', desc: 'Which way of tapping equity fits your situation.' },
+        { href: '/calculators/heloc/', title: 'HELOC borrowing calculator', desc: 'Estimate your maximum line and draw-period payment.' },
+        { href: '/real-estate-financing/', title: 'Real estate investor financing', desc: 'DSCR, fix-and-flip, bridge and construction loans.' },
+    ],
+};

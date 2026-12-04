@@ -16,6 +16,27 @@ Two ideas run through everything: **fix at the source, never patch generated HTM
 and **the audit is the backstop, not the method** — author correctly and the gates
 stay quiet.
 
+
+## December 2026 recovery release: read first
+
+Google visibility fell more than 99% on 2026-08-18. The 2026-12-04 release removed the 212
+`/business-loans/<city>-<st>/` doorway pages, disabled `generate-city-pages.js`, held 15
+undeployed SBA state pages, added `/resources/`, `/heloc/`, `/real-estate-financing/` and
+`/calculators/`, and introduced affiliated-brand routing (National HELOC, Lendmate Capital,
+FundRock Capital). Before any page work, read `SEO_RECOVERY_REPORT.md`,
+`SEO_CONTENT_STRATEGY.md` and `SEO_URL_INVENTORY.csv`. These override older rules below where
+they conflict:
+- **No city/state/location page generation**, ever. Rule 5's batch workflow does not apply to
+  location pages.
+- **Rule 8 (indexer) is suspended:** do not submit ordinary pages to the Google Indexing API
+  (it is documented only for JobPosting/BroadcastEvent). Use the sitemap.
+- **New hand-authored pages** go through `scripts/build-editorial.js` (content in
+  `content/pages/*.js`, shared `/assets/site.css` + `/assets/site.js`). Its CTA tokens add the
+  affiliation disclosure, `rel="nofollow sponsored"`, UTMs and Clarity click tracking.
+- **Navigation:** primary nav is Credit Cards / Business Loans / HELOC / Real Estate /
+  Resources; `scripts/update-nav.py` applies it to pages and generators.
+- **Disclosure:** the three brands are affiliated companies. Never describe them as independent.
+
 ## Source of truth hierarchy
 
 1. **The repo** (code, configs, data files, `docs/`, git log) — always wins.
@@ -201,7 +222,7 @@ Full detail lives in two reference files — read them before doing the correspo
 
 - **`references/generators.md`** — every page generator: what it emits, its config
   schema, how to invoke it, and its quirks. Read before generating or editing any page
-  template. Generators at repo root: `generate-city-pages.js`, `generate-hub-pages.js`,
+  template. Generators at repo root: `generate-city-pages.js` (RETIRED, exits 1), `generate-hub-pages.js`,
   `generate-profession-pages.js`, `generate-sba-pages.js` (flagship SBA-scenario). In
   `scripts/`: `generate-industry-page.js`, `generate-state-industry-page.js` (the two
   audited generators).

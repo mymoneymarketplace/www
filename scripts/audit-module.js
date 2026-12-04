@@ -35,7 +35,7 @@ const PRE_PUBLISH_CHECKS = [
 // Hosts whose outbound links are monetized/affiliate and MUST carry
 // rel="nofollow sponsored" (see checkAffiliateRel). Keep in sync with the
 // generators' CTA templates and the monetization rule in the skill.
-const AFFILIATE_HOSTS = ['lendmatecapital.com', 'cardratings.com'];
+const AFFILIATE_HOSTS = ['lendmatecapital.com', 'cardratings.com', 'nationalheloc.com', 'fundrockcapital.com'];
 
 const INDUSTRY_TERMS = {
     'restaurants':        ['restaurant',  'dining',     'chef',         'menu pricing'],
@@ -292,6 +292,8 @@ function checkInternalLinkValidity(html, { urlPath, urlSet }) {
 
         if (seen.has(bare)) continue;
         seen.add(bare);
+        // Static assets (/assets/site.css, images, etc.) are files, not pages.
+        if (/\.(css|js|png|jpe?g|svg|webp|ico|xml|txt|pdf)$/i.test(bare)) continue;
         if (!urlSet.has(bare)) findings.push({ check: 'internal-link-validity', page: urlPath, severity: 'HIGH', finding: `Dead internal link: "${bare}"`, fix: 'Fix the link target or remove' });
     }
     return findings;

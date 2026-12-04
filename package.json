@@ -2,7 +2,7 @@
   "name": "mmm-site",
   "version": "1.0.0",
   "description": "",
-  "main": "generate-city-pages.js",
+  "main": "scripts/build-sitemap.js",
   "directories": {
     "doc": "docs"
   },

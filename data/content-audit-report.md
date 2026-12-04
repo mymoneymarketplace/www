@@ -1,24 +1,24 @@
 # Content Audit Report
 
-_Generated: 2026-07-15T21:58:27.985Z · Duration: 2.4s · Pages scanned: 343_
+_Generated: 2026-12-04T17:43:56.774Z · Duration: 0.8s · Pages scanned: 139_
 
 ## Summary
 
 | Metric | Count |
 | --- | ---: |
-| Pages scanned | 343 |
-| Pages with at least one issue | 48 |
-| Total issues | 80 |
+| Pages scanned | 139 |
+| Pages with at least one issue | 39 |
+| Total issues | 71 |
 | CRITICAL | 1 |
 | HIGH | 4 |
-| MEDIUM | 59 |
-| LOW | 16 |
+| MEDIUM | 51 |
+| LOW | 15 |
 
 ### Issues per check
 
 | Check | Issue count |
 | --- | ---: |
-| structural | 29 |
+| structural | 20 |
 | cross-page-leakage | 37 |
 | data-traceability | 9 |
 | cta-correctness | 5 |
@@ -104,49 +104,33 @@ _Generated: 2026-07-15T21:58:27.985Z · Duration: 2.4s · Pages scanned: 343_
 
 ## Check: structural
 
-29 issues.
+20 issues.
 
-- **[MEDIUM]** `/` — Low word count: 379 words (<800)
+- **[MEDIUM]** `/` — Low word count: 449 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/business-loans/bridgeport-ct` — Low word count: 792 words (<800)
+- **[MEDIUM]** `/calculators` — Low word count: 264 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/business-loans/chesapeake-va` — Low word count: 781 words (<800)
+- **[MEDIUM]** `/calculators/dscr` — Low word count: 652 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/business-loans/lincoln-ne` — Low word count: 797 words (<800)
+- **[MEDIUM]** `/calculators/heloc` — Low word count: 683 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/business-loans/little-rock-ar` — Low word count: 787 words (<800)
+- **[MEDIUM]** `/contact` — Low word count: 425 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/business-loans/mesa-az` — Low word count: 798 words (<800)
+- **[MEDIUM]** `/equipment-financing` — Low word count: 573 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/business-loans/miami-fl` — Low word count: 779 words (<800)
+- **[MEDIUM]** `/line-of-credit` — Low word count: 588 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/business-loans/orlando-fl` — Low word count: 790 words (<800)
+- **[MEDIUM]** `/personal-loans/bad-credit` — Low word count: 706 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/business-loans/pittsburgh-pa` — Low word count: 798 words (<800)
+- **[MEDIUM]** `/personal-loans/debt-consolidation` — Low word count: 691 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/business-loans/raleigh-nc` — Low word count: 780 words (<800)
+- **[MEDIUM]** `/personal-loans/home-improvement` — Low word count: 628 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/business-loans/richmond-va` — Low word count: 795 words (<800)
+- **[MEDIUM]** `/personal-loans/medical` — Low word count: 586 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/business-loans/surprise-az` — Low word count: 798 words (<800)
+- **[MEDIUM]** `/personal-loans/same-day` — Low word count: 567 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/contact` — Low word count: 409 words (<800)
-  - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/disclosures` — Low word count: 775 words (<800)
-  - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/equipment-financing` — Low word count: 557 words (<800)
-  - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/line-of-credit` — Low word count: 572 words (<800)
-  - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/personal-loans/bad-credit` — Low word count: 690 words (<800)
-  - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/personal-loans/debt-consolidation` — Low word count: 675 words (<800)
-  - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/personal-loans/home-improvement` — Low word count: 612 words (<800)
-  - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/personal-loans/medical` — Low word count: 570 words (<800)
-  - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/personal-loans/same-day` — Low word count: 551 words (<800)
+- **[MEDIUM]** `/resources` — Low word count: 663 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
 - **[MEDIUM]** `/sba-loans/bad-credit` — Missing non-origination disclosure on SBA page
   - _Fix:_ Add "MMM does not originate SBA loans..." text somewhere on the page
@@ -158,10 +142,8 @@ _Generated: 2026-07-15T21:58:27.985Z · Duration: 2.4s · Pages scanned: 343_
   - _Fix:_ Add "MMM does not originate SBA loans..." text somewhere on the page
 - **[MEDIUM]** `/sba-loans/startups` — Missing non-origination disclosure on SBA page
   - _Fix:_ Add "MMM does not originate SBA loans..." text somewhere on the page
-- **[MEDIUM]** `/working-capital` — Low word count: 576 words (<800)
+- **[MEDIUM]** `/working-capital` — Low word count: 592 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[LOW]** `/business-loans` — 3 empty or "#" anchor(s) present (excluding quiz-result placeholder)
-  - _Fix:_ Replace with real URLs or remove
 - **[LOW]** `/sba-loans` — 4 empty or "#" anchor(s) present (excluding quiz-result placeholder)
   - _Fix:_ Replace with real URLs or remove
 
@@ -212,31 +194,31 @@ Top 25 issues to fix first (by severity):
 3. **[HIGH]** `/sba-loans/cpas` _(cross-page-leakage)_ — Industry term "book of business" (from /insurance-agencies/) in program-card text: "Right for: rarely used; CPA firm capital is almost entirely intangible (book of business, staff, technology subscription..."
 4. **[HIGH]** `/sba-loans/pet-care` _(cross-page-leakage)_ — Industry term "veterinary" (from /veterinarians/) in <h3>: "Distinct from veterinary medicine"
 5. **[HIGH]** `/sba-loans/pet-care` _(cross-page-leakage)_ — Industry term "daycare" (from /child-care/) in program-card text: "Right for: facility buildouts for boarding and daycare, acquisitions, multi-location expansion...."
-6. **[MEDIUM]** `/business-loans/bridgeport-ct` _(structural)_ — Low word count: 792 words (<800)
-7. **[MEDIUM]** `/business-loans/chesapeake-va` _(structural)_ — Low word count: 781 words (<800)
-8. **[MEDIUM]** `/business-loans/lincoln-ne` _(structural)_ — Low word count: 797 words (<800)
-9. **[MEDIUM]** `/business-loans/little-rock-ar` _(structural)_ — Low word count: 787 words (<800)
-10. **[MEDIUM]** `/business-loans/mesa-az` _(structural)_ — Low word count: 798 words (<800)
-11. **[MEDIUM]** `/business-loans/miami-fl` _(structural)_ — Low word count: 779 words (<800)
-12. **[MEDIUM]** `/business-loans/orlando-fl` _(structural)_ — Low word count: 790 words (<800)
-13. **[MEDIUM]** `/business-loans/pittsburgh-pa` _(structural)_ — Low word count: 798 words (<800)
-14. **[MEDIUM]** `/business-loans/raleigh-nc` _(structural)_ — Low word count: 780 words (<800)
-15. **[MEDIUM]** `/business-loans/richmond-va` _(structural)_ — Low word count: 795 words (<800)
-16. **[MEDIUM]** `/business-loans/surprise-az` _(structural)_ — Low word count: 798 words (<800)
-17. **[MEDIUM]** `/contact` _(structural)_ — Low word count: 409 words (<800)
-18. **[MEDIUM]** `/disclosures` _(structural)_ — Low word count: 775 words (<800)
-19. **[MEDIUM]** `/equipment-financing` _(structural)_ — Low word count: 557 words (<800)
-20. **[MEDIUM]** `/` _(structural)_ — Low word count: 379 words (<800)
-21. **[MEDIUM]** `/line-of-credit` _(structural)_ — Low word count: 572 words (<800)
-22. **[MEDIUM]** `/personal-loans/bad-credit` _(structural)_ — Low word count: 690 words (<800)
-23. **[MEDIUM]** `/personal-loans/debt-consolidation` _(structural)_ — Low word count: 675 words (<800)
-24. **[MEDIUM]** `/personal-loans/home-improvement` _(structural)_ — Low word count: 612 words (<800)
-25. **[MEDIUM]** `/personal-loans/medical` _(structural)_ — Low word count: 570 words (<800)
+6. **[MEDIUM]** `/calculators/dscr` _(structural)_ — Low word count: 652 words (<800)
+7. **[MEDIUM]** `/calculators/heloc` _(structural)_ — Low word count: 683 words (<800)
+8. **[MEDIUM]** `/calculators` _(structural)_ — Low word count: 264 words (<800)
+9. **[MEDIUM]** `/contact` _(structural)_ — Low word count: 425 words (<800)
+10. **[MEDIUM]** `/equipment-financing` _(structural)_ — Low word count: 573 words (<800)
+11. **[MEDIUM]** `/` _(structural)_ — Low word count: 449 words (<800)
+12. **[MEDIUM]** `/line-of-credit` _(structural)_ — Low word count: 588 words (<800)
+13. **[MEDIUM]** `/personal-loans/bad-credit` _(structural)_ — Low word count: 706 words (<800)
+14. **[MEDIUM]** `/personal-loans/debt-consolidation` _(structural)_ — Low word count: 691 words (<800)
+15. **[MEDIUM]** `/personal-loans/home-improvement` _(structural)_ — Low word count: 628 words (<800)
+16. **[MEDIUM]** `/personal-loans/medical` _(structural)_ — Low word count: 586 words (<800)
+17. **[MEDIUM]** `/personal-loans/same-day` _(structural)_ — Low word count: 567 words (<800)
+18. **[MEDIUM]** `/resources` _(structural)_ — Low word count: 663 words (<800)
+19. **[MEDIUM]** `/sba-loans/accounting` _(cross-page-leakage)_ — Industry term "cpa firm" (from /cpas/) appears in body prose (outside links and headings)
+20. **[MEDIUM]** `/sba-loans/auto-body` _(cross-page-leakage)_ — Industry term "auto repair" (from /auto-repair/) appears in body prose (outside links and headings)
+21. **[MEDIUM]** `/sba-loans/auto-body` _(cross-page-leakage)_ — Industry term "mechanical repair" (from /auto-repair/) appears in body prose (outside links and headings)
+22. **[MEDIUM]** `/sba-loans/auto-repair` _(cross-page-leakage)_ — Industry term "sba franchise directory" (from /franchise/) appears in body prose (outside links and headings)
+23. **[MEDIUM]** `/sba-loans/auto-repair/texas` _(cross-page-leakage)_ — Industry term "restaurant" (from /restaurants/) appears in body prose (outside links and headings)
+24. **[MEDIUM]** `/sba-loans/bad-credit` _(structural)_ — Missing non-origination disclosure on SBA page
+25. **[MEDIUM]** `/sba-loans/beauty-salons` _(cross-page-leakage)_ — Industry term "medspa" (from /personal-care/) appears in body prose (outside links and headings)
 
 ## Observations
 
-- Issue distribution: structural: 29, cross-page-leakage: 37, data-traceability: 9, cta-correctness: 5
-- 48 of 343 pages (14.0%) flagged at least one issue.
+- Issue distribution: structural: 20, cross-page-leakage: 37, data-traceability: 9, cta-correctness: 5
+- 39 of 139 pages (28.1%) flagged at least one issue.
 - Pages with the most issues:
   - `/sba-loans/pet-care`: 6 issues
   - `/sba-loans/auto-body`: 4 issues

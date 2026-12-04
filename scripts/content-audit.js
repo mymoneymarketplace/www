@@ -27,14 +27,14 @@ const REPORT_PATH = path.join(ROOT, 'data', 'content-audit-report.md');
 const BASELINE_PATH = path.join(ROOT, 'data', 'audit-baseline.json');
 
 function findPages() {
-    const skipDirs = new Set(['node_modules', 'data', 'scripts', '.git', 'worker', 'guides']);
+    const skipDirs = new Set(['node_modules', 'data', 'scripts', '.git', 'worker', 'guides', 'content', 'assets', '.claude']);
     const pages = [];
     (function walk(dir) {
         let entries;
         try { entries = fs.readdirSync(dir, { withFileTypes: true }); } catch (e) { return; }
         for (const entry of entries) {
             if (entry.isDirectory()) { if (skipDirs.has(entry.name)) continue; walk(path.join(dir, entry.name)); }
-            else if (entry.isFile() && entry.name.endsWith('.html')) pages.push(path.join(dir, entry.name));
+            else if (entry.isFile() && entry.name.endsWith('.html') && entry.name !== '404.html') pages.push(path.join(dir, entry.name));
         }
     })(ROOT);
     return pages.sort();

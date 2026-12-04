@@ -147,7 +147,6 @@ function main() {
         targets = [
             'scripts/generate-industry-page.js',
             'scripts/generate-state-industry-page.js',
-            'generate-city-pages.js',
             'generate-profession-pages.js',
             'generate-hub-pages.js',
         ].map(p => path.join(ROOT, p)).filter(fs.existsSync);

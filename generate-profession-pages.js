@@ -281,9 +281,10 @@ ${JSON.stringify(schema, null, 4)}
         <a href="/" class="header-logo"><img src="${LOGO}" alt="My Money Marketplace" width="180" height="32"></a>
         <nav class="header-nav">
             <a href="/credit-cards/" class="header-link">Credit Cards</a>
-            <a href="/personal-loans/" class="header-link">Personal Loans</a>
             <a href="/business-loans/" class="header-link">Business Loans</a>
-            <a href="/savings/" class="header-link">Savings</a>
+            <a href="/heloc/" class="header-link">HELOC</a>
+            <a href="/real-estate-financing/" class="header-link">Real Estate</a>
+            <a href="/resources/" class="header-link">Resources</a>
             <a href="/business-loans/" class="header-cta">Compare Rates</a>
             <button class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
         </nav>
@@ -338,11 +339,12 @@ ${JSON.stringify(schema, null, 4)}
     <div class="container">
         <div class="footer-grid">
             <div class="footer-col"><h4>Products</h4><a href="/personal-loans/">Personal Loans</a><a href="/business-loans/">Business Loans</a><a href="/sba-loans/">SBA Loans</a><a href="/credit-cards/">Credit Cards</a><a href="/savings/">Savings</a></div>
-            <div class="footer-col"><h4>About</h4><p>My Money Marketplace helps consumers and small business owners compare financial products and get matched with lenders. We may receive compensation from partners when you click links on our site. We do not provide financial, legal, or tax advice.</p></div>
+            <div class="footer-col"><h4>About</h4><p>My Money Marketplace helps consumers and small business owners compare financial products and get matched with lenders. We have affiliated business relationships with Lendmate Capital, National HELOC and FundRock Capital, and we may receive compensation when you click links to partner products (<a href="/disclosures/">disclosures</a>). We do not provide financial, legal, or tax advice.</p></div>
         </div>
     </div>
     <div class="footer-bottom"><div class="container">&copy; 2026 My Money Marketplace. All rights reserved.</div></div>
 </footer>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
 `;

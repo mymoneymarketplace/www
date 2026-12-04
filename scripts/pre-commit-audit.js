@@ -36,7 +36,7 @@ function stagedHtmlFiles() {
     return raw
         .split(/\r?\n/)
         .map(s => s.trim())
-        .filter(s => s.endsWith('.html'))
+        .filter(s => s.endsWith('.html') && s !== '404.html') // 404 page: noindex, intentionally no canonical
         .map(rel => path.join(ROOT, rel))
         .filter(abs => fs.existsSync(abs));
 }

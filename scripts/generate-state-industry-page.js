@@ -2531,6 +2531,8 @@ function withTrailingSlash(href) {
 }
 
 function renderCityLinks(cityLinks, stateName) {
+    // 2026-12-04 SEO recovery: business-loan city pages were retired; never emit city links.
+    return '';
     if (!cityLinks || cityLinks.length === 0) return '';
     const items = cityLinks.map(c => `<a class="city-link" href="${withTrailingSlash(c.href)}">${esc(c.name)}</a>`).join('');
     return `
@@ -2817,9 +2819,10 @@ function renderPage(naicsCode, stateAbbr) {
         <a href="/" class="header-logo"><img src="https://assets.cdn.filesafe.space/ViERfxWPyzGokVuzinGu/media/69ded38080b446d0fb84f50e.png" alt="My Money Marketplace" width="180" height="32"></a>
         <nav class="header-nav">
             <a href="/credit-cards/" class="header-link">Credit Cards</a>
-            <a href="/personal-loans/" class="header-link">Personal Loans</a>
             <a href="/business-loans/" class="header-link">Business Loans</a>
-            <a href="/savings/" class="header-link">Savings</a>
+            <a href="/heloc/" class="header-link">HELOC</a>
+            <a href="/real-estate-financing/" class="header-link">Real Estate</a>
+            <a href="/resources/" class="header-link">Resources</a>
             <button class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
         </nav>
     </div>
@@ -2907,7 +2910,7 @@ ${shortMechanics}
     <div class="container">
         <div class="footer-grid">
             <div class="footer-col"><h4>Products</h4><a href="/personal-loans/">Personal Loans</a><a href="/business-loans/">Business Loans</a><a href="/sba-loans/">SBA Loans</a><a href="/credit-cards/">Credit Cards</a><a href="/savings/">Savings</a></div>
-            <div class="footer-col"><h4>About</h4><p>My Money Marketplace helps consumers and small business owners compare financial products and get matched with lenders. We may receive compensation from partners when you click links on our site. We do not originate SBA loans; applications are processed through SBA-authorized lenders. We do not provide financial, legal, or tax advice.</p></div>
+            <div class="footer-col"><h4>About</h4><p>My Money Marketplace helps consumers and small business owners compare financial products and get matched with lenders. We have affiliated business relationships with Lendmate Capital, National HELOC and FundRock Capital, and we may receive compensation when you click links to partner products (<a href="/disclosures/">disclosures</a>). We do not originate SBA loans; applications are processed through SBA-authorized lenders. We do not provide financial, legal, or tax advice.</p></div>
         </div>
     </div>
     <div class="footer-bottom"><div class="container">&copy; 2026 My Money Marketplace. All rights reserved.</div></div>
@@ -2927,6 +2930,7 @@ if(questionsWrap){questionsWrap.addEventListener('click',function(ev){var t=ev.t
 var rb=document.getElementById('quizRetake');if(rb)rb.addEventListener('click',reset);showQuestion(0);})();
 </script>
 
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
 `;
