@@ -116,6 +116,9 @@ const SCENARIO_RELATED = {
  * exist on the site. The generator surfaces these as a "lending by state"
  * callout on the parent industry page.
  */
+// 2026-12-04 SEO recovery: 15 never-deployed state x industry pages (batches 2-4)
+// are HELD and removed from the tree (recoverable from commits 438c8f6, 802530f,
+// ad1b3cc). Do not re-add state pages without the review in SEO_CONTENT_STRATEGY.md.
 const STATE_INDUSTRIES = {
     'restaurants': [
         { slug: 'california', label: 'California', href: '/sba-loans/restaurants/california/',

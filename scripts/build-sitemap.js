@@ -25,7 +25,7 @@ const OUT_PATH = path.join(ROOT, 'sitemap.xml');
 
 // Directories skipped when walking for index.html.
 const SKIP_DIRS = new Set([
-    'node_modules', 'data', 'scripts', 'docs', 'worker',
+    'node_modules', 'data', 'scripts', 'docs', 'worker', 'assets', 'content',
 ]);
 
 // Hub pages (weekly + high priority).
@@ -36,6 +36,10 @@ const HUB_PATHS = new Set([
     '/business-loans',
     '/personal-loans',
     '/savings',
+    '/resources',
+    '/heloc',
+    '/real-estate-financing',
+    '/calculators',
 ]);
 
 // Trust pages (yearly + lower priority).

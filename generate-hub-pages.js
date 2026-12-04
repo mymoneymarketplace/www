@@ -464,9 +464,6 @@ function buildPage(p) {
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
-    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','GA_MEASUREMENT_ID');</script>
     <style>
         *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
@@ -585,9 +582,10 @@ ${JSON.stringify(schema, null, 4)}
         <a href="/" class="header-logo"><img src="${LOGO}" alt="My Money Marketplace" width="180" height="32"></a>
         <nav class="header-nav">
             <a href="/credit-cards/" class="header-link">Credit Cards</a>
-            <a href="/personal-loans/" class="header-link">Personal Loans</a>
             <a href="/business-loans/" class="header-link">Business Loans</a>
-            <a href="/savings/" class="header-link">Savings</a>
+            <a href="/heloc/" class="header-link">HELOC</a>
+            <a href="/real-estate-financing/" class="header-link">Real Estate</a>
+            <a href="/resources/" class="header-link">Resources</a>
             <a href="/business-loans/" class="header-cta">Compare Rates</a>
             <button class="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
         </nav>
@@ -623,7 +621,7 @@ ${JSON.stringify(schema, null, 4)}
     <div class="container">
         <h2>${esc(p.ctaHeadline)}</h2>
         <p>${esc(p.ctaSub)}</p>
-        <a href="${ctaUrl}" class="lendmate-btn">Check My Rate &rarr;</a>
+        <a href="${ctaUrl}" class="lendmate-btn" rel="nofollow sponsored">Check My Rate &rarr;</a>
         <p class="lendmate-micro">Soft credit check. Won't affect your credit score.</p>
     </div>
 </section>
@@ -667,7 +665,7 @@ ${JSON.stringify(schema, null, 4)}
             </div>
             <div class="footer-col">
                 <h4>About</h4>
-                <p>My Money Marketplace helps consumers and small business owners compare financial products and get matched with lenders. We may receive compensation from partners when you click links on our site. We do not provide financial, legal, or tax advice.</p>
+                <p>My Money Marketplace helps consumers and small business owners compare financial products and get matched with lenders. We have affiliated business relationships with Lendmate Capital, National HELOC and FundRock Capital, and we may receive compensation when you click links to partner products (<a href="/disclosures/">disclosures</a>). We do not provide financial, legal, or tax advice.</p>
             </div>
         </div>
     </div>
@@ -676,6 +674,7 @@ ${JSON.stringify(schema, null, 4)}
     </div>
 </footer>
 
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
 `;

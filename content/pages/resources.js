@@ -1,0 +1,85 @@
+const card = (href, title, desc) => `<a class="rcard" href="${href}"><strong>${title}</strong><span>${desc}</span></a>`;
+const section = (id, h, intro, cards) => `<section class="hub-section" id="${id}"><h2>${h}</h2><p>${intro}</p><div class="card-grid">
+${cards.map(c => card(...c)).join('\n')}
+</div></section>`;
+
+module.exports = {
+    path: '/resources/',
+    type: 'hub',
+    title: 'Financial Guides & Calculators | My Money Marketplace',
+    metaDesc: 'Every My Money Marketplace guide in one place: HELOCs and home equity, business and SBA loans, real estate investor loans, credit cards and calculators.',
+    kicker: 'Resources',
+    h1: 'Financial Guides &amp; Calculators',
+    dek: 'Plain-English guides to borrowing, organized by what you are trying to do. Each guide explains how the product works and what lenders check before you apply.',
+    crumbs: [['Resources', null]],
+    published: '2026-12-04',
+    modified: '2026-12-04',
+    body: [
+        `<div class="toc"><strong>Jump to</strong><ol>
+<li><a href="#home-equity">HELOCs &amp; Home Equity</a></li>
+<li><a href="#business">Business Financing</a></li>
+<li><a href="#sba">SBA Loans</a></li>
+<li><a href="#real-estate">Real Estate Financing</a></li>
+<li><a href="#cards">Credit Cards</a></li>
+<li><a href="#calculators">Financial Calculators</a></li>
+<li><a href="#guides">Personal Finance Guides</a></li>
+</ol></div>`,
+        section('home-equity', 'HELOCs &amp; Home Equity', 'Borrowing against the equity in your home: how lines are sized, what they cost, and how they compare with refinancing.', [
+            ['/heloc/', 'HELOC Guide for 2027', 'How a home equity line of credit works, start to finish.'],
+            ['/heloc/requirements/', 'HELOC Qualification Requirements', 'Equity, credit, DTI, documents and property rules.'],
+            ['/heloc/heloc-vs-cash-out-refinance/', 'HELOC vs. Cash-Out Refinance', 'Which way to tap equity, with a worked example.'],
+            ['/calculators/heloc/', 'HELOC Calculator', 'How much home equity can you borrow?'],
+        ]),
+        section('business', 'Business Financing', 'Funding for operating businesses: what each product is for and how lenders evaluate it.', [
+            ['/business-loans/', 'Compare Business Loans', 'Overview of business loan types and how to qualify.'],
+            ['/equipment-financing/', 'Equipment Financing', 'Loans and leases for machinery, vehicles and technology.'],
+            ['/line-of-credit/', 'Business Line of Credit', 'Revolving credit for cash-flow gaps.'],
+            ['/working-capital/', 'Working Capital Loans', 'Short-term funding for operating expenses.'],
+            ['/credit-cards/business/', 'Business Credit Cards', 'Separate business spending and manage float.'],
+        ]),
+        section('sba', 'SBA Loans', 'SBA-guaranteed financing by scenario, with industry guides built on public SBA loan data.', [
+            ['/sba-loans/', 'SBA Loans Hub', 'All SBA guides, including 18 industry pages.'],
+            ['/sba-loans/requirements/', 'SBA Loan Requirements', 'The complete qualification guide.'],
+            ['/sba-loans/startups/', 'SBA Loans for Startups', 'Options for new businesses and what lenders expect.'],
+            ['/sba-loans/business-acquisition/', 'SBA Loans for Business Acquisition', 'Financing the purchase of an existing business.'],
+            ['/sba-loans/franchise/', 'SBA Loans for Franchises', 'Franchise Directory status and deal mechanics.'],
+            ['/sba-loans/bad-credit/', 'SBA Loans with Bad Credit', 'Compensating factors and alternatives.'],
+            ['/sba-loans/no-collateral/', 'SBA Loans with No Collateral', 'How collateral and personal guarantees work.'],
+            ['/sba-loans/after-bankruptcy/', 'SBA Loan After Bankruptcy', 'Chapter 7, 11 and 13 considerations.'],
+            ['/sba-loans/self-employed/', 'SBA Loans for the Self-Employed', 'Sole proprietor documentation.'],
+            ['/sba-loans/women/', 'SBA Loans for Women-Owned Businesses', 'Programs and resources.'],
+            ['/sba-loans/veterans/', 'SBA Loans for Veterans', 'Veteran-focused programs and fee relief.'],
+            ['/sba-loans/minority/', 'SBA Loans for Minority-Owned Businesses', '8(a), MBDA and CDFI resources.'],
+            ['/sba-loans/disaster/', 'SBA Disaster Loans', 'EIDL timelines and bridge funding.'],
+        ]),
+        section('real-estate', 'Real Estate Financing', 'Financing for investors: rentals, flips, bridge, construction and commercial property.', [
+            ['/real-estate-financing/', 'Real Estate Investor Financing for 2027', 'DSCR, fix-and-flip, bridge, construction and commercial loans.'],
+            ['/calculators/dscr/', 'DSCR Calculator', 'Does the rent cover the payment?'],
+        ]),
+        section('cards', 'Credit Cards', 'Card comparisons by feature and by the people who use them.', [
+            ['/credit-cards/', 'Credit Cards Hub', 'All card categories and audience guides.'],
+            ['/credit-cards/cash-back/', 'Cash Back Cards', 'Flat-rate, tiered and rotating categories.'],
+            ['/credit-cards/travel-rewards/', 'Travel Rewards Cards', 'Points, miles and transfer partners.'],
+            ['/credit-cards/balance-transfer/', 'Balance Transfer Cards', 'Intro APR periods and transfer fees.'],
+            ['/credit-cards/no-annual-fee/', 'No Annual Fee Cards', 'Rewards without a yearly fee.'],
+            ['/credit-cards/credit-builder/', 'Credit Builder Cards', 'Starting or rebuilding credit.'],
+            ['/credit-cards/nurses/', 'Credit Cards for Nurses', 'Shift work, commuting and everyday spending.'],
+            ['/credit-cards/photographers/', 'Credit Cards for Photographers', 'Gear, travel and software spending.'],
+            ['/credit-cards/attorneys/', 'Credit Cards for Attorneys', 'Travel and professional expenses.'],
+            ['/credit-cards/veterans/', 'Credit Cards for Veterans', 'Benefits and protections for service members.'],
+            ['/credit-cards/seniors/', 'Credit Cards for Seniors', 'Simple rewards and fraud protection.'],
+        ]),
+        section('calculators', 'Financial Calculators', 'Run the numbers before you talk to a lender.', [
+            ['/calculators/heloc/', 'HELOC Calculator', 'Maximum line and draw-period payment.'],
+            ['/calculators/dscr/', 'DSCR Calculator', 'Debt service coverage for rental loans.'],
+            ['/calculators/', 'All Calculators', 'Every calculator in one place.'],
+        ]),
+        section('guides', 'Personal Finance Guides', 'Consumer borrowing and saving.', [
+            ['/personal-loans/', 'Personal Loans', 'How personal loans work and how to compare them.'],
+            ['/personal-loans/debt-consolidation/', 'Debt Consolidation Loans', 'When consolidating actually saves money.'],
+            ['/personal-loans/home-improvement/', 'Home Improvement Loans', 'Unsecured options vs. home equity.'],
+            ['/personal-loans/bad-credit/', 'Personal Loans for Bad Credit', 'What to expect and what to avoid.'],
+            ['/savings/', 'Savings Accounts', 'How savings account types differ.'],
+        ]),
+    ].join('\n'),
+};

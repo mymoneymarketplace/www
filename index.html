@@ -26,14 +26,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'GA_MEASUREMENT_ID');
-    </script>
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -724,9 +716,10 @@
             </a>
             <nav class="header-nav">
                 <a href="/business-loans/">Business Loans</a>
+                <a href="/heloc/">HELOC</a>
+                <a href="/real-estate-financing/">Real Estate</a>
+                <a href="/resources/">Resources</a>
                 <a href="/credit-cards/">Credit Cards</a>
-                <a href="/personal-loans/">Personal Loans</a>
-                <a href="/savings/">Savings</a>
             </nav>
             <a href="/business-loans/" class="header-cta">Compare Now</a>
             <button class="hamburger" aria-label="Toggle navigation menu" onclick="document.querySelector('.mobile-nav').classList.toggle('active')">
@@ -739,9 +732,10 @@
 
     <nav class="mobile-nav">
         <a href="/business-loans/">Business Loans</a>
+        <a href="/heloc/">HELOC</a>
+        <a href="/real-estate-financing/">Real Estate</a>
+        <a href="/resources/">Resources</a>
         <a href="/credit-cards/">Credit Cards</a>
-        <a href="/personal-loans/">Personal Loans</a>
-        <a href="/savings/">Savings</a>
         <a href="/business-loans/">Compare Now</a>
     </nav>
 
@@ -749,7 +743,7 @@
     <section class="hero">
         <div class="hero-inner">
             <h1>Compare Financial Products &mdash; Make Smarter Money Decisions</h1>
-            <p>Compare hundreds of financial products and find the best fit for your needs — completely free</p>
+            <p>Plain-English guides to business loans, SBA financing, home equity and real estate investor loans &mdash; free to use</p>
             <div class="hero-buttons">
                 <a href="/business-loans/" class="btn-filled">Compare Business Loans</a>
                 <a href="/credit-cards/" class="btn-outlined">Compare Credit Cards</a>
@@ -794,7 +788,23 @@
                     <p>Government-backed financing for small businesses</p>
                     <span class="card-link">Explore &rarr;</span>
                 </a>
-                <a href="/business-loans/" class="category-card">
+                <a href="/heloc/" class="category-card">
+                    <div class="category-icon" style="background:#e6850a;">
+                        <svg viewBox="0 0 24 24" fill="white"><rect x="3" y="10" width="18" height="10" rx="1" fill="none" stroke="white" stroke-width="1.8"/><path d="M5 10V7a7 7 0 0114 0v3" fill="none" stroke="white" stroke-width="1.8"/><path d="M7 3h10M12 3v4" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>HELOCs &amp; Home Equity</h3>
+                    <p>How home equity lines of credit work, what lenders require and what they cost</p>
+                    <span class="card-link">Explore &rarr;</span>
+                </a>
+                <a href="/real-estate-financing/" class="category-card">
+                    <div class="category-icon" style="background:#e6850a;">
+                        <svg viewBox="0 0 24 24" fill="white"><rect x="3" y="10" width="18" height="10" rx="1" fill="none" stroke="white" stroke-width="1.8"/><path d="M5 10V7a7 7 0 0114 0v3" fill="none" stroke="white" stroke-width="1.8"/><path d="M7 3h10M12 3v4" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Real Estate Investor Financing</h3>
+                    <p>DSCR, fix-and-flip, bridge and construction loans explained</p>
+                    <span class="card-link">Explore &rarr;</span>
+                </a>
+                <a href="/equipment-financing/" class="category-card">
                     <div class="category-icon" style="background:#c93a3a;">
                         <svg viewBox="0 0 24 24" fill="white"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
                     </div>
@@ -843,63 +853,64 @@
     <!-- FEATURED GUIDES -->
     <section class="guides">
         <div class="container">
-            <h2>Latest Financial Guides</h2>
+            <h2>Financial Guides &amp; Calculators</h2>
             <div class="guides-grid">
-                <a href="https://mymoneymarketplace.github.io/business-loans-miami-fl.html" class="guide-card">
+                <a href="/heloc/" class="guide-card">
+                    <div class="guide-banner" style="background:#2F6BB3;"></div>
+                    <div class="guide-content">
+                        <div class="guide-category">HOME EQUITY</div>
+                        <h3>HELOC Guide for 2027</h3>
+                        <p>How HELOCs work, what lenders check and how to compare offers</p>
+                        <span class="guide-link">Read Guide &rarr;</span>
+                    </div>
+                </a>
+                <a href="/calculators/heloc/" class="guide-card">
+                    <div class="guide-banner" style="background:#2F6BB3;"></div>
+                    <div class="guide-content">
+                        <div class="guide-category">CALCULATOR</div>
+                        <h3>How Much Home Equity Can You Borrow?</h3>
+                        <p>Estimate a HELOC line from your home value and mortgage balance</p>
+                        <span class="guide-link">Read Guide &rarr;</span>
+                    </div>
+                </a>
+                <a href="/real-estate-financing/" class="guide-card">
+                    <div class="guide-banner" style="background:#B8741C;"></div>
+                    <div class="guide-content">
+                        <div class="guide-category">REAL ESTATE</div>
+                        <h3>Real Estate Investor Financing</h3>
+                        <p>DSCR, fix-and-flip, bridge and ground-up construction loans compared</p>
+                        <span class="guide-link">Read Guide &rarr;</span>
+                    </div>
+                </a>
+                <a href="/calculators/dscr/" class="guide-card">
+                    <div class="guide-banner" style="background:#B8741C;"></div>
+                    <div class="guide-content">
+                        <div class="guide-category">CALCULATOR</div>
+                        <h3>DSCR Calculator</h3>
+                        <p>Check whether a rental property’s rent covers its debt payments</p>
+                        <span class="guide-link">Read Guide &rarr;</span>
+                    </div>
+                </a>
+                <a href="/sba-loans/requirements/" class="guide-card">
+                    <div class="guide-banner" style="background:#008254;"></div>
+                    <div class="guide-content">
+                        <div class="guide-category">SBA LOANS</div>
+                        <h3>SBA Loan Requirements</h3>
+                        <p>Credit, equity injection, eligibility and documents lenders review</p>
+                        <span class="guide-link">Read Guide &rarr;</span>
+                    </div>
+                </a>
+                <a href="/business-loans/" class="guide-card">
                     <div class="guide-banner" style="background:#008254;"></div>
                     <div class="guide-content">
                         <div class="guide-category">BUSINESS LOANS</div>
-                        <h3>Business Loans in Miami, FL</h3>
-                        <p>Compare lenders, rates and programs for South Florida</p>
-                        <span class="guide-link">Read Guide &rarr;</span>
-                    </div>
-                </a>
-                <a href="https://mymoneymarketplace.github.io/best-cash-back-credit-cards-2026.html" class="guide-card">
-                    <div class="guide-banner" style="background:#1a6bb0;"></div>
-                    <div class="guide-content">
-                        <div class="guide-category">CREDIT CARDS</div>
-                        <h3>Best Cash Back Credit Cards 2026</h3>
-                        <p>Expert reviews of the top cash back cards</p>
-                        <span class="guide-link">Read Guide &rarr;</span>
-                    </div>
-                </a>
-                <a href="https://mymoneymarketplace.github.io/business-loans-dallas-tx.html" class="guide-card">
-                    <div class="guide-banner" style="background:#e6850a;"></div>
-                    <div class="guide-content">
-                        <div class="guide-category">BUSINESS LOANS</div>
-                        <h3>Business Loans in Dallas, TX</h3>
-                        <p>Fund your North Texas business</p>
-                        <span class="guide-link">Read Guide &rarr;</span>
-                    </div>
-                </a>
-                <a href="/credit-cards/" class="guide-card">
-                    <div class="guide-banner" style="background:#7b2d8b;"></div>
-                    <div class="guide-content">
-                        <div class="guide-category">CREDIT CARDS</div>
-                        <h3>Best Travel Rewards Cards 2026</h3>
-                        <p>Top cards for earning miles and points</p>
-                        <span class="guide-link">Read Guide &rarr;</span>
-                    </div>
-                </a>
-                <a href="https://mymoneymarketplace.github.io/business-loans-chicago-il.html" class="guide-card">
-                    <div class="guide-banner" style="background:#c93a3a;"></div>
-                    <div class="guide-content">
-                        <div class="guide-category">BUSINESS LOANS</div>
-                        <h3>SBA Loans in Chicago, IL</h3>
-                        <p>Government-backed financing for Chicagoland</p>
-                        <span class="guide-link">Read Guide &rarr;</span>
-                    </div>
-                </a>
-                <a href="/credit-cards/" class="guide-card">
-                    <div class="guide-banner" style="background:#2a9d8f;"></div>
-                    <div class="guide-content">
-                        <div class="guide-category">CREDIT CARDS</div>
-                        <h3>Best Business Credit Cards 2026</h3>
-                        <p>Cards that help your business grow</p>
+                        <h3>Compare Business Loans</h3>
+                        <p>Term loans, lines of credit, equipment and working capital</p>
                         <span class="guide-link">Read Guide &rarr;</span>
                     </div>
                 </a>
             </div>
+            <p style="text-align:center;margin-top:24px;"><a href="/resources/" style="color:var(--green,#008254);font-weight:600;">Browse all guides &rarr;</a></p>
         </div>
     </section>
 
@@ -913,22 +924,22 @@
                         <div class="trust-icon">
                             <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
                         </div>
-                        <h3>Editorial Independence</h3>
-                        <p>Our ratings are never influenced by advertiser compensation</p>
+                        <h3>Relationships Disclosed</h3>
+                        <p>We name our affiliated companies and label every partner link</p>
                     </div>
                     <div class="trust-item">
                         <div class="trust-icon">
                             <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
                         </div>
-                        <h3>200+ Products Reviewed</h3>
-                        <p>We analyze hundreds of financial products across every major provider</p>
+                        <h3>Sourced Data</h3>
+                        <p>SBA lending statistics come from public SBA loan-level data, cited on each page</p>
                     </div>
                     <div class="trust-item">
                         <div class="trust-icon">
                             <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
                         </div>
-                        <h3>Updated Monthly</h3>
-                        <p>Our expert team reviews and re-evaluates rankings every month</p>
+                        <h3>Education First</h3>
+                        <p>Guides explain how products work and what lenders check before you apply</p>
                     </div>
                 </div>
             </div>
@@ -940,37 +951,40 @@
         <div class="footer-grid">
             <div class="footer-brand">
                 <img src="https://assets.cdn.filesafe.space/ViERfxWPyzGokVuzinGu/media/69ded38080b446d0fb84f50e.png" alt="My Money Marketplace" height="36">
-                <p>Your trusted source for financial product comparisons</p>
+                <p>Financial education and comparison guides</p>
             </div>
             <div class="footer-col">
                 <h4>Business Loans</h4>
                 <a href="/business-loans/">Business Loans</a>
                 <a href="/sba-loans/">SBA Loans</a>
-                <a href="/business-loans/">Equipment Financing</a>
-                <a href="/business-loans/">Line of Credit</a>
-                <a href="/business-loans/">Working Capital</a>
+                <a href="/equipment-financing/">Equipment Financing</a>
+                <a href="/line-of-credit/">Line of Credit</a>
+                <a href="/working-capital/">Working Capital</a>
             </div>
             <div class="footer-col">
                 <h4>Credit Cards</h4>
-                <a href="/credit-cards/">Cash Back Cards</a>
-                <a href="/credit-cards/">Travel Rewards</a>
-                <a href="/credit-cards/">Business Cards</a>
-                <a href="/credit-cards/">Balance Transfer</a>
-                <a href="/credit-cards/">No Annual Fee</a>
+                <a href="/credit-cards/cash-back/">Cash Back Cards</a>
+                <a href="/credit-cards/travel-rewards/">Travel Rewards</a>
+                <a href="/credit-cards/business/">Business Cards</a>
+                <a href="/credit-cards/balance-transfer/">Balance Transfer</a>
+                <a href="/credit-cards/no-annual-fee/">No Annual Fee</a>
             </div>
             <div class="footer-col">
                 <h4>More Products</h4>
                 <a href="/personal-loans/">Personal Loans</a>
                 <a href="/savings/">Savings Accounts</a>
-                <span class="coming-soon">Insurance (coming soon)</span>
-                <span class="coming-soon">Mortgages (coming soon)</span>
+                <a href="/heloc/">HELOCs &amp; Home Equity</a>
+                <a href="/real-estate-financing/">Real Estate Financing</a>
+                <a href="/calculators/">Calculators</a>
+                <a href="/disclosures/">Disclosures</a>
             </div>
         </div>
         <div class="footer-bottom">
-            <p class="footer-disclaimer">My Money Marketplace is an independent editorial website. We may receive compensation from partners. This does not affect our editorial ratings. Financial product information is provided for educational purposes. Terms subject to change.</p>
+            <p class="footer-disclaimer">My Money Marketplace is a financial education and comparison website. We have affiliated business relationships with Lendmate Capital, National HELOC and FundRock Capital, and we may receive compensation from partners (see our <a href="/disclosures/" style="color:inherit;text-decoration:underline;">disclosures</a>). We do not originate loans. Financial product information is provided for educational purposes. Terms subject to change.</p>
             <p class="footer-copyright">&copy; 2026 My Money Marketplace. All rights reserved.</p>
         </div>
     </footer>
 
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
