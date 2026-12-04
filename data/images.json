@@ -50,6 +50,32 @@
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
+ "cc-airline-miles": {
+  "files": [
+   "cc-airline-miles-480.webp",
+   "cc-airline-miles-960.webp",
+   "cc-airline-miles-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Passenger looking out an airplane window at the wing and blue sky during a flight",
+  "pages": [
+   "/credit-cards/airline-miles/"
+  ],
+  "source": "openverse",
+  "source_id": "15d7b261-50a7-4195-a4a1-1b03ea4f0760",
+  "title": "Free airplane window image",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5912605/image-clouds-light-public-domain",
+  "provider": "rawpixel",
+  "attribution": "\"Free airplane window image\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "cc-nurses": {
   "files": [
    "cc-nurses-480.webp",
