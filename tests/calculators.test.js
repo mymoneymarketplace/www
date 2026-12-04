@@ -83,3 +83,11 @@ test('money formatting', () => {
     assert.equal(C.money(-1234.6), '-$1,235');
     assert.equal(C.money(NaN), '–');
 });
+
+test('DSCR: degenerate terms rejected (fractional amortization, 0% interest-only)', () => {
+    const base = { rent: 2600, loan: 280000, ratePct: 7.5, taxesYearly: 0, insuranceYearly: 0, hoaMonthly: 0, target: 1.25 };
+    const r = C.dscr({ ...base, amortYears: 0.01 });
+    assert.equal(r.ok, false); assert.ok(r.errors.amortYears);
+    const r2 = C.dscr({ ...base, amortYears: 0, ratePct: 0 });
+    assert.equal(r2.ok, false); assert.ok(r2.errors.ratePct);
+});

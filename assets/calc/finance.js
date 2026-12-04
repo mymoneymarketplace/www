@@ -73,6 +73,8 @@
     if (!v.ok) return { ok: false, errors: v.errors };
     var x = v.values;
     var io = x.amortYears === 0;
+    if (!io && (x.amortYears < 1 || x.amortYears !== Math.round(x.amortYears))) return { ok: false, errors: { amortYears: 'Use a whole number of years (1 to 40), or 0 for interest-only.' } };
+    if (io && x.ratePct === 0) return { ok: false, errors: { ratePct: 'An interest-only payment needs a rate above 0%.' } };
     var pi = io ? x.loan * x.ratePct / 100 / 12 : amortizingPayment(x.loan, x.ratePct, x.amortYears * 12);
     var escrow = x.taxesYearly / 12 + x.insuranceYearly / 12 + x.hoaMonthly;
     var pitia = pi + escrow;

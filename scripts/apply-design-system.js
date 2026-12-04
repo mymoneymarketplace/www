@@ -29,6 +29,7 @@
 const fs = require('fs');
 const path = require('path');
 const C = require('./lib/chrome');
+const HEADER_CTAS = require('../data/header-ctas.json');
 
 const ROOT = path.resolve(__dirname, '..');
 const SKIP_DIRS = new Set(['node_modules', '.git', 'assets', 'scripts', 'content', 'data', 'tests', 'docs', '.claude', '.github']);
@@ -96,7 +97,12 @@ function heroPhoto(html, route, report) {
     // Quiz/grid heroes keep their layout; a slim banner goes above them (desktop only, so the quiz stays first on phones)
     const quiz = html.match(/<section class="hero"[^>]*>(?=[\s\S]{0,400}?hero-grid)/);
     if (quiz) { report.photo = key; report.photoSlim = true; return html.replace(quiz[0], () => bannerMedia(key, true) + '\n' + quiz[0]); }
-    if (!m) { report.photoSkipped = 'unknown hero structure'; return html; }
+    if (!m) {
+        const other = html.match(/<section class="hero"[^>]*>/); // other hero layouts: same slim banner above, layout untouched
+        if (!other) { report.photoSkipped = 'no hero section'; return html; }
+        report.photo = key; report.photoSlim = true;
+        return html.replace(other[0], () => bannerMedia(key, true) + '\n' + other[0]);
+    }
     report.photo = key;
     return html.replace(m[0], () => `<section class="hero hero--split"><div class="${m[1]}"><div class="hero-txt">${m[2]}</div>${heroMedia(key)}</div></section>`);
 }
@@ -120,9 +126,17 @@ function apply(html, route) {
     out = out.replace(/<body[^>]*>/, `<body class="mmm mmm-legacy t-${tpl}">`);
 
     // 3. header + mobile menu
-    const hdr = C.header(route);
+    // legacy header partner button (affiliate/UTM link) is kept: recorded registry first, else read from the legacy header
+    const hm0 = out.match(HEADER_RE);
+    let cta = HEADER_CTAS[route] || null;
+    if (!cta && hm0) {
+        const c = [...hm0[0].matchAll(/<a([^>]*)href="(https?:\/\/[^"]+)"([^>]*)>([\s\S]*?)<\/a>/g)].find(c => !/mymoneymarketplace\.com/.test(c[2]) && !/<img/.test(c[4]));
+        if (c) cta = { href: c[2], label: strip(c[4]), rel: ((c[1] + c[3]).match(/rel="([^"]*)"/) || [])[1] || 'nofollow sponsored' };
+    }
+    if (cta) report.headerCta = cta.href;
+    const hdr = C.header(route, cta);
     const again = replaceMarked(out, 'header', hdr);
-    if (again !== null) out = again;
+    if (again !== null) out = again.replace(/(?:<!--[^>]*JAVASCRIPT[\s\S]*?-->\s*)?<script>\s*const header = document\.querySelector\('\.sticky-header'\);[\s\S]*?<\/script>\s*/, '');
     else {
         const hm = out.match(HEADER_RE);
         if (!hm) throw new Error(`${route}: no legacy header found`);
@@ -130,6 +144,8 @@ function apply(html, route) {
         const ctas = [...hm[0].matchAll(/<a[^>]*href="(https?:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)]
             .filter(c => !/mymoneymarketplace\.com/.test(c[1]) && !/<img/.test(c[2]));
         out = out.replace(HEADER_RE, '').replace(MOBILE_RE, '');
+        // inline scripts that styled the removed legacy header would throw on a null element
+        out = out.replace(/(?:<!--[^>]*JAVASCRIPT[\s\S]*?-->\s*)?<script>\s*const header = document\.querySelector\('\.sticky-header'\);[\s\S]*?<\/script>\s*/, '');
         report.removedHeaderCtas = ctas.map(c => {
             const host = new URL(c[1].replace(/&amp;/g, '&')).host;
             return { label: strip(c[2]), href: c[1], hostStillLinkedOnPage: out.includes(host) };

@@ -89,6 +89,8 @@ const text = (page, sel) => page.$eval(sel, e => e.textContent.trim());
 
     // ---- HELOC calculator ----
     await dp.goto('http://mmm.test/calculators/heloc/');
+    const sl = await dp.evaluate(() => [...document.querySelectorAll('input[type=range]')].map(r => [r.dataset.for, Number(r.value), Number(document.getElementById(r.dataset.for).value.replace(/,/g, ''))]));
+    ok('HELOC sliders start at the field values', sl.every(([, a, b]) => a === b), JSON.stringify(sl));
     ok('HELOC default line', (await text(dp, '#o-line')) === '$150,000', await text(dp, '#o-line'));
     await dp.fill('#hv', ''); await dp.type('#hv', 'abc');
     await dp.waitForTimeout(100);
@@ -104,6 +106,8 @@ const text = (page, sel) => page.$eval(sel, e => e.textContent.trim());
 
     // ---- DSCR calculator ----
     await dp.goto('http://mmm.test/calculators/dscr/');
+    const sl2 = await dp.evaluate(() => [...document.querySelectorAll('input[type=range]')].map(r => [r.dataset.for, Number(r.value), Number(document.getElementById(r.dataset.for).value.replace(/,/g, ''))]));
+    ok('DSCR sliders start at the field values', sl2.every(([, a, b]) => a === b), JSON.stringify(sl2));
     const dscr0 = await text(dp, '#o-dscr');
     ok('DSCR default ratio', /^1\.0[56]/.test(dscr0), dscr0);
     await dp.fill('#rent', '-5');
@@ -114,6 +118,11 @@ const text = (page, sel) => page.$eval(sel, e => e.textContent.trim());
     await dp.waitForTimeout(150);
     ok('DSCR reset restores example', (await text(dp, '#o-dscr')) === dscr0);
 
+    // header partner button carried over from the legacy header (same href/rel)
+    await dp.goto('http://mmm.test/business-loans/');
+    await dp.evaluate(() => window.scrollTo(0, 800)); await dp.waitForTimeout(100);
+    const pb = await dp.$eval('.mmm-btn-partner', e => ({ href: e.getAttribute('href'), rel: e.rel, vis: e.getBoundingClientRect().width > 0 })).catch(() => null);
+    ok('business-loans header partner button kept', !!pb && /lendmatecapital\.com\?utm_source=mmm/.test(pb.href) && /sponsored/.test(pb.rel) && pb.vis, JSON.stringify(pb));
     ok('no uncaught page errors', errors.length === 0, errors.slice(0, 3).join(' | '));
     await browser.close();
     const failed = results.filter(r => !r.pass).length;

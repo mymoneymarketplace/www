@@ -484,3 +484,11 @@ body.mmm{margin:0;padding:0;font-family:var(--font);font-size:var(--fs-base);lin
 /* slim banner above quiz heroes (legacy SBA): desktop/tablet only so the quiz stays first on phones */
 .mmm-banner-wrap--slim .mmm-banner img{height:clamp(120px,14vw,200px)}
 @media (max-width:700px){.mmm-banner-wrap--slim{display:none}}
+/* partner button carried over from a legacy page header (same href/rel as before) */
+.mmm-btn-partner{display:inline-flex;align-items:center;font-size:14px;font-weight:700;color:#fff!important;background:var(--green-600);border-radius:var(--r-pill);padding:8.5px 16px;text-decoration:none;white-space:nowrap}
+.mmm-btn-partner:hover{background:var(--green-700)}
+.mmm-nav__partner{display:none}
+@media (max-width:1024px){
+  .mmm-header__tools .mmm-btn-partner{display:none}
+  .mmm-nav__partner{display:block;margin-top:var(--s4);text-align:center;font-weight:700;color:#fff!important;background:var(--green-600);border-radius:var(--r-md);padding:12px 16px;text-decoration:none}
+}

@@ -39,7 +39,7 @@
   "source_id": "cb251e7e-6a2c-4217-bc06-8afbaa5a1f7a",
   "title": "Calculator Calendar",
   "creator": "Tevarak",
-  "creator_url": "https://stocksnap.io/account",
+  "creator_url": "",
   "license": "CC0 1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
   "landing_url": "https://stocksnap.io/photo/calculator-calendar-RFVHCUGML3",
@@ -1380,7 +1380,7 @@
   "source_id": "7ac7ee02-fd50-4155-85d4-4fe8a48dd4ea",
   "title": "Person Walking",
   "creator": "World Travel Adventures",
-  "creator_url": "https://stocksnap.io",
+  "creator_url": "",
   "license": "CC0 1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
   "landing_url": "https://stocksnap.io/photo/person-walking-7WWBMOXVTR",
@@ -1471,24 +1471,24 @@
   "files": [
    "cc-plumbers-480.webp",
    "cc-plumbers-960.webp",
-   "cc-plumbers-1300.webp"
+   "cc-plumbers-1024.webp"
   ],
-  "width": 1300,
-  "height": 866,
-  "alt": "Plumber in a hard hat and safety shirt working on large pipework in an industrial plant room",
+  "width": 1024,
+  "height": 682,
+  "alt": "Pipe wrenches gripping a section of plumbing pipe",
   "pages": [
    "/credit-cards/plumbers/"
   ],
   "source": "openverse",
-  "source_id": "9437c7ee-e525-4f4c-981b-7e2c15e12c2e",
-  "title": "Kruse Corp. plumber Kyle Allen",
-  "creator": "U.S. Department of Agriculture",
+  "source_id": "d9442b99-5b94-49eb-ab47-93930618a4ed",
+  "title": "Plumbing bathroom",
+  "creator": "",
   "creator_url": "",
   "license": "CC0 1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "landing_url": "https://www.rawpixel.com/image/3306772/free-photo-image-refinery-workers-industrial-manufacture",
+  "landing_url": "https://www.rawpixel.com/image/5904346/photo-image-public-domain-kitchen-free",
   "provider": "rawpixel",
-  "attribution": "\"Kruse Corp. plumber Kyle Allen\" by U.S. Department of Agriculture is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution": "\"Plumbing bathroom\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
   "attribution_required": false,
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
@@ -1508,7 +1508,7 @@
   "source_id": "8cc134f3-0034-4073-b354-0c4663522cde",
   "title": "Pool Resort",
   "creator": "World Travel Adventures",
-  "creator_url": "https://stocksnap.io",
+  "creator_url": "",
   "license": "CC0 1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
   "landing_url": "https://stocksnap.io/photo/pool-resort-O3ETYCN1WY",
@@ -1873,24 +1873,25 @@
  "cc-veterans": {
   "files": [
    "cc-veterans-480.webp",
-   "cc-veterans-684.webp"
+   "cc-veterans-960.webp",
+   "cc-veterans-1021.webp"
   ],
-  "width": 684,
-  "height": 456,
-  "alt": "Smiling older veteran in a red bandana holding his dog in front of a memorial wall of names",
+  "width": 1021,
+  "height": 681,
+  "alt": "Rows of small American flags planted in a field of honor",
   "pages": [
    "/credit-cards/veterans/"
   ],
   "source": "openverse",
-  "source_id": "ffe998ce-67f5-4252-b63a-cf27c201366b",
-  "title": "Armed service veteran Frank Smith",
-  "creator": "Carol M Highsmith",
+  "source_id": "3c54ec1c-a614-45f0-8e6f-a907352b282b",
+  "title": "American flags field honor",
+  "creator": "",
   "creator_url": "",
   "license": "CC0 1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "landing_url": "https://www.rawpixel.com/image/3092780/free-photo-image-veterans-man-dog-veteran-service",
+  "landing_url": "https://www.rawpixel.com/image/9658378/american-flags-field-honor",
   "provider": "rawpixel",
-  "attribution": "\"Armed service veteran Frank Smith\" by Carol M Highsmith is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution": "\"American flags field honor\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
   "attribution_required": false,
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
@@ -3462,25 +3463,24 @@
  "tile-business": {
   "files": [
    "tile-business-480.webp",
-   "tile-business-960.webp",
-   "tile-business-1021.webp"
+   "tile-business-960.webp"
   ],
-  "width": 1021,
-  "height": 681,
-  "alt": "Smiling shop owner in a black hijab standing inside her store beside shelves of goods",
+  "width": 960,
+  "height": 640,
+  "alt": "Open sign hanging in the window of a small business",
   "pages": [
    "/"
   ],
   "source": "openverse",
-  "source_id": "fdac19a0-2304-4e44-8f77-a8dd503d8bc4",
-  "title": "Nasra Agil, owner Mogadishu's first",
-  "creator": "The African Union Mission in Somalia",
-  "creator_url": "",
+  "source_id": "25519672-3026-4208-9162-9863e3ec00a1",
+  "title": "Open Sign",
+  "creator": "Álvaro Serrano",
+  "creator_url": "https://stocksnap.io/author/34673",
   "license": "CC0 1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "landing_url": "https://www.rawpixel.com/image/3372982/free-photo-image-hijab-muslim-africa",
-  "provider": "rawpixel",
-  "attribution": "\"Nasra Agil, owner Mogadishu's first\" by The African Union Mission in Somalia is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "landing_url": "https://stocksnap.io/photo/open-sign-C6YGDZ1DSW",
+  "provider": "stocksnap",
+  "attribution": "\"Open Sign\" by Álvaro Serrano is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
   "attribution_required": false,
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"

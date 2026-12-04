@@ -12,10 +12,10 @@ module.exports = {
     body: `
 <form class="calc" id="heloc-calc" novalidate onsubmit="return false">
 <div class="calc__inputs"><h2>Your numbers</h2>
-<div class="field"><label for="hv">Estimated home value</label><div class="input"><span>$</span><input id="hv" name="hv" type="text" inputmode="decimal" value="500,000" aria-describedby="hv-err" autocomplete="off"></div><input type="range" data-for="hv" min="50000" max="2000000" step="5000" value="500,000" aria-label="Estimated home value slider" tabindex="-1"><span class="err" id="hv-err" role="alert"></span></div>
+<div class="field"><label for="hv">Estimated home value</label><div class="input"><span>$</span><input id="hv" name="hv" type="text" inputmode="decimal" value="500,000" aria-describedby="hv-err" autocomplete="off"></div><input type="range" data-for="hv" min="50000" max="2000000" step="5000" value="500000" aria-label="Estimated home value slider" tabindex="-1"><span class="err" id="hv-err" role="alert"></span></div>
 <div class="field"><label for="mb">Mortgage balance(s) owed</label><div class="input"><span>$</span><input id="mb" name="mb" type="text" inputmode="decimal" value="250,000" aria-describedby="mb-err mb-hint" autocomplete="off"></div><span class="hint" id="mb-hint">Include any existing second mortgage or HELOC balance.</span><span class="err" id="mb-err" role="alert"></span></div>
 <div class="field"><label for="cltv">Lender CLTV limit</label><div class="input"><select id="cltv" name="cltv" aria-describedby="cltv-hint"><option value="75">75%</option><option value="80" selected>80%</option><option value="85">85%</option><option value="90">90%</option></select></div><span class="hint" id="cltv-hint">Many lenders cap combined loan-to-value between 80% and 90%.</span></div>
-<div class="field"><label for="draw">Amount you plan to draw</label><div class="input"><span>$</span><input id="draw" name="draw" type="text" inputmode="decimal" value="50,000" aria-describedby="draw-err" autocomplete="off"></div><input type="range" data-for="draw" min="0" max="500000" step="1000" value="50,000" aria-label="Amount you plan to draw slider" tabindex="-1"><span class="err" id="draw-err" role="alert"></span></div>
+<div class="field"><label for="draw">Amount you plan to draw</label><div class="input"><span>$</span><input id="draw" name="draw" type="text" inputmode="decimal" value="50,000" aria-describedby="draw-err" autocomplete="off"></div><input type="range" data-for="draw" min="0" max="500000" step="1000" value="50000" aria-label="Amount you plan to draw slider" tabindex="-1"><span class="err" id="draw-err" role="alert"></span></div>
 <div class="field"><label for="rate">Assumed interest rate</label><div class="input"><input id="rate" name="rate" type="text" inputmode="decimal" value="8.5" aria-describedby="rate-err rate-hint" autocomplete="off"><span>%</span></div><input type="range" data-for="rate" min="2" max="15" step="0.125" value="8.5" aria-label="Assumed interest rate slider" tabindex="-1"><span class="hint" id="rate-hint">Annual rate. Most HELOC rates are variable.</span><span class="err" id="rate-err" role="alert"></span></div>
 <div class="field"><label for="rterm">Repayment period</label><div class="input"><select id="rterm" name="rterm"><option value="10">10 years</option><option value="15">15 years</option><option value="20" selected>20 years</option></select></div></div>
 <div class="calc__actions"><button type="reset" class="btn btn--secondary btn--sm" id="calc-reset">Reset to example</button></div>
@@ -76,7 +76,7 @@ module.exports = {
     else if(r.drawExceedsLine){note.textContent='Your planned draw is larger than the estimated maximum line of '+m(r.maxLine)+'.'; note.className='calc__note is-warn';}
     else note.textContent='Current CLTV: '+Math.round(r.cltvNow)+'%. After drawing '+m(x.draw)+': '+Math.round(r.cltvAfterDraw)+'%.';
   }
-  f.addEventListener('input',function(e){var t=e.target; if(t.type==='range'){var o=$(t.getAttribute('data-for')); o.value=Number(t.value).toLocaleString('en-US');} else {var s=f.querySelector('input[type=range][data-for="'+t.id+'"]'); if(s){var v=Number(String(t.value).replace(/[$,%\s]/g,'')); if(isFinite(v)) s.value=v;}} calc();});
+  f.addEventListener('input',function(e){var t=e.target; if(t.type==='range'){var o=$(t.getAttribute('data-for')); o.value=Number(t.value).toLocaleString('en-US');} else {var s=f.querySelector('input[type=range][data-for="'+t.id+'"]'); if(s){var v=Number(String(t.value).replace(/[$,%\\s]/g,'')); if(isFinite(v)) s.value=v;}} calc();});
   f.addEventListener('change',calc);
   f.addEventListener('reset',function(){setTimeout(function(){f.querySelectorAll('input[type=range]').forEach(function(s){var o=$(s.getAttribute('data-for')); s.value=Number(String(o.value).replace(/,/g,''));}); calc();},0);});
   calc();
@@ -84,7 +84,7 @@ module.exports = {
 </script>`,
     faqs: [
         { q: 'What CLTV should I use in the HELOC calculator?', a: 'Many lenders cap combined loan-to-value between 80% and 90% for a primary residence. Start with 80% for a conservative estimate, then check what lenders you are considering actually offer for your credit profile.' },
-        { q: 'Why is my estimated line negative?', a: 'Your existing mortgage balance is above the CLTV limit you selected, so there is no room for a line under that limit. Try a higher CLTV only if lenders you are considering offer it.' },
+        { q: 'Why does the calculator show $0 available?', a: 'Your existing mortgage balance is above the CLTV limit you selected, so there is no room for a line under that limit. Try a higher CLTV only if lenders you are considering offer it.' },
         { q: 'Is the interest-only payment what I will actually pay?', a: 'It is an estimate at the rate you entered. Most HELOC rates are variable, some lenders require principal payments during the draw period, and the rate during repayment may differ.' },
     ],
     related: [

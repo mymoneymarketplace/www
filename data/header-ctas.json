@@ -1,0 +1,83 @@
+{
+ "_comment": "Partner buttons that the legacy page headers carried on main (recorded before the shared header replaced them). apply-design-system.js renders them in the shared header with the same href, label and rel.",
+ "/business-loans/": {
+  "href": "https://lendmatecapital.com?utm_source=mmm&utm_medium=organic&utm_campaign=business-loans-hub",
+  "label": "Get Funded",
+  "rel": "nofollow sponsored"
+ },
+ "/credit-cards/0-apr/": {
+  "href": "https://www.cardratings.com/bestcards/0-apr-credit-cards.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ },
+ "/credit-cards/airline-miles/": {
+  "href": "https://www.cardratings.com/bestcards/airline-miles-credit-cards.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ },
+ "/credit-cards/balance-transfer/": {
+  "href": "https://www.cardratings.com/bestcards/balance-transfer-credit-cards.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ },
+ "/credit-cards/business/": {
+  "href": "https://www.cardratings.com/bestcards/business-credit-cards.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ },
+ "/credit-cards/cash-back/": {
+  "href": "https://www.cardratings.com/bestcards/cash-back-credit-cards.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ },
+ "/credit-cards/credit-builder/": {
+  "href": "https://www.cardratings.com/bestcards/credit-builder.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ },
+ "/credit-cards/gas/": {
+  "href": "https://www.cardratings.com/bestcards/gas-rebate-cards.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ },
+ "/credit-cards/hotel/": {
+  "href": "https://www.cardratings.com/bestcards/hotel-credit-cards.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ },
+ "/credit-cards/": {
+  "href": "https://www.cardratings.com/bestcards/cash-back-credit-cards.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ },
+ "/credit-cards/low-interest/": {
+  "href": "https://www.cardratings.com/bestcards/low-interest-cards.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ },
+ "/credit-cards/no-annual-fee/": {
+  "href": "https://www.cardratings.com/bestcards/no-annual-fee-credit-cards.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ },
+ "/credit-cards/no-foreign-fee/": {
+  "href": "https://www.cardratings.com/bestcards/no-foreign-transaction-fee.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ },
+ "/credit-cards/premium/": {
+  "href": "https://www.cardratings.com/bestcards/premium-credit-cards.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ },
+ "/credit-cards/rewards/": {
+  "href": "https://www.cardratings.com/bestcards/rewards-cards.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ },
+ "/credit-cards/travel-rewards/": {
+  "href": "https://www.cardratings.com/bestcards/travel-rewards-cards.php?src=705663",
+  "label": "Compare Cards",
+  "rel": "nofollow sponsored noopener"
+ }
+}

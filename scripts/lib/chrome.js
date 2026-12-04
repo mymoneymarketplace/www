@@ -63,7 +63,9 @@ function logoImg(h = 40) {
     return `<img src="/assets/brand/logo-${h === 40 ? 80 : 80}.webp" alt="My Money Marketplace" width="${Math.round(h * 299 / 80)}" height="${h}">`;
 }
 
-function header(route = '/') {
+// cta (optional): a partner button carried over unchanged from a legacy page header
+// { href, label, rel, cls } -- href/rel exactly as they were, so UTM/affiliate tracking is preserved.
+function header(route = '/', cta = null) {
     const items = NAV.map((n, i) => {
         const cur = isCurrent(n, route);
         const panel = n.links.map(([t, h, d]) => `<a href="${h}">${esc(t)}<small>${esc(d)}</small></a>`).join('')
@@ -74,8 +76,8 @@ function header(route = '/') {
 <header class="mmm-header">
 <div class="mmm-header__inner">
 <a class="mmm-logo" href="/" aria-label="My Money Marketplace home">${logoImg(40)}</a>
-<nav class="mmm-nav" aria-label="Primary">${items}</nav>
-<div class="mmm-header__tools"><a class="mmm-btn-tool" href="/calculators/" aria-label="Financial calculators">${icon('calculator', 16)}<span>Calculators</span></a></div>
+<nav class="mmm-nav" aria-label="Primary">${items}${cta ? `<a class="mmm-nav__partner" href="${cta.href}" rel="${cta.rel}" data-cta="header-mobile">${cta.label}</a>` : ''}</nav>
+<div class="mmm-header__tools">${cta ? `<a class="mmm-btn-partner" href="${cta.href}" rel="${cta.rel}" data-cta="header">${cta.label}</a>` : ''}<a class="mmm-btn-tool" href="/calculators/" aria-label="Financial calculators">${icon('calculator', 16)}<span>Calculators</span></a></div>
 <button class="mmm-menu-btn" type="button" aria-label="Open menu" aria-expanded="false">${icon('menu', 24)}</button>
 </div>
 </header><!--/mmm:header-->`;
@@ -88,7 +90,9 @@ function crumbs(items) { // items: [[label, href|null], ...] including Home
     return `<!--mmm:crumbs--><nav class="mmm-crumbs" aria-label="Breadcrumb"><ol>${li}</ol></nav><!--/mmm:crumbs-->`;
 }
 
-const DISCLOSURE = 'My Money Marketplace publishes financial education and comparison guides. We have affiliated business relationships with Lendmate Capital, National HELOC and FundRock Capital, and we may receive compensation when you click links to partner products, including credit card offers. Affiliated companies are not independent recommendations. We do not originate loans and do not provide financial, legal or tax advice. Rates, terms and eligibility are set by each provider and can change.';
+// Superset of every disclosure the legacy page footers carried (advertiser disclosure from the card pages,
+// SBA origination note from the SBA/product pages, "not a lender" note from the business-loans hub).
+const DISCLOSURE = '<strong>Advertiser Disclosure:</strong> My Money Marketplace publishes financial education and comparison guides. Some offers on this site are from companies that compensate us. We have affiliated business relationships with Lendmate Capital, National HELOC and FundRock Capital, and we may receive compensation when you click links to partner products, including credit card offers. This may influence which products we write about and where they appear, but it does not affect our editorial integrity or recommendations. Affiliated companies are not independent recommendations. This site is not a lender and does not make credit decisions. We do not originate loans, including SBA loans; SBA loan applications are processed through SBA-authorized lenders. We do not provide financial, legal or tax advice. Rates, terms and eligibility are set by each provider and can change without notice; review the full terms on the provider&rsquo;s website before applying.';
 
 function footer() {
     const col = (title, links) => `<div><h2>${title}</h2><ul>${links.map(([t, h]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul></div>`;

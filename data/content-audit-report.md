@@ -1,6 +1,6 @@
 # Content Audit Report
 
-_Generated: 2026-12-04T19:09:19.326Z · Duration: 0.9s · Pages scanned: 139_
+_Generated: 2026-12-04T21:10:25.704Z · Duration: 0.8s · Pages scanned: 139_
 
 ## Summary
 
@@ -106,9 +106,9 @@ _Generated: 2026-12-04T19:09:19.326Z · Duration: 0.9s · Pages scanned: 139_
 
 8 issues.
 
-- **[MEDIUM]** `/calculators` — Low word count: 511 words (<800)
+- **[MEDIUM]** `/calculators` — Low word count: 590 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/contact` — Low word count: 652 words (<800)
+- **[MEDIUM]** `/contact` — Low word count: 723 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
 - **[MEDIUM]** `/sba-loans/bad-credit` — Missing non-origination disclosure on SBA page
   - _Fix:_ Add "MMM does not originate SBA loans..." text somewhere on the page
@@ -170,8 +170,8 @@ Top 25 issues to fix first (by severity):
 3. **[HIGH]** `/sba-loans/cpas` _(cross-page-leakage)_ — Industry term "book of business" (from /insurance-agencies/) in program-card text: "Right for: rarely used; CPA firm capital is almost entirely intangible (book of business, staff, technology subscription..."
 4. **[HIGH]** `/sba-loans/pet-care` _(cross-page-leakage)_ — Industry term "veterinary" (from /veterinarians/) in <h3>: "Distinct from veterinary medicine"
 5. **[HIGH]** `/sba-loans/pet-care` _(cross-page-leakage)_ — Industry term "daycare" (from /child-care/) in program-card text: "Right for: facility buildouts for boarding and daycare, acquisitions, multi-location expansion...."
-6. **[MEDIUM]** `/calculators` _(structural)_ — Low word count: 511 words (<800)
-7. **[MEDIUM]** `/contact` _(structural)_ — Low word count: 652 words (<800)
+6. **[MEDIUM]** `/calculators` _(structural)_ — Low word count: 590 words (<800)
+7. **[MEDIUM]** `/contact` _(structural)_ — Low word count: 723 words (<800)
 8. **[MEDIUM]** `/sba-loans/accounting` _(cross-page-leakage)_ — Industry term "cpa firm" (from /cpas/) appears in body prose (outside links and headings)
 9. **[MEDIUM]** `/sba-loans/auto-body` _(cross-page-leakage)_ — Industry term "auto repair" (from /auto-repair/) appears in body prose (outside links and headings)
 10. **[MEDIUM]** `/sba-loans/auto-body` _(cross-page-leakage)_ — Industry term "mechanical repair" (from /auto-repair/) appears in body prose (outside links and headings)
