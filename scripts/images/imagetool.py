@@ -34,11 +34,18 @@ LICENSE_URLS = {'cc0': 'https://creativecommons.org/publicdomain/zero/1.0/',
 UA = {'User-Agent': 'mmm-imagetool/1.0'}
 
 
-def get(url, binary=False):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=90) as r:
-        data = r.read()
-    return data if binary else json.loads(data)
+def get(url, binary=False, tries=5):
+    import time, urllib.error
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=90) as r:
+                data = r.read()
+            return data if binary else json.loads(data)
+        except urllib.error.HTTPError as e:  # Openverse rate limit: back off and retry
+            if e.code != 429 or i == tries - 1:
+                raise
+            time.sleep(int(e.headers.get('Retry-After') or 0) or 15 * (i + 1))
 
 
 def load():

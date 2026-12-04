@@ -75,6 +75,32 @@
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
+ "calculators-heloc": {
+  "files": [
+   "calculators-heloc-480.webp",
+   "calculators-heloc-960.webp",
+   "calculators-heloc-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Single-story stucco home with a paver driveway, two-car garage, and front lawn",
+  "pages": [
+   "/calculators/heloc/"
+  ],
+  "source": "openverse",
+  "source_id": "427ed66e-b5da-403f-b32a-5bf2ce34953e",
+  "title": "Modern house, real estate",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/6037757/photo-image-public-domain-house-home",
+  "provider": "rawpixel",
+  "attribution": "\"Modern house, real estate\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "cc": {
   "files": [
    "cc-480.webp",
@@ -481,6 +507,32 @@
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
+ "cc-costco-members": {
+  "files": [
+   "cc-costco-members-480.webp",
+   "cc-costco-members-960.webp",
+   "cc-costco-members-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Long aisle of wine bottles in a warehouse club store",
+  "pages": [
+   "/credit-cards/costco-members/"
+  ],
+  "source": "openverse",
+  "source_id": "70932953-f115-4f7a-989e-535eb984501a",
+  "title": "Wine bottles Costco warehouse shop",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/6113354/photo-image-public-domain-free-wine",
+  "provider": "rawpixel",
+  "attribution": "\"Wine bottles Costco warehouse shop\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "cc-credit-builder": {
   "files": [
    "cc-credit-builder-480.webp",
@@ -627,6 +679,32 @@
   "landing_url": "https://stocksnap.io/photo/doctor-looking-GSBJXWRSDV",
   "provider": "stocksnap",
   "attribution": "\"Doctor Looking\" by EVG Photos is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-doordash-drivers": {
+  "files": [
+   "cc-doordash-drivers-480.webp",
+   "cc-doordash-drivers-960.webp",
+   "cc-doordash-drivers-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Stacks of pizza delivery boxes ready to go out",
+  "pages": [
+   "/credit-cards/doordash-drivers/"
+  ],
+  "source": "openverse",
+  "source_id": "26d96127-6e48-44dd-9a9a-b70cb5346421",
+  "title": "",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5940411/free-public-domain-cc0-photo",
+  "provider": "rawpixel",
+  "attribution": "This work is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
   "attribution_required": false,
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
@@ -983,6 +1061,32 @@
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
+ "cc-hvac-technicians": {
+  "files": [
+   "cc-hvac-technicians-480.webp",
+   "cc-hvac-technicians-960.webp",
+   "cc-hvac-technicians-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Row of outdoor air-conditioning condenser units beside a brick building",
+  "pages": [
+   "/credit-cards/hvac-technicians/"
+  ],
+  "source": "openverse",
+  "source_id": "d7ed30ae-d21e-4c5a-8166-192bfff9e61f",
+  "title": "",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5945960/free-public-domain-cc0-photo",
+  "provider": "rawpixel",
+  "attribution": "This work is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "cc-instacart-shoppers": {
   "files": [
    "cc-instacart-shoppers-480.webp",
@@ -1284,6 +1388,32 @@
   "attribution": "\"Person Walking\" by World Travel Adventures is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
   "attribution_required": false,
   "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-pharmacists": {
+  "files": [
+   "cc-pharmacists-480.webp",
+   "cc-pharmacists-960.webp",
+   "cc-pharmacists-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Historic black-and-white photo of pharmacists at work behind a drugstore counter",
+  "pages": [
+   "/credit-cards/pharmacists/"
+  ],
+  "source": "openverse",
+  "source_id": "410ca6f7-70ed-4f00-ac27-e735485f1055",
+  "title": "Pharmacists People's Drug Store, 7th",
+  "creator": "libraryofcongress",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/7006216/photo-image-medicine-people-pharmacy",
+  "provider": "rawpixel",
+  "attribution": "\"Pharmacists People's Drug Store, 7th\" by libraryofcongress is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP; scan border trimmed",
   "retrieved": "2026-12-04"
  },
  "cc-photographers": {
@@ -1971,6 +2101,56 @@
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
+ "personal-loans": {
+  "files": [
+   "personal-loans-480.webp",
+   "personal-loans-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Smiling man in a red sweater sitting against a painted cinderblock wall using a laptop",
+  "pages": [
+   "/personal-loans/"
+  ],
+  "source": "openverse",
+  "source_id": "6dffd59d-0d6d-4495-a918-aa033431e4f5",
+  "title": "Man Laptop",
+  "creator": "Bruce Mars",
+  "creator_url": "https://stocksnap.io/author/brucemars",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/man-laptop-QFFNHZV7SA",
+  "provider": "stocksnap",
+  "attribution": "\"Man Laptop\" by Bruce Mars is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "personal-loans-bad-credit": {
+  "files": [
+   "personal-loans-bad-credit-480.webp",
+   "personal-loans-bad-credit-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Woman at a table looking at an app on her smartphone",
+  "pages": [
+   "/personal-loans/bad-credit/"
+  ],
+  "source": "openverse",
+  "source_id": "88c73d4b-7a97-4359-8ac7-3a970b90bee2",
+  "title": "Woman Girl",
+  "creator": "Benjamin Child",
+  "creator_url": "https://stocksnap.io/author/28954",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/woman-girl-G3W62T63KD",
+  "provider": "stocksnap",
+  "attribution": "\"Woman Girl\" by Benjamin Child is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "personal-loans-debt-consolidation": {
   "files": [
    "personal-loans-debt-consolidation-480.webp",
@@ -2325,6 +2505,32 @@
   "attribution": "Photo by Andrea Piacquadio on Pexels",
   "attribution_required": false,
   "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-bad-credit": {
+  "files": [
+   "sba-bad-credit-480.webp",
+   "sba-bad-credit-960.webp",
+   "sba-bad-credit-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Butcher shop counter with a glass display case of fresh meat and staff working behind it",
+  "pages": [
+   "/sba-loans/bad-credit/"
+  ],
+  "source": "openverse",
+  "source_id": "8416660f-8c2e-40e6-af12-59f95e499307",
+  "title": "Butcher shop",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5975314/butcher-shop",
+  "provider": "rawpixel",
+  "attribution": "\"Butcher shop\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
  "sba-beauty-salons": {
@@ -2710,6 +2916,32 @@
   "landing_url": "https://stocksnap.io/photo/business-meeting-SKBXLJOILI",
   "provider": "stocksnap",
   "attribution": "\"Business Meeting\" by Christina Morillo is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-no-collateral": {
+  "files": [
+   "sba-no-collateral-480.webp",
+   "sba-no-collateral-960.webp",
+   "sba-no-collateral-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Customers ordering at the window of a silver food truck with a chalkboard menu",
+  "pages": [
+   "/sba-loans/no-collateral/"
+  ],
+  "source": "openverse",
+  "source_id": "550cb97f-7b23-4e37-8b9c-5c08459a099e",
+  "title": "ood truck burgers",
+  "creator": "Jakub Kapusnak",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/447860/free-photo-image-food-truck-stall-queue",
+  "provider": "rawpixel",
+  "attribution": "\"ood truck burgers\" by Jakub Kapusnak is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
   "attribution_required": false,
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
