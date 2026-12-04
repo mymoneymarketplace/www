@@ -1,4 +1,55 @@
 {
+ "calculators": {
+  "files": [
+   "calculators-480.webp",
+   "calculators-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Person writing notes in a notebook while using a desk calculator beside binders and paperwork",
+  "pages": [
+   "/calculators/"
+  ],
+  "source": "openverse",
+  "source_id": "cb251e7e-6a2c-4217-bc06-8afbaa5a1f7a",
+  "title": "Calculator Calendar",
+  "creator": "Tevarak",
+  "creator_url": "https://stocksnap.io/account",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/calculator-calendar-RFVHCUGML3",
+  "provider": "stocksnap",
+  "attribution": "\"Calculator Calendar\" by Tevarak is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "calculators-dscr": {
+  "files": [
+   "calculators-dscr-480.webp",
+   "calculators-dscr-960.webp",
+   "calculators-dscr-987.webp"
+  ],
+  "width": 987,
+  "height": 658,
+  "alt": "Newly built two-story single-family house with an attached garage and a fresh lawn",
+  "pages": [
+   "/calculators/dscr/"
+  ],
+  "source": "openverse",
+  "source_id": "cab5df90-832d-46d2-ae31-880fd7b0f963",
+  "title": "Real estate & house image",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/6020841/photo-image-public-domain-plant-blue",
+  "provider": "rawpixel",
+  "attribution": "\"Real estate & house image\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "cc": {
   "files": [
    "cc-480.webp",
@@ -21,6 +72,31 @@
   "landing_url": "https://www.rawpixel.com/image/8809237/credit-card-payment-shopping",
   "provider": "rawpixel",
   "attribution": "\"Credit card payment, shopping\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-0-apr": {
+  "files": [
+   "cc-0-apr-480.webp",
+   "cc-0-apr-954.webp"
+  ],
+  "width": 954,
+  "height": 636,
+  "alt": "Green piggy bank, calculator, reading glasses and coins on a white wooden desk",
+  "pages": [
+   "/credit-cards/0-apr/"
+  ],
+  "source": "openverse",
+  "source_id": "11a8ff63-7ad4-4771-95f5-9f002ab9ba67",
+  "title": "Piggy Bank",
+  "creator": "Artsy Crafty",
+  "creator_url": "https://stocksnap.io/author/132198",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/piggy-bank-ZLEVSWFWZC",
+  "provider": "stocksnap",
+  "attribution": "\"Piggy Bank\" by Artsy Crafty is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
   "attribution_required": false,
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
@@ -76,6 +152,1040 @@
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
+ "cc-amazon-prime-members": {
+  "files": [
+   "cc-amazon-prime-members-480.webp",
+   "cc-amazon-prime-members-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Person signing for a delivery on a clipboard beside a sealed cardboard shipping box",
+  "pages": [
+   "/credit-cards/amazon-prime-members/"
+  ],
+  "source": "openverse",
+  "source_id": "a1e3312b-53fc-413a-8360-3635b68e65ee",
+  "title": "Clipboard Hand",
+  "creator": "Kristin Hardwick",
+  "creator_url": "https://www.kristinhardwick.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/clipboard-hand-TRKNLIGFAJ",
+  "provider": "stocksnap",
+  "attribution": "\"Clipboard Hand\" by Kristin Hardwick is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-amazon-sellers": {
+  "files": [
+   "cc-amazon-sellers-480.webp",
+   "cc-amazon-sellers-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Seller packing a cardboard shipping box at a worktable in a bright home studio",
+  "pages": [
+   "/credit-cards/amazon-sellers/"
+  ],
+  "source": "openverse",
+  "source_id": "6d8c6f90-6e4b-4998-a456-79afaba3e4ef",
+  "title": "Box Boxes",
+  "creator": "Bench Accounting",
+  "creator_url": "https://stocksnap.io/author/17216",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/box-boxes-WP1KHDXGOY",
+  "provider": "stocksnap",
+  "attribution": "\"Box Boxes\" by Bench Accounting is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-attorneys": {
+  "files": [
+   "cc-attorneys-480.webp",
+   "cc-attorneys-960.webp",
+   "cc-attorneys-1011.webp"
+  ],
+  "width": 1011,
+  "height": 674,
+  "alt": "Law books including a Closing Argument volume on a desk beside a US flag in a lawyer's office",
+  "pages": [
+   "/credit-cards/attorneys/"
+  ],
+  "source": "openverse",
+  "source_id": "90f0c4cb-7e94-448b-bee7-6d535d24c515",
+  "title": "Legal Books",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5969418/legal-books",
+  "provider": "rawpixel",
+  "attribution": "\"Legal Books\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-auto-mechanics": {
+  "files": [
+   "cc-auto-mechanics-480.webp",
+   "cc-auto-mechanics-960.webp",
+   "cc-auto-mechanics-1021.webp"
+  ],
+  "width": 1021,
+  "height": 681,
+  "alt": "Mechanic in a cap working on a vehicle's wheel assembly in a repair garage",
+  "pages": [
+   "/credit-cards/auto-mechanics/"
+  ],
+  "source": "openverse",
+  "source_id": "c45a9aa1-db75-4dea-bf65-66b1984efe9e",
+  "title": "Fleet Division Public Works Fleet",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/9676803/image-person-fire-public-domain",
+  "provider": "rawpixel",
+  "attribution": "\"Fleet Division Public Works Fleet\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-bad-credit": {
+  "files": [
+   "cc-bad-credit-480.webp",
+   "cc-bad-credit-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Woman holding her head in frustration while looking at a laptop at a white desk",
+  "pages": [
+   "/credit-cards/bad-credit/"
+  ],
+  "source": "openverse",
+  "source_id": "359b16bd-f81f-42ef-8933-95fb98dca76b",
+  "title": "Woman Working",
+  "creator": "Kristin Hardwick",
+  "creator_url": "https://www.kristinhardwick.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/woman-working-N8RN8GIKZH",
+  "provider": "stocksnap",
+  "attribution": "\"Woman Working\" by Kristin Hardwick is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-balance-transfer": {
+  "files": [
+   "cc-balance-transfer-480.webp",
+   "cc-balance-transfer-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Hand holding a financial calculator over paperwork on a desk",
+  "pages": [
+   "/credit-cards/balance-transfer/"
+  ],
+  "source": "openverse",
+  "source_id": "bd3c1d90-efdb-4703-9efb-eb5cb6fcd292",
+  "title": "Calculator Math",
+  "creator": "Michal Jarmoluk",
+  "creator_url": "https://stocksnap.io/author/34629",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/calculator-math-4O9OAU2YJL",
+  "provider": "stocksnap",
+  "attribution": "\"Calculator Math\" by Michal Jarmoluk is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-business": {
+  "files": [
+   "cc-business-480.webp",
+   "cc-business-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Cafe owner preparing drinks behind the counter of a small coffee shop",
+  "pages": [
+   "/credit-cards/business/"
+  ],
+  "source": "openverse",
+  "source_id": "5ae04fe0-f548-4101-8756-476dd1dc10fb",
+  "title": "People Man",
+  "creator": "Zachary Staines",
+  "creator_url": "https://stocksnap.io/author/16097",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/people-man-V5ZVS5WP3K",
+  "provider": "stocksnap",
+  "attribution": "\"People Man\" by Zachary Staines is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-cash-back": {
+  "files": [
+   "cc-cash-back-480.webp",
+   "cc-cash-back-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Hand holding out a blue credit card to pay at a checkout",
+  "pages": [
+   "/credit-cards/cash-back/"
+  ],
+  "source": "openverse",
+  "source_id": "4ce724ef-5a7b-4795-a0d7-cecd65ff3fce",
+  "title": "Creditcard Money",
+  "creator": "Michal Jarmoluk",
+  "creator_url": "https://stocksnap.io/author/34629",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/creditcard-money-71MH9ATF4S",
+  "provider": "stocksnap",
+  "attribution": "\"Creditcard Money\" by Michal Jarmoluk is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-college-students": {
+  "files": [
+   "cc-college-students-480.webp",
+   "cc-college-students-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "College students working together on a group project around a study table",
+  "pages": [
+   "/credit-cards/college-students/"
+  ],
+  "source": "openverse",
+  "source_id": "6746b100-3ae3-4acc-b0a8-dd8f76f70a04",
+  "title": "People Girls",
+  "creator": "Brodie Vissers",
+  "creator_url": "https://stocksnap.io/author/56036",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/people-girls-Y2AHVPYB51",
+  "provider": "stocksnap",
+  "attribution": "\"People Girls\" by Brodie Vissers is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-construction-workers": {
+  "files": [
+   "cc-construction-workers-480.webp",
+   "cc-construction-workers-960.webp",
+   "cc-construction-workers-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Construction worker in a blue hard hat and safety vest working on a building site",
+  "pages": [
+   "/credit-cards/construction-workers/"
+  ],
+  "source": "openverse",
+  "source_id": "9a6347c1-097a-4e64-a48b-78843de33408",
+  "title": "Construction worker full safety gear",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5928022/photo-image-public-domain-person-construction",
+  "provider": "rawpixel",
+  "attribution": "\"Construction worker full safety gear\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-content-creators": {
+  "files": [
+   "cc-content-creators-480.webp",
+   "cc-content-creators-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Woman filming with a video camera fitted with a shotgun microphone",
+  "pages": [
+   "/credit-cards/content-creators/"
+  ],
+  "source": "openverse",
+  "source_id": "d58b1785-831f-49dd-9ee4-761a517f6fe7",
+  "title": "Photographer Camera",
+  "creator": "Leeroy",
+  "creator_url": "https://www.lifeofpix.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/photographer-camera-LWKE5NGA77",
+  "provider": "stocksnap",
+  "attribution": "\"Photographer Camera\" by Leeroy is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-contractors": {
+  "files": [
+   "cc-contractors-480.webp",
+   "cc-contractors-960.webp",
+   "cc-contractors-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Contractor in a high-visibility vest marking up building plans on a clipboard at a job site",
+  "pages": [
+   "/credit-cards/contractors/"
+  ],
+  "source": "openverse",
+  "source_id": "16050bfe-c11a-4e9b-9b91-6a3fa3e09431",
+  "title": "construction worker goes plans site",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5928035/photo-image-public-domain-hands-person",
+  "provider": "rawpixel",
+  "attribution": "\"construction worker goes plans site\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-credit-builder": {
+  "files": [
+   "cc-credit-builder-480.webp",
+   "cc-credit-builder-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Young man with a backpack checking his smartphone while walking outdoors",
+  "pages": [
+   "/credit-cards/credit-builder/"
+  ],
+  "source": "openverse",
+  "source_id": "1d621c35-e072-4860-94de-060c2265f2aa",
+  "title": "Smartphone Mobile",
+  "creator": "JESHOOTS.com",
+  "creator_url": "https://jeshoots.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/smartphone-mobile-2ZHFKWXCTQ",
+  "provider": "stocksnap",
+  "attribution": "\"Smartphone Mobile\" by JESHOOTS.com is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-debt-consolidation": {
+  "files": [
+   "cc-debt-consolidation-480.webp",
+   "cc-debt-consolidation-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Person at a desk reviewing printed paperwork with a pen in hand",
+  "pages": [
+   "/credit-cards/debt-consolidation/"
+  ],
+  "source": "openverse",
+  "source_id": "1c027f30-cb9a-4c97-a4a9-32aaaacb7dd4",
+  "title": "Paperwork Desk",
+  "creator": "Matt Moloney",
+  "creator_url": "https://mjmolo.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/paperwork-desk-3YJOHX53SQ",
+  "provider": "stocksnap",
+  "attribution": "\"Paperwork Desk\" by Matt Moloney is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-dentists": {
+  "files": [
+   "cc-dentists-480.webp",
+   "cc-dentists-954.webp"
+  ],
+  "width": 954,
+  "height": 636,
+  "alt": "Dentist in gloves examining a young patient's teeth in a dental chair",
+  "pages": [
+   "/credit-cards/dentists/"
+  ],
+  "source": "openverse",
+  "source_id": "22652458-5b32-4945-82a9-a98d208d1ca9",
+  "title": "Dentist Orthodontist",
+  "creator": "Michal Jarmoluk",
+  "creator_url": "https://stocksnap.io/author/34629",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/dentist-orthodontist-YXEEJ34DKF",
+  "provider": "stocksnap",
+  "attribution": "\"Dentist Orthodontist\" by Michal Jarmoluk is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-dining-out": {
+  "files": [
+   "cc-dining-out-480.webp",
+   "cc-dining-out-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Two friends raising glasses of red wine over dinner at a restaurant table",
+  "pages": [
+   "/credit-cards/dining-out/"
+  ],
+  "source": "openverse",
+  "source_id": "886114fd-2a93-45e1-8932-2a7e80cf473d",
+  "title": "Friends Dinner",
+  "creator": "Bruce Mars",
+  "creator_url": "https://stocksnap.io/author/brucemars",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/friends-dinner-RRSDBIHUMS",
+  "provider": "stocksnap",
+  "attribution": "\"Friends Dinner\" by Bruce Mars is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-disney-families": {
+  "files": [
+   "cc-disney-families-480.webp",
+   "cc-disney-families-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Parents holding hands with their young child at the edge of the surf on a sunny beach",
+  "pages": [
+   "/credit-cards/disney-families/"
+  ],
+  "source": "openverse",
+  "source_id": "7ec28190-41e9-461e-8b41-1a87849bef1c",
+  "title": "People Family",
+  "creator": "Natalya Zaritskaya",
+  "creator_url": "https://stocksnap.io/author/34828",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/people-family-Z59RZ5SREK",
+  "provider": "stocksnap",
+  "attribution": "\"People Family\" by Natalya Zaritskaya is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-doctors": {
+  "files": [
+   "cc-doctors-480.webp",
+   "cc-doctors-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Three doctors in scrubs and a white coat reviewing an X-ray together in a clinic",
+  "pages": [
+   "/credit-cards/doctors/"
+  ],
+  "source": "openverse",
+  "source_id": "d7a2c748-9f1f-4f87-abe1-bcd9fe996df1",
+  "title": "Doctor Looking",
+  "creator": "EVG Photos",
+  "creator_url": "https://evgphotos.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/doctor-looking-GSBJXWRSDV",
+  "provider": "stocksnap",
+  "attribution": "\"Doctor Looking\" by EVG Photos is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-electricians": {
+  "files": [
+   "cc-electricians-480.webp",
+   "cc-electricians-958.webp"
+  ],
+  "width": 958,
+  "height": 639,
+  "alt": "Electrician in a white hard hat and glasses fitting a wall socket",
+  "pages": [
+   "/credit-cards/electricians/"
+  ],
+  "source": "openverse",
+  "source_id": "56f80962-bc27-468d-8b8d-b467586a52a2",
+  "title": "Electrician Electricity",
+  "creator": "Michal Jarmoluk",
+  "creator_url": "https://stocksnap.io/author/34629",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/electrician-electricity-QJ55PI34SY",
+  "provider": "stocksnap",
+  "attribution": "\"Electrician Electricity\" by Michal Jarmoluk is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-etsy-sellers": {
+  "files": [
+   "cc-etsy-sellers-480.webp",
+   "cc-etsy-sellers-808.webp"
+  ],
+  "width": 808,
+  "height": 539,
+  "alt": "Artisan's hands shaping a tall clay vase on a pottery wheel",
+  "pages": [
+   "/credit-cards/etsy-sellers/"
+  ],
+  "source": "openverse",
+  "source_id": "0f85caae-65db-495a-9864-610e9dff1408",
+  "title": "People Hand",
+  "creator": "yugixel",
+  "creator_url": "https://stocksnap.io/author/51577",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/people-hand-YCQ48YHIVO",
+  "provider": "stocksnap",
+  "attribution": "\"People Hand\" by yugixel is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-first-time-homebuyers": {
+  "files": [
+   "cc-first-time-homebuyers-480.webp",
+   "cc-first-time-homebuyers-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "House key with a keyring hanging in the lock of an open front door",
+  "pages": [
+   "/credit-cards/first-time-homebuyers/"
+  ],
+  "source": "openverse",
+  "source_id": "deb7b5c9-590d-41e2-9b6c-7c7196d45f7d",
+  "title": "Keys Door",
+  "creator": "WDnet Studio",
+  "creator_url": "https://stocksnap.io/author/30770",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/keys-door-Z1TKDI29FZ",
+  "provider": "stocksnap",
+  "attribution": "\"Keys Door\" by WDnet Studio is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-fitness-enthusiasts": {
+  "files": [
+   "cc-fitness-enthusiasts-480.webp",
+   "cc-fitness-enthusiasts-810.webp"
+  ],
+  "width": 810,
+  "height": 540,
+  "alt": "Woman doing a dumbbell curl in a gym with weight racks behind her",
+  "pages": [
+   "/credit-cards/fitness-enthusiasts/"
+  ],
+  "source": "openverse",
+  "source_id": "a9541001-99a6-4fd4-ac30-78a90dfdfe94",
+  "title": "Girl Gym",
+  "creator": "Khusen Rustamov",
+  "creator_url": "https://stocksnap.io/author/34661",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/girl-gym-00RNNUWGLM",
+  "provider": "stocksnap",
+  "attribution": "\"Girl Gym\" by Khusen Rustamov is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-food-truck-owners": {
+  "files": [
+   "cc-food-truck-owners-480.webp",
+   "cc-food-truck-owners-960.webp",
+   "cc-food-truck-owners-1021.webp"
+  ],
+  "width": 1021,
+  "height": 681,
+  "alt": "Two food truck workers in aprons preparing orders inside a mobile kitchen",
+  "pages": [
+   "/credit-cards/food-truck-owners/"
+  ],
+  "source": "openverse",
+  "source_id": "713b1ddf-2819-4c42-80c0-b47299cfbf61",
+  "title": "Food truck MED Week 2020",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/9658972/image-people-face-mask-women",
+  "provider": "rawpixel",
+  "attribution": "\"Food truck MED Week 2020\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-foodies": {
+  "files": [
+   "cc-foodies-480.webp",
+   "cc-foodies-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Vendors cooking and selling dishes from boats at a busy floating food market",
+  "pages": [
+   "/credit-cards/foodies/"
+  ],
+  "source": "openverse",
+  "source_id": "e14697fc-8256-4d7f-8e8d-fbefe368404b",
+  "title": "Asian Food",
+  "creator": "Harvey Enrile",
+  "creator_url": "https://stocksnap.io/author/491",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/asian-food-E6A55845C9",
+  "provider": "stocksnap",
+  "attribution": "\"Asian Food\" by Harvey Enrile is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-freelancers": {
+  "files": [
+   "cc-freelancers-480.webp",
+   "cc-freelancers-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "People working on laptops at shared tables in a sunny coworking cafe",
+  "pages": [
+   "/credit-cards/freelancers/"
+  ],
+  "source": "openverse",
+  "source_id": "c3358c2e-b569-4088-970f-f2096f721691",
+  "title": "Woman Working",
+  "creator": "Helena Lopes",
+  "creator_url": "https://instagram.com/helena_wlt",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/woman-working-8LHTBAZW32",
+  "provider": "stocksnap",
+  "attribution": "\"Woman Working\" by Helena Lopes is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-frequent-flyers": {
+  "files": [
+   "cc-frequent-flyers-480.webp",
+   "cc-frequent-flyers-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Travelers with luggage riding a moving walkway through a glass airport terminal",
+  "pages": [
+   "/credit-cards/frequent-flyers/"
+  ],
+  "source": "openverse",
+  "source_id": "a40892c3-edb4-4e2c-9705-7b39cb914404",
+  "title": "Airport Travel",
+  "creator": "Negative Space",
+  "creator_url": "https://stocksnap.io/author/4440",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/airport-travel-GLR3UURE7M",
+  "provider": "stocksnap",
+  "attribution": "\"Airport Travel\" by Negative Space is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-gamers": {
+  "files": [
+   "cc-gamers-480.webp",
+   "cc-gamers-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Two players holding game controllers in front of a TV showing a soccer video game",
+  "pages": [
+   "/credit-cards/gamers/"
+  ],
+  "source": "openverse",
+  "source_id": "9ec01c2e-b00d-4c0c-873c-46d308bb45d5",
+  "title": "Video Games",
+  "creator": "JESHOOTS.com",
+  "creator_url": "https://jeshoots.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/video-games-YU7ENGR6EK",
+  "provider": "stocksnap",
+  "attribution": "\"Video Games\" by JESHOOTS.com is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-gas": {
+  "files": [
+   "cc-gas-480.webp",
+   "cc-gas-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Single fuel pump at a roadside gas station with snowy mountains behind",
+  "pages": [
+   "/credit-cards/gas/"
+  ],
+  "source": "openverse",
+  "source_id": "91994963-abf9-47f9-95b0-4dc7e40e06c0",
+  "title": "Gas Station",
+  "creator": "Mahkeo",
+  "creator_url": "https://stocksnap.io/author/45286",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/gas-station-7N3ECBQT2J",
+  "provider": "stocksnap",
+  "attribution": "\"Gas Station\" by Mahkeo is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-gas-stations": {
+  "files": [
+   "cc-gas-stations-480.webp",
+   "cc-gas-stations-960.webp",
+   "cc-gas-stations-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Close-up of fuel nozzles hanging on a gas station pump",
+  "pages": [
+   "/credit-cards/gas-stations/"
+  ],
+  "source": "openverse",
+  "source_id": "9074b4cd-ba33-4514-93a7-ca02d63554a6",
+  "title": "Pump gas station",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5919541/photo-image-public-domain-free-city",
+  "provider": "rawpixel",
+  "attribution": "\"Pump gas station\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-groceries": {
+  "files": [
+   "cc-groceries-480.webp",
+   "cc-groceries-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Shopper handing an apple to a vendor across a produce stall with a weighing scale",
+  "pages": [
+   "/credit-cards/groceries/"
+  ],
+  "source": "openverse",
+  "source_id": "defea093-df99-42f0-996c-8840958ea5d8",
+  "title": "Guy Man",
+  "creator": "Erik Scheel",
+  "creator_url": "https://stocksnap.io/author/30656",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/guy-man-HGWAXJFSVV",
+  "provider": "stocksnap",
+  "attribution": "\"Guy Man\" by Erik Scheel is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-homeowners": {
+  "files": [
+   "cc-homeowners-480.webp",
+   "cc-homeowners-931.webp"
+  ],
+  "width": 931,
+  "height": 621,
+  "alt": "Man in work overalls painting a living room wall yellow with a roller",
+  "pages": [
+   "/credit-cards/homeowners/"
+  ],
+  "source": "openverse",
+  "source_id": "e1fed958-c267-492f-aef1-6eba2678ac70",
+  "title": "Guy Man",
+  "creator": "Michal Jarmoluk",
+  "creator_url": "https://stocksnap.io/author/34629",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/guy-man-Q67DPDQSC1",
+  "provider": "stocksnap",
+  "attribution": "\"Guy Man\" by Michal Jarmoluk is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-hotel": {
+  "files": [
+   "cc-hotel-480.webp",
+   "cc-hotel-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Modern hotel room with a bed, wall-mounted TV, desk and wooden floors",
+  "pages": [
+   "/credit-cards/hotel/"
+  ],
+  "source": "openverse",
+  "source_id": "255a7c3a-1ba1-4585-ac07-e5939d91794f",
+  "title": "Hotel Room",
+  "creator": "Travel Adventures",
+  "creator_url": "https://stocksnap.io/author/183665",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/hotel-room-DGBAEIS339",
+  "provider": "stocksnap",
+  "attribution": "\"Hotel Room\" by Travel Adventures is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-instacart-shoppers": {
+  "files": [
+   "cc-instacart-shoppers-480.webp",
+   "cc-instacart-shoppers-960.webp",
+   "cc-instacart-shoppers-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Shopper in a striped sweater carrying a wooden crate of fresh zucchini through a grocery store",
+  "pages": [
+   "/credit-cards/instacart-shoppers/"
+  ],
+  "source": "openverse",
+  "source_id": "1947950a-0255-4c63-be71-c1ecc1af84eb",
+  "title": "",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5951649/free-public-domain-cc0-photo",
+  "provider": "rawpixel",
+  "attribution": "This work is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-insurance-agents": {
+  "files": [
+   "cc-insurance-agents-480.webp",
+   "cc-insurance-agents-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Agent and client shaking hands across a desk with a folder and coffee cup",
+  "pages": [
+   "/credit-cards/insurance-agents/"
+  ],
+  "source": "openverse",
+  "source_id": "258657f8-c9f4-4ea8-947b-fa9dad20ad52",
+  "title": "Work Business",
+  "creator": "Kristin Hardwick",
+  "creator_url": "https://www.kristinhardwick.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/work-business-J5LXKNDREC",
+  "provider": "stocksnap",
+  "attribution": "\"Work Business\" by Kristin Hardwick is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-landscapers": {
+  "files": [
+   "cc-landscapers-480.webp",
+   "cc-landscapers-960.webp",
+   "cc-landscapers-1021.webp"
+  ],
+  "width": 1021,
+  "height": 681,
+  "alt": "Landscaper in work trousers pushing a petrol lawn mower across a freshly cut lawn",
+  "pages": [
+   "/credit-cards/landscapers/"
+  ],
+  "source": "openverse",
+  "source_id": "e08820e3-1f90-4cd4-a3d0-d4166ad6dbce",
+  "title": "Free man lawn mower image",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5927704/photo-image-public-domain-people-free",
+  "provider": "rawpixel",
+  "attribution": "\"Free man lawn mower image\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-low-interest": {
+  "files": [
+   "cc-low-interest-480.webp",
+   "cc-low-interest-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Calculator resting on a printed financial chart beside an open laptop",
+  "pages": [
+   "/credit-cards/low-interest/"
+  ],
+  "source": "openverse",
+  "source_id": "1a11f465-1a0d-4f20-ab35-5beac297bc8e",
+  "title": "Calculator Numbers",
+  "creator": "Negative Space",
+  "creator_url": "https://stocksnap.io/author/4440",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/calculator-numbers-Y2GUBQIPXD",
+  "provider": "stocksnap",
+  "attribution": "\"Calculator Numbers\" by Negative Space is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-medical-students": {
+  "files": [
+   "cc-medical-students-480.webp",
+   "cc-medical-students-954.webp"
+  ],
+  "width": 954,
+  "height": 636,
+  "alt": "Transparent human anatomy head model on display in a teaching room",
+  "pages": [
+   "/credit-cards/medical-students/"
+  ],
+  "source": "openverse",
+  "source_id": "6e65709a-dd71-418f-a434-0f96f0452c4e",
+  "title": "Human Anatomy",
+  "creator": "Jesse Orrico",
+  "creator_url": "https://stocksnap.io/author/27532",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/human-anatomy-1DHX1JVT3C",
+  "provider": "stocksnap",
+  "attribution": "\"Human Anatomy\" by Jesse Orrico is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-military": {
+  "files": [
+   "cc-military-480.webp",
+   "cc-military-960.webp",
+   "cc-military-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Soldiers in camouflage uniforms and rucksacks marching along a road during training",
+  "pages": [
+   "/credit-cards/military/"
+  ],
+  "source": "openverse",
+  "source_id": "588e14a8-3d12-4550-a419-fe7ad7d0baee",
+  "title": "Soldiers 2BCT 10th Mountain Division",
+  "creator": "U.S. Army",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/10995661/photo-image-mountain-public-domain",
+  "provider": "rawpixel",
+  "attribution": "\"Soldiers 2BCT 10th Mountain Division\" by U.S. Army is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-new-parents": {
+  "files": [
+   "cc-new-parents-480.webp",
+   "cc-new-parents-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Parent silhouetted against a sunlit window cradling a newborn baby",
+  "pages": [
+   "/credit-cards/new-parents/"
+  ],
+  "source": "openverse",
+  "source_id": "fc491ec7-19e9-47ec-9b88-bfd7f3453f7c",
+  "title": "Baby Child",
+  "creator": "Josh Willink",
+  "creator_url": "https://stocksnap.io/author/28599",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/baby-child-FI7Y6C9K7Z",
+  "provider": "stocksnap",
+  "attribution": "\"Baby Child\" by Josh Willink is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-no-annual-fee": {
+  "files": [
+   "cc-no-annual-fee-480.webp",
+   "cc-no-annual-fee-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Overhead view of hands typing on a laptop beside a leather wallet and a mug of tea",
+  "pages": [
+   "/credit-cards/no-annual-fee/"
+  ],
+  "source": "openverse",
+  "source_id": "0218a834-b33b-44cd-ac45-db544f2a94e9",
+  "title": "Top Laptop",
+  "creator": "Burst",
+  "creator_url": "https://burst.shopify.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/top-laptop-DWQKYDVEKD",
+  "provider": "stocksnap",
+  "attribution": "\"Top Laptop\" by Burst is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-no-foreign-fee": {
+  "files": [
+   "cc-no-foreign-fee-480.webp",
+   "cc-no-foreign-fee-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Tourists photographing a city skyline at sunset from a rooftop viewing platform",
+  "pages": [
+   "/credit-cards/no-foreign-fee/"
+  ],
+  "source": "openverse",
+  "source_id": "db3f4076-0926-4fbb-a730-6fc0c6fb0d26",
+  "title": "People Tourists",
+  "creator": "Matt Moloney",
+  "creator_url": "https://mjmolo.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/people-tourists-0XAACTIEKS",
+  "provider": "stocksnap",
+  "attribution": "\"People Tourists\" by Matt Moloney is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "cc-nurses": {
   "files": [
    "cc-nurses-480.webp",
@@ -97,6 +1207,586 @@
   "landing_url": "https://stocksnap.io/photo/female-nurse-XYNYITNTU1",
   "provider": "stocksnap",
   "attribution": "\"Female Nurse\" by Direct Media is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-online-shopping": {
+  "files": [
+   "cc-online-shopping-480.webp",
+   "cc-online-shopping-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Hand holding a payment card beside a laptop showing an online store",
+  "pages": [
+   "/credit-cards/online-shopping/"
+  ],
+  "source": "openverse",
+  "source_id": "5b2c507f-5c59-48b4-accb-c993fbc62e3c",
+  "title": "Ecommerce Shopping",
+  "creator": "Negative Space",
+  "creator_url": "https://stocksnap.io/author/4440",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/ecommerce-shopping-RZWM4T2UAD",
+  "provider": "stocksnap",
+  "attribution": "\"Ecommerce Shopping\" by Negative Space is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-pet-owners": {
+  "files": [
+   "cc-pet-owners-480.webp",
+   "cc-pet-owners-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Woman in a sun hat walking her husky on a leash along a park path",
+  "pages": [
+   "/credit-cards/pet-owners/"
+  ],
+  "source": "openverse",
+  "source_id": "7ac7ee02-fd50-4155-85d4-4fe8a48dd4ea",
+  "title": "Person Walking",
+  "creator": "World Travel Adventures",
+  "creator_url": "https://stocksnap.io",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/person-walking-7WWBMOXVTR",
+  "provider": "stocksnap",
+  "attribution": "\"Person Walking\" by World Travel Adventures is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-photographers": {
+  "files": [
+   "cc-photographers-480.webp",
+   "cc-photographers-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Photographer framing a city street scene on a mirrorless camera's rear screen",
+  "pages": [
+   "/credit-cards/photographers/"
+  ],
+  "source": "openverse",
+  "source_id": "f591ae93-8eac-4007-84a6-e2721718fbb6",
+  "title": "Photographer Picture",
+  "creator": "Jay Wennington",
+  "creator_url": "https://stocksnap.io/author/189",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/photographer-picture-92FAFD1DD3",
+  "provider": "stocksnap",
+  "attribution": "\"Photographer Picture\" by Jay Wennington is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-physical-therapists": {
+  "files": [
+   "cc-physical-therapists-480.webp",
+   "cc-physical-therapists-960.webp",
+   "cc-physical-therapists-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Patient stepping through an agility ladder beside a physical therapist in a rehab clinic",
+  "pages": [
+   "/credit-cards/physical-therapists/"
+  ],
+  "source": "openverse",
+  "source_id": "0241be49-4a09-47a4-97d4-3cbcd8f4149b",
+  "title": "Physiotherapy hospital",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/6038567/photo-image-public-domain-house-person",
+  "provider": "rawpixel",
+  "attribution": "\"Physiotherapy hospital\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-plumbers": {
+  "files": [
+   "cc-plumbers-480.webp",
+   "cc-plumbers-960.webp",
+   "cc-plumbers-1300.webp"
+  ],
+  "width": 1300,
+  "height": 866,
+  "alt": "Plumber in a hard hat and safety shirt working on large pipework in an industrial plant room",
+  "pages": [
+   "/credit-cards/plumbers/"
+  ],
+  "source": "openverse",
+  "source_id": "9437c7ee-e525-4f4c-981b-7e2c15e12c2e",
+  "title": "Kruse Corp. plumber Kyle Allen",
+  "creator": "U.S. Department of Agriculture",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/3306772/free-photo-image-refinery-workers-industrial-manufacture",
+  "provider": "rawpixel",
+  "attribution": "\"Kruse Corp. plumber Kyle Allen\" by U.S. Department of Agriculture is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-premium": {
+  "files": [
+   "cc-premium-480.webp",
+   "cc-premium-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Woman in a sun hat with her dog standing at the edge of a resort swimming pool",
+  "pages": [
+   "/credit-cards/premium/"
+  ],
+  "source": "openverse",
+  "source_id": "8cc134f3-0034-4073-b354-0c4663522cde",
+  "title": "Pool Resort",
+  "creator": "World Travel Adventures",
+  "creator_url": "https://stocksnap.io",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/pool-resort-O3ETYCN1WY",
+  "provider": "stocksnap",
+  "attribution": "\"Pool Resort\" by World Travel Adventures is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-real-estate-agents": {
+  "files": [
+   "cc-real-estate-agents-480.webp",
+   "cc-real-estate-agents-960.webp",
+   "cc-real-estate-agents-1021.webp"
+  ],
+  "width": 1021,
+  "height": 681,
+  "alt": "Newly built brick and stone house with a red open house sign in the front window",
+  "pages": [
+   "/credit-cards/real-estate-agents/"
+  ],
+  "source": "openverse",
+  "source_id": "ad1e0332-9b8e-40c0-8ce2-9a683eb1aedf",
+  "title": "House sale",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/6034228/house-for-sale-free-public-domain-cc0-photo",
+  "provider": "rawpixel",
+  "attribution": "\"House sale\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-recent-graduates": {
+  "files": [
+   "cc-recent-graduates-480.webp",
+   "cc-recent-graduates-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Smiling graduate in a green cap and gown at an outdoor commencement ceremony",
+  "pages": [
+   "/credit-cards/recent-graduates/"
+  ],
+  "source": "openverse",
+  "source_id": "c3cd8fad-dc42-4fd8-8b4b-272b63cdade4",
+  "title": "Education Graduation",
+  "creator": "Candace McDaniel",
+  "creator_url": "https://stocksnap.io/author/133875",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/education-graduation-XAL3MIM3OC",
+  "provider": "stocksnap",
+  "attribution": "\"Education Graduation\" by Candace McDaniel is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-remote-workers": {
+  "files": [
+   "cc-remote-workers-480.webp",
+   "cc-remote-workers-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Bright home office with a laptop, desk lamp and chair facing a window onto trees",
+  "pages": [
+   "/credit-cards/remote-workers/"
+  ],
+  "source": "openverse",
+  "source_id": "56af3e05-2c26-4319-b198-1e83fcbc2007",
+  "title": "Home Office",
+  "creator": "Kristin Hardwick",
+  "creator_url": "https://www.kristinhardwick.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/home-office-D3OTBIDS9X",
+  "provider": "stocksnap",
+  "attribution": "\"Home Office\" by Kristin Hardwick is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-restaurant-owners": {
+  "files": [
+   "cc-restaurant-owners-480.webp",
+   "cc-restaurant-owners-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Chef in whites working at the pass of a busy restaurant kitchen under pendant lights",
+  "pages": [
+   "/credit-cards/restaurant-owners/"
+  ],
+  "source": "openverse",
+  "source_id": "ff771d44-c530-46da-bde9-147724bb53fd",
+  "title": "Restaurant Kitchen",
+  "creator": "Michael Browning",
+  "creator_url": "https://stocksnap.io/author/4439",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/restaurant-kitchen-0HCMIT272C",
+  "provider": "stocksnap",
+  "attribution": "\"Restaurant Kitchen\" by Michael Browning is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-rewards": {
+  "files": [
+   "cc-rewards-480.webp",
+   "cc-rewards-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Woman carrying shopping bags looking into a shop window on a city street",
+  "pages": [
+   "/credit-cards/rewards/"
+  ],
+  "source": "openverse",
+  "source_id": "d484358c-b3ec-40db-9d5f-b9a278646f0f",
+  "title": "Window Shopping",
+  "creator": "Bruce Mars",
+  "creator_url": "https://stocksnap.io/author/brucemars",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/window-shopping-E1WZHWID6J",
+  "provider": "stocksnap",
+  "attribution": "\"Window Shopping\" by Bruce Mars is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-salon-owners": {
+  "files": [
+   "cc-salon-owners-480.webp",
+   "cc-salon-owners-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Hairdresser trimming a client's hair with scissors in a salon",
+  "pages": [
+   "/credit-cards/salon-owners/"
+  ],
+  "source": "openverse",
+  "source_id": "09a8a4ef-978b-41d2-aaaa-7ad295a5b878",
+  "title": "Hairdresser Cut",
+  "creator": "Matt Moloney",
+  "creator_url": "https://mjmolo.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/hairdresser-cut-S7UEWWIRTD",
+  "provider": "stocksnap",
+  "attribution": "\"Hairdresser Cut\" by Matt Moloney is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-seniors": {
+  "files": [
+   "cc-seniors-480.webp",
+   "cc-seniors-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Older man wearing headphones checking his phone while leaning on a balcony railing",
+  "pages": [
+   "/credit-cards/seniors/"
+  ],
+  "source": "openverse",
+  "source_id": "6a059886-3659-4905-bfc4-972a76f29a72",
+  "title": "Elderly Exercise",
+  "creator": "Direct Media",
+  "creator_url": "https://stocksnap.io/author/145556",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/elderly-exercise-5QVOCHFUFI",
+  "provider": "stocksnap",
+  "attribution": "\"Elderly Exercise\" by Direct Media is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-sports-fans": {
+  "files": [
+   "cc-sports-fans-480.webp",
+   "cc-sports-fans-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Crowd of sports fans waving flags at an outdoor public screening of a match",
+  "pages": [
+   "/credit-cards/sports-fans/"
+  ],
+  "source": "openverse",
+  "source_id": "adf89e2c-c2bf-4820-a960-efafae591a78",
+  "title": "People Crowded",
+  "creator": "Travel Coffee Book",
+  "creator_url": "https://travelcoffeebook.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/people-crowded-29CDEAE053",
+  "provider": "stocksnap",
+  "attribution": "\"People Crowded\" by Travel Coffee Book is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-startups": {
+  "files": [
+   "cc-startups-480.webp",
+   "cc-startups-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Startup team gathered around a wooden table with laptops and notebooks during a meeting",
+  "pages": [
+   "/credit-cards/startups/"
+  ],
+  "source": "openverse",
+  "source_id": "60d07cfc-45e4-4416-9737-4a446f33bec0",
+  "title": "Team Meeting",
+  "creator": "Startup Stock Photos",
+  "creator_url": "https://startupstockphotos.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/team-meeting-VQXYE2ZEHC",
+  "provider": "stocksnap",
+  "attribution": "\"Team Meeting\" by Startup Stock Photos is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-travel-nurses": {
+  "files": [
+   "cc-travel-nurses-480.webp",
+   "cc-travel-nurses-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Male nurse in scrubs holding hands with an older patient in a wheelchair by a window",
+  "pages": [
+   "/credit-cards/travel-nurses/"
+  ],
+  "source": "openverse",
+  "source_id": "79c8aee1-8085-423d-ac54-f9db7358b0b3",
+  "title": "Caregiver Nurse",
+  "creator": "Direct Media",
+  "creator_url": "https://stocksnap.io/author/145556",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/caregiver-nurse-TBEMNLXLVQ",
+  "provider": "stocksnap",
+  "attribution": "\"Caregiver Nurse\" by Direct Media is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-travel-rewards": {
+  "files": [
+   "cc-travel-rewards-480.webp",
+   "cc-travel-rewards-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Stack of well-travelled vintage suitcases covered in travel stickers",
+  "pages": [
+   "/credit-cards/travel-rewards/"
+  ],
+  "source": "openverse",
+  "source_id": "c85b73bb-17a6-4de2-825d-fc9d9c640be9",
+  "title": "Baggage Luggage",
+  "creator": "Erwan Hesry",
+  "creator_url": "https://stocksnap.io/author/31669",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/baggage-luggage-IFK3M3WSV4",
+  "provider": "stocksnap",
+  "attribution": "\"Baggage Luggage\" by Erwan Hesry is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-travelers": {
+  "files": [
+   "cc-travelers-480.webp",
+   "cc-travelers-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Traveler with a backpack looking out over forested mountains and a valley",
+  "pages": [
+   "/credit-cards/travelers/"
+  ],
+  "source": "openverse",
+  "source_id": "49aa42dc-53c8-4c9e-92d1-0f40fc6cb278",
+  "title": "Man Backpack",
+  "creator": "Lucas Allmann",
+  "creator_url": "https://www.instagram.com/lucasallmann",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/man-backpack-DTBCL8UIWE",
+  "provider": "stocksnap",
+  "attribution": "\"Man Backpack\" by Lucas Allmann is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-truck-drivers": {
+  "files": [
+   "cc-truck-drivers-480.webp",
+   "cc-truck-drivers-960.webp",
+   "cc-truck-drivers-1021.webp"
+  ],
+  "width": 1021,
+  "height": 681,
+  "alt": "Truck driver at the wheel of a green semi-tractor with a refrigerated trailer on a training lot",
+  "pages": [
+   "/credit-cards/truck-drivers/"
+  ],
+  "source": "openverse",
+  "source_id": "a930850a-72a8-4367-a4b9-96405068ad41",
+  "title": "Workforce Development Pitt Community College",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/9677346/image-person-fire-public-domain",
+  "provider": "rawpixel",
+  "attribution": "\"Workforce Development Pitt Community College\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-uber-drivers": {
+  "files": [
+   "cc-uber-drivers-480.webp",
+   "cc-uber-drivers-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Driver's view through a car windshield of a tree-lined road ahead",
+  "pages": [
+   "/credit-cards/uber-drivers/"
+  ],
+  "source": "openverse",
+  "source_id": "48e291d2-c4de-4c19-b92c-f334a5a6581b",
+  "title": "People Man",
+  "creator": "Austin Neill",
+  "creator_url": "https://stocksnap.io/author/16",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/people-man-8A316OAA56",
+  "provider": "stocksnap",
+  "attribution": "\"People Man\" by Austin Neill is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-veterans": {
+  "files": [
+   "cc-veterans-480.webp",
+   "cc-veterans-684.webp"
+  ],
+  "width": 684,
+  "height": 456,
+  "alt": "Smiling older veteran in a red bandana holding his dog in front of a memorial wall of names",
+  "pages": [
+   "/credit-cards/veterans/"
+  ],
+  "source": "openverse",
+  "source_id": "ffe998ce-67f5-4252-b63a-cf27c201366b",
+  "title": "Armed service veteran Frank Smith",
+  "creator": "Carol M Highsmith",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/3092780/free-photo-image-veterans-man-dog-veteran-service",
+  "provider": "rawpixel",
+  "attribution": "\"Armed service veteran Frank Smith\" by Carol M Highsmith is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-veterinarians": {
+  "files": [
+   "cc-veterinarians-480.webp",
+   "cc-veterinarians-731.webp"
+  ],
+  "width": 731,
+  "height": 487,
+  "alt": "Veterinarian in blue scrubs examining a small kitten on a clinic table",
+  "pages": [
+   "/credit-cards/veterinarians/"
+  ],
+  "source": "openverse",
+  "source_id": "c4cf17ec-b606-4747-a670-692d2f1ba837",
+  "title": "Veterinarian treating little kitten clinic",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/6111355/photo-image-public-domain-blue-vaccine",
+  "provider": "rawpixel",
+  "attribution": "\"Veterinarian treating little kitten clinic\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "equipment-financing": {
+  "files": [
+   "equipment-financing-480.webp",
+   "equipment-financing-960.webp",
+   "equipment-financing-1017.webp"
+  ],
+  "width": 1017,
+  "height": 678,
+  "alt": "Compact excavator digging soil on an open construction site under a blue sky",
+  "pages": [
+   "/equipment-financing/"
+  ],
+  "source": "openverse",
+  "source_id": "f835e6f3-c836-44bf-be95-a25da61d4f1a",
+  "title": "Bobcat E45 compact excavator, Location",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/6112777/photo-image-public-domain-business-construction",
+  "provider": "rawpixel",
+  "attribution": "\"Bobcat E45 compact excavator, Location\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
   "attribution_required": false,
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
@@ -128,6 +1818,185 @@
   "provenance": "AI-generated image created in ChatGPT and supplied by the site owner on 2026-12-04 via share link https://chatgpt.com/s/i_6b13095d4e0c8191a8d835e5ff3386cb for use on this site",
   "retrieved": "2026-12-04"
  },
+ "heloc-heloc-vs-cash-out-refinance": {
+  "files": [
+   "heloc-heloc-vs-cash-out-refinance-480.webp",
+   "heloc-heloc-vs-cash-out-refinance-960.webp",
+   "heloc-heloc-vs-cash-out-refinance-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Large brick suburban home with a manicured lawn and flowering trees on a sunny day",
+  "pages": [
+   "/heloc/heloc-vs-cash-out-refinance/"
+  ],
+  "source": "openverse",
+  "source_id": "b91d1ac8-767b-4171-992c-d32fa35f32d5",
+  "title": "Modern house, real estate",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/6040724/photo-image-public-domain-house-home",
+  "provider": "rawpixel",
+  "attribution": "\"Modern house, real estate\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "heloc-requirements": {
+  "files": [
+   "heloc-requirements-480.webp",
+   "heloc-requirements-960.webp",
+   "heloc-requirements-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Two-story craftsman-style house with a covered front porch, gabled roof, and landscaped yard",
+  "pages": [
+   "/heloc/requirements/"
+  ],
+  "source": "openverse",
+  "source_id": "26dc6a54-3490-4ba6-8d94-0c552fc49d94",
+  "title": "Free beautiful real estate image",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5914396/image-public-domain-trees-plants",
+  "provider": "rawpixel",
+  "attribution": "\"Free beautiful real estate image\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "line-of-credit": {
+  "files": [
+   "line-of-credit-480.webp",
+   "line-of-credit-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Coffee shop worker preparing an order behind the counter of a small cafe",
+  "pages": [
+   "/line-of-credit/"
+  ],
+  "source": "openverse",
+  "source_id": "5ae04fe0-f548-4101-8756-476dd1dc10fb",
+  "title": "People Man",
+  "creator": "Zachary Staines",
+  "creator_url": "https://stocksnap.io/author/16097",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/people-man-V5ZVS5WP3K",
+  "provider": "stocksnap",
+  "attribution": "\"People Man\" by Zachary Staines is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "personal-loans-home-improvement": {
+  "files": [
+   "personal-loans-home-improvement-480.webp",
+   "personal-loans-home-improvement-960.webp",
+   "personal-loans-home-improvement-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Person using a cordless drill to fasten wooden deck boards outdoors",
+  "pages": [
+   "/personal-loans/home-improvement/"
+  ],
+  "source": "openverse",
+  "source_id": "c22d210d-7338-45f4-a8ef-d8e4d01713df",
+  "title": "Carpenter drilling, close up",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/6030182/photo-image-public-domain-hand-wooden",
+  "provider": "rawpixel",
+  "attribution": "\"Carpenter drilling, close up\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "personal-loans-medical": {
+  "files": [
+   "personal-loans-medical-480.webp",
+   "personal-loans-medical-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Doctor in a white coat talking with an older patient across a desk in a clinic office",
+  "pages": [
+   "/personal-loans/medical/"
+  ],
+  "source": "openverse",
+  "source_id": "07858221-90b9-4dd2-bf71-04a47cc89302",
+  "title": "Doctor Patient",
+  "creator": "Direct Media",
+  "creator_url": "https://stocksnap.io/author/145556",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/doctor-patient-N9YCBA2UBU",
+  "provider": "stocksnap",
+  "attribution": "\"Doctor Patient\" by Direct Media is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "personal-loans-same-day": {
+  "files": [
+   "personal-loans-same-day-480.webp",
+   "personal-loans-same-day-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Young man holding a payment card while typing on a laptop at a table",
+  "pages": [
+   "/personal-loans/same-day/"
+  ],
+  "source": "openverse",
+  "source_id": "8928ee09-45f7-4ebc-b408-770423a9e905",
+  "title": "Laptop Work",
+  "creator": "Matt Moloney",
+  "creator_url": "https://mjmolo.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/laptop-work-DIHXDJ07WY",
+  "provider": "stocksnap",
+  "attribution": "\"Laptop Work\" by Matt Moloney is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "real-estate-financing": {
+  "files": [
+   "real-estate-financing-480.webp",
+   "real-estate-financing-960.webp",
+   "real-estate-financing-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Row of brick townhouses with front porches and landscaped yards along a city street",
+  "pages": [
+   "/real-estate-financing/"
+  ],
+  "source": "openverse",
+  "source_id": "d9fb952d-80b9-4445-a090-97e169a7cff5",
+  "title": "Apartment building Washington",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/6016168/photo-image-public-domain-plant-house",
+  "provider": "rawpixel",
+  "attribution": "\"Apartment building Washington\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "sba-accounting": {
   "files": [
    "sba-accounting-480.webp",
@@ -152,6 +2021,31 @@
   "attribution": "Photo by Serpstat on Pexels",
   "attribution_required": false,
   "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-after-bankruptcy": {
+  "files": [
+   "sba-after-bankruptcy-480.webp",
+   "sba-after-bankruptcy-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Stressed businessman holding his head in his hands while looking at a laptop in an office",
+  "pages": [
+   "/sba-loans/after-bankruptcy/"
+  ],
+  "source": "openverse",
+  "source_id": "c3d3ee5c-81ab-4bd8-9acd-9a7bd2e1b19a",
+  "title": "Business Man",
+  "creator": "Direct Media",
+  "creator_url": "https://stocksnap.io/author/145556",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/business-man-VISYYURYFA",
+  "provider": "stocksnap",
+  "attribution": "\"Business Man\" by Direct Media is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
  "sba-auto-repair": {
@@ -206,6 +2100,58 @@
   "modifications": "cropped, resized, converted to WebP; previously hotlinked",
   "retrieved": "2026-12-04"
  },
+ "sba-beauty-salons": {
+  "files": [
+   "sba-beauty-salons-480.webp",
+   "sba-beauty-salons-960.webp",
+   "sba-beauty-salons-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Hair stylist blow-drying a client's long dark hair in a salon",
+  "pages": [
+   "/sba-loans/beauty-salons/"
+  ],
+  "source": "openverse",
+  "source_id": "3af370f6-5343-4a5a-8aa1-a5c31c74a562",
+  "title": "Free hair stylist drying client's",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5907502/image-public-domain-woman-beauty",
+  "provider": "rawpixel",
+  "attribution": "\"Free hair stylist drying client's\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-building-services": {
+  "files": [
+   "sba-building-services-480.webp",
+   "sba-building-services-960.webp",
+   "sba-building-services-1020.webp"
+  ],
+  "width": 1020,
+  "height": 680,
+  "alt": "Window cleaning crew on ropes washing the glass facade of a tall office building",
+  "pages": [
+   "/sba-loans/building-services/"
+  ],
+  "source": "openverse",
+  "source_id": "ae5108c7-c005-4187-a833-974bce0efa65",
+  "title": "Free skyscraper window cleaning services",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5906435/photo-image-public-domain-blue-people",
+  "provider": "rawpixel",
+  "attribution": "\"Free skyscraper window cleaning services\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "sba-child-care": {
   "files": [
    "sba-child-care-480.webp",
@@ -230,6 +2176,57 @@
   "attribution": "Photo by Artem Podrez on Pexels",
   "attribution_required": false,
   "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-chiropractors": {
+  "files": [
+   "sba-chiropractors-480.webp",
+   "sba-chiropractors-960.webp",
+   "sba-chiropractors-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Practitioner's hands applying pressure to a patient's lower back during a treatment session",
+  "pages": [
+   "/sba-loans/chiropractors/"
+  ],
+  "source": "openverse",
+  "source_id": "d9bf70dc-ad3b-45f7-a22c-3505d6121530",
+  "title": "Massage Therapy",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5969862/massage-therapy",
+  "provider": "rawpixel",
+  "attribution": "\"Massage Therapy\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-cpas": {
+  "files": [
+   "sba-cpas-480.webp",
+   "sba-cpas-957.webp"
+  ],
+  "width": 957,
+  "height": 638,
+  "alt": "Accountant working with a desk calculator beside a laptop showing a spreadsheet",
+  "pages": [
+   "/sba-loans/cpas/"
+  ],
+  "source": "openverse",
+  "source_id": "9b7ef946-1e8c-4654-bd90-ee183d6056a3",
+  "title": "Accounting Finance",
+  "creator": "Wilfred Iven",
+  "creator_url": "https://firmbee.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/accounting-finance-JONMP7TPGK",
+  "provider": "stocksnap",
+  "attribution": "\"Accounting Finance\" by Wilfred Iven is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
  "sba-dentists": {
@@ -284,6 +2281,83 @@
   "modifications": "cropped, resized, converted to WebP; previously hotlinked",
   "retrieved": "2026-12-04"
  },
+ "sba-dentists-texas": {
+  "files": [
+   "sba-dentists-texas-480.webp",
+   "sba-dentists-texas-954.webp"
+  ],
+  "width": 954,
+  "height": 636,
+  "alt": "Dentist in gloves treating a young patient with a curing light in a dental chair",
+  "pages": [
+   "/sba-loans/dentists/texas/"
+  ],
+  "source": "openverse",
+  "source_id": "4ffce4cb-edfe-4336-b6d7-7ca5985c3d53",
+  "title": "Dentist Orthodontist",
+  "creator": "Michal Jarmoluk",
+  "creator_url": "https://stocksnap.io/author/34629",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/dentist-orthodontist-6HV52GTPO3",
+  "provider": "stocksnap",
+  "attribution": "\"Dentist Orthodontist\" by Michal Jarmoluk is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-disaster": {
+  "files": [
+   "sba-disaster-480.webp",
+   "sba-disaster-960.webp",
+   "sba-disaster-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Floodwater covering a residential street and driveways after a hurricane",
+  "pages": [
+   "/sba-loans/disaster/"
+  ],
+  "source": "openverse",
+  "source_id": "9fb4c7bc-e70b-42ec-af77-8807fd5dcc49",
+  "title": "Hurricane flooding",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/9676642/hurricane-flooding",
+  "provider": "rawpixel",
+  "attribution": "\"Hurricane flooding\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-franchise": {
+  "files": [
+   "sba-franchise-480.webp",
+   "sba-franchise-960.webp",
+   "sba-franchise-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Customers lined up at the order counter beneath menu boards in a busy fast-food restaurant",
+  "pages": [
+   "/sba-loans/franchise/"
+  ],
+  "source": "openverse",
+  "source_id": "95bfc3b8-6959-423e-ac29-af8b2dbd8ec8",
+  "title": "Customer line Varsity, often called",
+  "creator": "libraryofcongress",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/6283519/photo-image-people-public-domain-city",
+  "provider": "rawpixel",
+  "attribution": "\"Customer line Varsity, often called\" by libraryofcongress is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "sba-insurance-agencies": {
   "files": [
    "sba-insurance-agencies-480.webp",
@@ -336,6 +2410,58 @@
   "modifications": "cropped, resized, converted to WebP; previously hotlinked",
   "retrieved": "2026-12-04"
  },
+ "sba-personal-care": {
+  "files": [
+   "sba-personal-care-480.webp",
+   "sba-personal-care-960.webp",
+   "sba-personal-care-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Barber with tattooed arms trimming a client's hair with electric clippers",
+  "pages": [
+   "/sba-loans/personal-care/"
+  ],
+  "source": "openverse",
+  "source_id": "f90d7866-d946-4690-9a6f-d1b9d4fc0d89",
+  "title": "Free hairdresser image",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5923938/photo-image-public-domain-black-person",
+  "provider": "rawpixel",
+  "attribution": "\"Free hairdresser image\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-pet-care": {
+  "files": [
+   "sba-pet-care-480.webp",
+   "sba-pet-care-960.webp",
+   "sba-pet-care-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Groomer trimming a small white fluffy dog on a grooming table in a pet salon",
+  "pages": [
+   "/sba-loans/pet-care/"
+  ],
+  "source": "openverse",
+  "source_id": "2b3f99ba-dfe1-485d-aa78-c90104d96ea7",
+  "title": "Free person grooming white fluffy",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5906436/photo-image-background-public-domain-person",
+  "provider": "rawpixel",
+  "attribution": "\"Free person grooming white fluffy\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "sba-physicians": {
   "files": [
    "sba-physicians-480.webp",
@@ -386,6 +2512,31 @@
   "attribution": "Photo by Richard Low Hong on Pexels",
   "attribution_required": false,
   "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-requirements": {
+  "files": [
+   "sba-requirements-480.webp",
+   "sba-requirements-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Man in a corduroy jacket reviewing and signing paperwork at an office desk",
+  "pages": [
+   "/sba-loans/requirements/"
+  ],
+  "source": "openverse",
+  "source_id": "1c027f30-cb9a-4c97-a4a9-32aaaacb7dd4",
+  "title": "Paperwork Desk",
+  "creator": "Matt Moloney",
+  "creator_url": "https://mjmolo.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/paperwork-desk-3YJOHX53SQ",
+  "provider": "stocksnap",
+  "attribution": "\"Paperwork Desk\" by Matt Moloney is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
  "sba-restaurants": {
@@ -492,6 +2643,158 @@
   "modifications": "cropped, resized, converted to WebP; previously hotlinked",
   "retrieved": "2026-12-04"
  },
+ "sba-restaurants-illinois": {
+  "files": [
+   "sba-restaurants-illinois-480.webp",
+   "sba-restaurants-illinois-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Traditional pub-style restaurant interior with dark wood booths, a bar, and framed pictures",
+  "pages": [
+   "/sba-loans/restaurants/illinois/"
+  ],
+  "source": "openverse",
+  "source_id": "08296c18-6a3d-4c66-a582-36f80ccf2fff",
+  "title": "Cafe Restaurant",
+  "creator": "donterase",
+  "creator_url": "https://georgeyanakiev.com/donterase",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/cafe-restaurant-HOHJK6B7TD",
+  "provider": "stocksnap",
+  "attribution": "\"Cafe Restaurant\" by donterase is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-restaurants-new-jersey": {
+  "files": [
+   "sba-restaurants-new-jersey-480.webp",
+   "sba-restaurants-new-jersey-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Wine glasses and folded napkins on set tables in a softly lit restaurant dining room",
+  "pages": [
+   "/sba-loans/restaurants/new-jersey/"
+  ],
+  "source": "openverse",
+  "source_id": "430a92c2-d195-4354-aa57-a010b1eedaa0",
+  "title": "Places Restaurant",
+  "creator": "Michael Browning",
+  "creator_url": "https://stocksnap.io/author/4439",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/places-restaurant-P8Q51D175I",
+  "provider": "stocksnap",
+  "attribution": "\"Places Restaurant\" by Michael Browning is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-restaurants-new-york": {
+  "files": [
+   "sba-restaurants-new-york-480.webp",
+   "sba-restaurants-new-york-814.webp"
+  ],
+  "width": 814,
+  "height": 543,
+  "alt": "Upscale restaurant dining room with upholstered chairs and tables set with glassware",
+  "pages": [
+   "/sba-loans/restaurants/new-york/"
+  ],
+  "source": "openverse",
+  "source_id": "0e70b693-d003-4927-a351-0e437154a773",
+  "title": "Fancy restaurant interior",
+  "creator": "Jakub Kapusnak",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/447750/free-photo-image-restaurant-table-dinner-chair",
+  "provider": "rawpixel",
+  "attribution": "\"Fancy restaurant interior\" by Jakub Kapusnak is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-restaurants-texas": {
+  "files": [
+   "sba-restaurants-texas-480.webp",
+   "sba-restaurants-texas-960.webp",
+   "sba-restaurants-texas-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Warmly lit restaurant dining room with red upholstered chairs, set tables, and an open kitchen",
+  "pages": [
+   "/sba-loans/restaurants/texas/"
+  ],
+  "source": "openverse",
+  "source_id": "3e0ad724-1cfe-481d-8446-26a96f7e43fe",
+  "title": "Free modern restaurant interior image",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5905263/photo-image-public-domain-table-room",
+  "provider": "rawpixel",
+  "attribution": "\"Free modern restaurant interior image\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-specialty-trades": {
+  "files": [
+   "sba-specialty-trades-480.webp",
+   "sba-specialty-trades-960.webp",
+   "sba-specialty-trades-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Tradesperson cutting sheet metal with an angle grinder as sparks fly",
+  "pages": [
+   "/sba-loans/specialty-trades/"
+  ],
+  "source": "openverse",
+  "source_id": "08b1d0f6-5cd0-48f4-822f-b36a788eb5e4",
+  "title": "Cutting iron metal cutting machine",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/3337861/free-photo-image-power-tool-cc0-construction-work",
+  "provider": "rawpixel",
+  "attribution": "\"Cutting iron metal cutting machine\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-startups": {
+  "files": [
+   "sba-startups-480.webp",
+   "sba-startups-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Small startup team meeting around a wooden table with laptops, notebooks, and drinks",
+  "pages": [
+   "/sba-loans/startups/"
+  ],
+  "source": "openverse",
+  "source_id": "60d07cfc-45e4-4416-9737-4a446f33bec0",
+  "title": "Team Meeting",
+  "creator": "Startup Stock Photos",
+  "creator_url": "https://startupstockphotos.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/team-meeting-VQXYE2ZEHC",
+  "provider": "stocksnap",
+  "attribution": "\"Team Meeting\" by Startup Stock Photos is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "sba-veterinarians": {
   "files": [
    "sba-veterinarians-480.webp",
@@ -522,26 +2825,51 @@
   "files": [
    "sba-veterinarians-california-480.webp",
    "sba-veterinarians-california-960.webp",
-   "sba-veterinarians-california-1440.webp"
+   "sba-veterinarians-california-1024.webp"
   ],
-  "width": 1600,
-  "height": 1066,
-  "alt": "Veterinarian examining a dog on an exam table in a modern clinic",
+  "width": 1024,
+  "height": 682,
+  "alt": "Veterinary staff member in teal scrubs holding a small fluffy dog in a clinic",
   "pages": [
    "/sba-loans/veterinarians/california/"
   ],
-  "source": "pexels",
-  "source_id": "7469232",
-  "title": "",
-  "creator": "Mikhail Nilov",
+  "source": "openverse",
+  "source_id": "157e6ada-aeef-4c12-81c8-f9130ae440d0",
+  "title": "Free yorkshire terrier dog held",
+  "creator": "",
   "creator_url": "",
-  "license": "Pexels License",
-  "license_url": "https://www.pexels.com/license/",
-  "landing_url": "https://www.pexels.com/photo/7469232/",
-  "provider": "pexels",
-  "attribution": "Photo by Mikhail Nilov on Pexels",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5925163/photo-image-background-public-domain-dog",
+  "provider": "rawpixel",
+  "attribution": "\"Free yorkshire terrier dog held\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
   "attribution_required": false,
-  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-women": {
+  "files": [
+   "sba-women-480.webp",
+   "sba-women-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Smiling businesswoman in a red sweater standing in a bright office while her team talks behind her",
+  "pages": [
+   "/sba-loans/women/"
+  ],
+  "source": "openverse",
+  "source_id": "813aa247-80b2-44a0-aaf2-9661464b2406",
+  "title": "Business Woman",
+  "creator": "Direct Media",
+  "creator_url": "https://stocksnap.io/author/145556",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/business-woman-FPQIEQBMPA",
+  "provider": "stocksnap",
+  "attribution": "\"Business Woman\" by Direct Media is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
  "tile-business": {
@@ -566,6 +2894,83 @@
   "landing_url": "https://www.rawpixel.com/image/3372982/free-photo-image-hijab-muslim-africa",
   "provider": "rawpixel",
   "attribution": "\"Nasra Agil, owner Mogadishu's first\" by The African Union Mission in Somalia is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "tile-realestate": {
+  "files": [
+   "tile-realestate-480.webp",
+   "tile-realestate-960.webp",
+   "tile-realestate-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Three-story brick apartment building with balconies and windows above a tree-lined street",
+  "pages": [
+   "/"
+  ],
+  "source": "openverse",
+  "source_id": "09a39eaa-b9a8-4df5-ab22-7e04df0706e0",
+  "title": "Apartment building",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/8812187/apartment-building",
+  "provider": "rawpixel",
+  "attribution": "\"Apartment building\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "tile-sba": {
+  "files": [
+   "tile-sba-480.webp",
+   "tile-sba-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Barista working behind the espresso counter of a bright, minimalist neighborhood cafe",
+  "pages": [
+   "/"
+  ],
+  "source": "openverse",
+  "source_id": "212bcb2a-7926-47e1-81ce-fabff4f16a71",
+  "title": "People Man",
+  "creator": "Tim Wright",
+  "creator_url": "https://stocksnap.io/author/35280",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/people-man-4EV2SRG4II",
+  "provider": "stocksnap",
+  "attribution": "\"People Man\" by Tim Wright is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "working-capital": {
+  "files": [
+   "working-capital-480.webp",
+   "working-capital-960.webp",
+   "working-capital-1299.webp"
+  ],
+  "width": 1299,
+  "height": 866,
+  "alt": "Overhead view of workers packing boxed inventory along a conveyor line in a warehouse",
+  "pages": [
+   "/working-capital/"
+  ],
+  "source": "openverse",
+  "source_id": "e0a538cd-fb82-4f82-943c-b9f718638c6f",
+  "title": "U.S. Department of Agriculture (USDA)",
+  "creator": "U.S. Department of Agriculture",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/3306101/free-photo-image-food-warehouse-package-goods",
+  "provider": "rawpixel",
+  "attribution": "\"U.S. Department of Agriculture (USDA)\" by U.S. Department of Agriculture is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
   "attribution_required": false,
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"

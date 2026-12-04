@@ -111,7 +111,7 @@ def cmd_search(a):
     from PIL import Image, ImageDraw
     thumbs = []
     for i, r in enumerate(res):
-        print(f"[{i}] {r['id']} {r['license']}{r.get('license_version') or ''} {r['provider']} {r.get('width')}x{r.get('height')} | {r['title'][:70]} | {r.get('creator')}")
+        print(f"[{i}] {r['id']} {r['license']}{r.get('license_version') or ''} {r['provider']} {r.get('width')}x{r.get('height')} | {(r.get('title') or '')[:70]} | {r.get('creator')}")
         if a.sheet:
             try:
                 t = Image.open(io.BytesIO(get(f"https://api.openverse.org/v1/images/{r['id']}/thumb/", True))).convert('RGB')
