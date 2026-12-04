@@ -481,3 +481,6 @@ body.mmm{margin:0;padding:0;font-family:var(--font);font-size:var(--fs-base);lin
 .topic-chips a:hover{background:var(--green-50)!important}
 .mmm-legacy a.featured-card{display:block!important;max-width:760px!important;margin:0!important;padding:var(--s6)!important;text-align:left!important;text-decoration:none!important;color:var(--ink)!important}
 .mmm-legacy a.featured-card:hover{border-color:var(--green-200)!important;box-shadow:var(--sh-2)!important}
+/* slim banner above quiz heroes (legacy SBA): desktop/tablet only so the quiz stays first on phones */
+.mmm-banner-wrap--slim .mmm-banner img{height:clamp(120px,14vw,200px)}
+@media (max-width:700px){.mmm-banner-wrap--slim{display:none}}

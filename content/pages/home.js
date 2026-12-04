@@ -25,7 +25,7 @@ const CARD_TYPES = [
 ];
 
 function renderHome({ C, icon, hubSection }) {
-    const hero = pick(C, 'home-hero', 'heloc');
+    const hero = pick(C, 'home-hero', 'tile-sba');
     const helocImg = pick(C, 'heloc');
     const bizImg = pick(C, 'tile-business', 'business-loans');
     const reImg = pick(C, 'tile-realestate', 'real-estate-financing');

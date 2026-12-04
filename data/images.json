@@ -1,4 +1,29 @@
 {
+ "business-loans": {
+  "files": [
+   "business-loans-480.webp",
+   "business-loans-810.webp"
+  ],
+  "width": 810,
+  "height": 540,
+  "alt": "Ceramic artist shaping clay on a pottery wheel in a bright studio workshop",
+  "pages": [
+   "/business-loans/"
+  ],
+  "source": "openverse",
+  "source_id": "072a9be1-156d-4991-a056-1bca31f0ee84",
+  "title": "Workshop Industrialdesign",
+  "creator": "Levi Price",
+  "creator_url": "https://www.LeviJacobPrice.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/workshop-industrialdesign-43JYGRS06H",
+  "provider": "stocksnap",
+  "attribution": "\"Workshop Industrialdesign\" by Levi Price is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "calculators": {
   "files": [
    "calculators-480.webp",
@@ -1801,7 +1826,8 @@
   "height": 768,
   "alt": "Homeowner at her kitchen table reviewing home equity paperwork beside a laptop",
   "pages": [
-   "/heloc/"
+   "/heloc/",
+   "/"
   ],
   "source": "owner",
   "source_id": "",
@@ -1870,6 +1896,56 @@
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
+ "home": {
+  "files": [
+   "home-480.webp",
+   "home-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Parents with a laptop at a bright kitchen counter while their young son sits beside them",
+  "pages": [
+   "/"
+  ],
+  "source": "openverse",
+  "source_id": "92e05a0c-be82-48db-be4a-05e5b4e12af7",
+  "title": "Family Home",
+  "creator": "Direct Media",
+  "creator_url": "https://stocksnap.io/author/145556",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/family-home-CBOFZY8SFU",
+  "provider": "stocksnap",
+  "attribution": "\"Family Home\" by Direct Media is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "home-hero": {
+  "files": [
+   "home-hero-480.webp",
+   "home-hero-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Smiling middle-aged couple sitting together on a sofa at home looking at a tablet",
+  "pages": [
+   "/"
+  ],
+  "source": "openverse",
+  "source_id": "2d8963d1-c6c4-47ec-a721-0bb3946b1714",
+  "title": "Happy Couple",
+  "creator": "Senior Living",
+  "creator_url": "https://stocksnap.io/author/148922",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/happy-couple-FBD5YZNVUM",
+  "provider": "stocksnap",
+  "attribution": "\"Happy Couple\" by Senior Living is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "line-of-credit": {
   "files": [
    "line-of-credit-480.webp",
@@ -1891,6 +1967,31 @@
   "landing_url": "https://stocksnap.io/photo/people-man-V5ZVS5WP3K",
   "provider": "stocksnap",
   "attribution": "\"People Man\" by Zachary Staines is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "personal-loans-debt-consolidation": {
+  "files": [
+   "personal-loans-debt-consolidation-480.webp",
+   "personal-loans-debt-consolidation-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Person in a sweater writing on paperwork at a wooden table beside a coffee mug",
+  "pages": [
+   "/personal-loans/debt-consolidation/"
+  ],
+  "source": "openverse",
+  "source_id": "39c6bb74-dbb6-4415-9345-c9be3fa9e686",
+  "title": "Writing Drawing",
+  "creator": "Green Chameleon",
+  "creator_url": "https://stocksnap.io/author/6745",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/writing-drawing-8Y0EDX4VP9",
+  "provider": "stocksnap",
+  "attribution": "\"Writing Drawing\" by Green Chameleon is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
   "attribution_required": false,
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
@@ -1997,6 +2098,107 @@
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
+ "resources": {
+  "files": [
+   "resources-480.webp",
+   "resources-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Man in a blue shirt taking handwritten notes in a notebook beside his laptop",
+  "pages": [
+   "/resources/"
+  ],
+  "source": "openverse",
+  "source_id": "f57581bd-d04a-4ada-b4df-937a637c4dd1",
+  "title": "Business Working",
+  "creator": "Startup Stock Photos",
+  "creator_url": "https://startupstockphotos.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/business-working-NCESTM3SB0",
+  "provider": "stocksnap",
+  "attribution": "\"Business Working\" by Startup Stock Photos is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "resources-hero": {
+  "files": [
+   "resources-hero-480.webp",
+   "resources-hero-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Woman working on a laptop at a bright white desk with an open binder of notes",
+  "pages": [
+   "/resources/"
+  ],
+  "source": "openverse",
+  "source_id": "14f839fa-c214-4c33-9aa3-eef1f7e20eb0",
+  "title": "Woman Working",
+  "creator": "Kristin Hardwick",
+  "creator_url": "https://www.kristinhardwick.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/woman-working-HIOJW30YKD",
+  "provider": "stocksnap",
+  "attribution": "\"Woman Working\" by Kristin Hardwick is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "savings": {
+  "files": [
+   "savings-480.webp",
+   "savings-957.webp"
+  ],
+  "width": 957,
+  "height": 638,
+  "alt": "Person writing notes in a notebook next to a laptop and smartphone on a wooden desk",
+  "pages": [
+   "/savings/"
+  ],
+  "source": "openverse",
+  "source_id": "9eac8204-a9b9-456f-88aa-7c627e497eac",
+  "title": "Notebook Notepad",
+  "creator": "Wilfred Iven",
+  "creator_url": "https://firmbee.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/notebook-notepad-H5Y00D4OFT",
+  "provider": "stocksnap",
+  "attribution": "\"Notebook Notepad\" by Wilfred Iven is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba": {
+  "files": [
+   "sba-480.webp",
+   "sba-960.webp",
+   "sba-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Buckets of fresh chrysanthemums and mixed bouquets on display at a florist's storefront",
+  "pages": [
+   "/sba-loans/"
+  ],
+  "source": "openverse",
+  "source_id": "bd5cf9f9-e0be-4695-8dd6-487322bf2a8f",
+  "title": "Bouquets various flowers florist's storefront",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/3302163/free-photo-image-aster-blossom-cc0",
+  "provider": "rawpixel",
+  "attribution": "\"Bouquets various flowers florist's storefront\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "sba-accounting": {
   "files": [
    "sba-accounting-480.webp",
@@ -2044,6 +2246,31 @@
   "landing_url": "https://stocksnap.io/photo/business-man-VISYYURYFA",
   "provider": "stocksnap",
   "attribution": "\"Business Man\" by Direct Media is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-auto-body": {
+  "files": [
+   "sba-auto-body-480.webp",
+   "sba-auto-body-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Car body masked with paper and tape inside a paint booth before refinishing",
+  "pages": [
+   "/sba-loans/auto-body/"
+  ],
+  "source": "openverse",
+  "source_id": "11839c44-b0bc-4062-98e7-2802325ca81b",
+  "title": "Car Paintjob",
+  "creator": "Leeroy",
+  "creator_url": "https://www.lifeofpix.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/car-paintjob-90734C8136",
+  "provider": "stocksnap",
+  "attribution": "\"Car Paintjob\" by Leeroy is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
   "attribution_required": false,
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
@@ -2148,6 +2375,32 @@
   "landing_url": "https://www.rawpixel.com/image/5906435/photo-image-public-domain-blue-people",
   "provider": "rawpixel",
   "attribution": "\"Free skyscraper window cleaning services\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-business-acquisition": {
+  "files": [
+   "sba-business-acquisition-480.webp",
+   "sba-business-acquisition-960.webp",
+   "sba-business-acquisition-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Two people shaking hands across a white desk beside a coffee cup and tablet",
+  "pages": [
+   "/sba-loans/business-acquisition/"
+  ],
+  "source": "openverse",
+  "source_id": "4cb26d46-eea3-4d44-8b29-2030773b72ef",
+  "title": "Free hand shaking business meeting",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5926299/photo-image-public-domain-hand-person",
+  "provider": "rawpixel",
+  "attribution": "\"Free hand shaking business meeting\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
   "attribution_required": false,
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
@@ -2408,6 +2661,57 @@
   "attribution": "Photo by Kampus Production on Pexels",
   "attribution_required": false,
   "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-landscaping": {
+  "files": [
+   "sba-landscaping-480.webp",
+   "sba-landscaping-960.webp",
+   "sba-landscaping-1021.webp"
+  ],
+  "width": 1021,
+  "height": 681,
+  "alt": "Landscaper in a green shirt pushing a lawn mower across a freshly cut lawn",
+  "pages": [
+   "/sba-loans/landscaping/"
+  ],
+  "source": "openverse",
+  "source_id": "e08820e3-1f90-4cd4-a3d0-d4166ad6dbce",
+  "title": "Free man lawn mower image",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5927704/photo-image-public-domain-people-free",
+  "provider": "rawpixel",
+  "attribution": "\"Free man lawn mower image\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-minority": {
+  "files": [
+   "sba-minority-480.webp",
+   "sba-minority-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Two women talking across a small round table beside a window overlooking city buildings",
+  "pages": [
+   "/sba-loans/minority/"
+  ],
+  "source": "openverse",
+  "source_id": "cdab127b-2f35-4ecf-a0ee-243caeedb51d",
+  "title": "Business Meeting",
+  "creator": "Christina Morillo",
+  "creator_url": "https://www.christinamorillo.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/business-meeting-SKBXLJOILI",
+  "provider": "stocksnap",
+  "attribution": "\"Business Meeting\" by Christina Morillo is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
  "sba-personal-care": {
@@ -2744,6 +3048,31 @@
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
+ "sba-self-employed": {
+  "files": [
+   "sba-self-employed-480.webp",
+   "sba-self-employed-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Smiling man drinking coffee while working on a laptop at a wooden table in an office",
+  "pages": [
+   "/sba-loans/self-employed/"
+  ],
+  "source": "openverse",
+  "source_id": "19921b41-136b-4ad6-b9d3-01ed4cbdc69e",
+  "title": "Business Man",
+  "creator": "Bruce Mars",
+  "creator_url": "https://stocksnap.io/author/brucemars",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/business-man-FCUDWWBKFV",
+  "provider": "stocksnap",
+  "attribution": "\"Business Man\" by Bruce Mars is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
  "sba-specialty-trades": {
   "files": [
    "sba-specialty-trades-480.webp",
@@ -2791,6 +3120,32 @@
   "landing_url": "https://stocksnap.io/photo/team-meeting-VQXYE2ZEHC",
   "provider": "stocksnap",
   "attribution": "\"Team Meeting\" by Startup Stock Photos is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "sba-veterans": {
+  "files": [
+   "sba-veterans-480.webp",
+   "sba-veterans-960.webp",
+   "sba-veterans-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "American flag displayed outside storefronts along a small-town main street",
+  "pages": [
+   "/sba-loans/veterans/"
+  ],
+  "source": "openverse",
+  "source_id": "91709382-a9e2-495a-ba28-9af05ee7a033",
+  "title": "American flag infront store pavement",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/5901357/photo-image-public-domain-free",
+  "provider": "rawpixel",
+  "attribution": "\"American flag infront store pavement\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
   "attribution_required": false,
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"

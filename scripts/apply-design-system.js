@@ -79,7 +79,7 @@ const CRUMB_RE = /(?:<!--\s*(?:=+\s*)?BREADCRUMB\s*(?:=+\s*)?-->\s*|<!-- Breadcr
 const FOOTER_RE = /(?:<!--\s*(?:=+\s*)?FOOTER\s*(?:=+\s*)?-->\s*|<!-- Footer -->\s*)?<footer[\s\S]*?<\/footer>/i;
 
 const heroMedia = key => `<!--mmm:heromedia-->${C.picture(key, { eager: true, sizes: '(max-width: 900px) 100vw, 520px', cls: 'mmm-hero-media' })}<!--/mmm:heromedia-->`;
-const bannerMedia = key => `<!--mmm:banner--><div class="mmm-banner-wrap">${C.picture(key, { eager: true, sizes: '100vw', cls: 'mmm-banner' })}</div><!--/mmm:banner-->`;
+const bannerMedia = (key, slim) => `<!--mmm:banner--><div class="mmm-banner-wrap${slim ? ' mmm-banner-wrap--slim' : ''}">${C.picture(key, { eager: !slim, sizes: '100vw', cls: 'mmm-banner' })}</div><!--/mmm:banner-->`;
 
 function heroPhoto(html, route, report) {
     const key = C.imageForRoute(route);
@@ -93,7 +93,10 @@ function heroPhoto(html, route, report) {
     }
     // Generic legacy hero: wrap its content in .hero-txt and add the photo beside it
     const m = html.match(/<section class="hero">\s*<div class="(container|hero-inner)">([\s\S]*?)<\/div>\s*<\/section>/);
-    if (!m || /hero-grid/.test(m[2])) { report.photoSkipped = 'hero has a quiz/grid or unknown structure'; return html; }
+    // Quiz/grid heroes keep their layout; a slim banner goes above them (desktop only, so the quiz stays first on phones)
+    const quiz = html.match(/<section class="hero"[^>]*>(?=[\s\S]{0,400}?hero-grid)/);
+    if (quiz) { report.photo = key; report.photoSlim = true; return html.replace(quiz[0], () => bannerMedia(key, true) + '\n' + quiz[0]); }
+    if (!m) { report.photoSkipped = 'unknown hero structure'; return html; }
     report.photo = key;
     return html.replace(m[0], () => `<section class="hero hero--split"><div class="${m[1]}"><div class="hero-txt">${m[2]}</div>${heroMedia(key)}</div></section>`);
 }
@@ -173,7 +176,7 @@ function apply(html, route) {
         const key = C.imageForRoute(route);
         if (key) {
             out = replaceMarked(out, 'heromedia', heroMedia(key)) || out;
-            out = replaceMarked(out, 'banner', bannerMedia(key)) || out;
+            out = replaceMarked(out, 'banner', bannerMedia(key, /mmm-banner-wrap--slim/.test(out))) || out;
             report.photo = key;
         }
     }
