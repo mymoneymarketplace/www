@@ -35,11 +35,33 @@
     var brand = brandFor(a.getAttribute('href'));
     if (brand) track(brand, a);
   }, true);
-  // Mobile menu toggle (header nav links are hidden under 768px).
-  document.addEventListener('click', function (ev) {
-    var b = ev.target && ev.target.closest ? ev.target.closest('.mobile-toggle') : null;
-    if (!b) return;
-    var nav = b.closest('nav') || document.querySelector('.header-nav, .nav-links');
-    if (nav) nav.classList.toggle('nav-open');
-  });
+  // Global header (scripts/lib/chrome.js): mobile drawer + dropdown panels.
+  var header = document.querySelector('.mmm-header');
+  if (header) {
+    var btn = header.querySelector('.mmm-menu-btn');
+    var mq = window.matchMedia('(max-width: 1024px)');
+    var setOpen = function (open) {
+      header.classList.toggle('is-open', open);
+      if (btn) { btn.setAttribute('aria-expanded', open ? 'true' : 'false'); btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); }
+      document.documentElement.style.overflow = open ? 'hidden' : '';
+    };
+    if (btn) btn.addEventListener('click', function () { setOpen(!header.classList.contains('is-open')); });
+    header.addEventListener('click', function (ev) {
+      var link = ev.target.closest && ev.target.closest('.mmm-nav__link');
+      if (!link || !mq.matches) return;
+      // On small screens the first tap expands the section's links instead of navigating.
+      var item = link.parentNode;
+      var open = !item.classList.contains('is-open');
+      ev.preventDefault();
+      item.classList.toggle('is-open', open);
+      link.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key !== 'Escape') return;
+      if (header.classList.contains('is-open')) { setOpen(false); if (btn) btn.focus(); }
+      var a = document.activeElement;
+      if (a && a.closest && a.closest('.mmm-nav__panel')) { var l = a.closest('.mmm-nav__item').querySelector('.mmm-nav__link'); l.focus(); a.blur && l.focus(); }
+    });
+    if (mq.addEventListener) mq.addEventListener('change', function () { setOpen(false); });
+  }
 })();

@@ -1,0 +1,547 @@
+{
+ "cc": {
+  "files": [
+   "cc-480.webp",
+   "cc-960.webp",
+   "cc-1024.webp"
+  ],
+  "width": 1024,
+  "height": 682,
+  "alt": "Customer tapping a credit card on a handheld payment terminal held by a cashier",
+  "pages": [
+   "/credit-cards/"
+  ],
+  "source": "openverse",
+  "source_id": "c34ab1d1-eed7-4992-8632-deaaceb5db21",
+  "title": "Credit card payment, shopping",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/8809237/credit-card-payment-shopping",
+  "provider": "rawpixel",
+  "attribution": "\"Credit card payment, shopping\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-accountants": {
+  "files": [
+   "cc-accountants-480.webp",
+   "cc-accountants-957.webp"
+  ],
+  "width": 957,
+  "height": 638,
+  "alt": "Person using a desk calculator beside a laptop showing a spreadsheet at an office desk",
+  "pages": [
+   "/credit-cards/accountants/"
+  ],
+  "source": "openverse",
+  "source_id": "9b7ef946-1e8c-4654-bd90-ee183d6056a3",
+  "title": "Accounting Finance",
+  "creator": "Wilfred Iven",
+  "creator_url": "https://firmbee.com",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/accounting-finance-JONMP7TPGK",
+  "provider": "stocksnap",
+  "attribution": "\"Accounting Finance\" by Wilfred Iven is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "cc-nurses": {
+  "files": [
+   "cc-nurses-480.webp",
+   "cc-nurses-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Nurse in light blue scrubs reviewing notes on a tablet beside a hospital window",
+  "pages": [
+   "/credit-cards/nurses/"
+  ],
+  "source": "openverse",
+  "source_id": "b71a0746-eac2-4dc2-aaef-01f363777467",
+  "title": "Female Nurse",
+  "creator": "Direct Media",
+  "creator_url": "https://stocksnap.io/author/145556",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/female-nurse-XYNYITNTU1",
+  "provider": "stocksnap",
+  "attribution": "\"Female Nurse\" by Direct Media is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ },
+ "heloc": {
+  "files": [
+   "heloc-480.webp",
+   "heloc-960.webp",
+   "heloc-1152.webp"
+  ],
+  "width": 1152,
+  "height": 768,
+  "alt": "Homeowner at her kitchen table reviewing home equity paperwork beside a laptop",
+  "pages": [
+   "/heloc/"
+  ],
+  "source": "owner",
+  "source_id": "",
+  "title": "",
+  "creator": "Site owner (generated with ChatGPT)",
+  "creator_url": "",
+  "license": "Owner-supplied; AI-generated output (rights per OpenAI Terms of Use, which assign output to the user)",
+  "license_url": "https://openai.com/policies/terms-of-use/",
+  "landing_url": "https://chatgpt.com/s/i_6b13095d4e0c8191a8d835e5ff3386cb",
+  "provider": "owner",
+  "attribution": "",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP",
+  "provenance": "AI-generated image created in ChatGPT and supplied by the site owner on 2026-12-04 via share link https://chatgpt.com/s/i_6b13095d4e0c8191a8d835e5ff3386cb for use on this site",
+  "retrieved": "2026-12-04"
+ },
+ "sba-accounting": {
+  "files": [
+   "sba-accounting-480.webp",
+   "sba-accounting-960.webp",
+   "sba-accounting-1440.webp"
+  ],
+  "width": 1600,
+  "height": 1066,
+  "alt": "Desktop computer showing a financial line graph on a modern office desk with plants",
+  "pages": [
+   "/sba-loans/accounting/"
+  ],
+  "source": "pexels",
+  "source_id": "572056",
+  "title": "",
+  "creator": "Serpstat",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/572056/",
+  "provider": "pexels",
+  "attribution": "Photo by Serpstat on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-auto-repair": {
+  "files": [
+   "sba-auto-repair-480.webp",
+   "sba-auto-repair-960.webp",
+   "sba-auto-repair-1350.webp"
+  ],
+  "width": 1350,
+  "height": 900,
+  "alt": "Vehicle raised on a lift on the floor of an auto repair shop",
+  "pages": [
+   "/sba-loans/auto-repair/"
+  ],
+  "source": "pexels",
+  "source_id": "8985514",
+  "title": "",
+  "creator": "Artem Podrez",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/8985514/",
+  "provider": "pexels",
+  "attribution": "Photo by Artem Podrez on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-auto-repair-texas": {
+  "files": [
+   "sba-auto-repair-texas-480.webp",
+   "sba-auto-repair-texas-960.webp",
+   "sba-auto-repair-texas-1440.webp"
+  ],
+  "width": 1600,
+  "height": 1066,
+  "alt": "Red classic car parked inside an auto repair garage with tool carts and parts shelving",
+  "pages": [
+   "/sba-loans/auto-repair/texas/"
+  ],
+  "source": "pexels",
+  "source_id": "4480505",
+  "title": "",
+  "creator": "Andrea Piacquadio",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/4480505/",
+  "provider": "pexels",
+  "attribution": "Photo by Andrea Piacquadio on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-child-care": {
+  "files": [
+   "sba-child-care-480.webp",
+   "sba-child-care-960.webp",
+   "sba-child-care-1350.webp"
+  ],
+  "width": 1350,
+  "height": 900,
+  "alt": "Bright empty preschool classroom with small tables, chairs, and educational materials",
+  "pages": [
+   "/sba-loans/child-care/"
+  ],
+  "source": "pexels",
+  "source_id": "8088099",
+  "title": "",
+  "creator": "Artem Podrez",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/8088099/",
+  "provider": "pexels",
+  "attribution": "Photo by Artem Podrez on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-dentists": {
+  "files": [
+   "sba-dentists-480.webp",
+   "sba-dentists-960.webp",
+   "sba-dentists-1440.webp"
+  ],
+  "width": 1600,
+  "height": 1066,
+  "alt": "Modern dental operatory with a patient chair, overhead light, and dental equipment",
+  "pages": [
+   "/sba-loans/dentists/"
+  ],
+  "source": "pexels",
+  "source_id": "6473194",
+  "title": "",
+  "creator": "Gene Wide",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/6473194/",
+  "provider": "pexels",
+  "attribution": "Photo by Gene Wide on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-dentists-california": {
+  "files": [
+   "sba-dentists-california-480.webp",
+   "sba-dentists-california-960.webp",
+   "sba-dentists-california-1440.webp"
+  ],
+  "width": 1600,
+  "height": 1066,
+  "alt": "Dentist in a mask talking with a smiling patient seated in a dental chair",
+  "pages": [
+   "/sba-loans/dentists/california/"
+  ],
+  "source": "pexels",
+  "source_id": "3845810",
+  "title": "",
+  "creator": "Daniel Frank",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/3845810/",
+  "provider": "pexels",
+  "attribution": "Photo by Daniel Frank on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-insurance-agencies": {
+  "files": [
+   "sba-insurance-agencies-480.webp",
+   "sba-insurance-agencies-960.webp",
+   "sba-insurance-agencies-1440.webp"
+  ],
+  "width": 1600,
+  "height": 1066,
+  "alt": "Senior couple reviewing a contract with an insurance consultant in a professional office",
+  "pages": [
+   "/sba-loans/insurance-agencies/"
+  ],
+  "source": "pexels",
+  "source_id": "8441774",
+  "title": "",
+  "creator": "Kampus Production",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/8441774/",
+  "provider": "pexels",
+  "attribution": "Photo by Kampus Production on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-insurance-agencies-texas": {
+  "files": [
+   "sba-insurance-agencies-texas-480.webp",
+   "sba-insurance-agencies-texas-960.webp",
+   "sba-insurance-agencies-texas-1440.webp"
+  ],
+  "width": 1600,
+  "height": 1066,
+  "alt": "Two people shaking hands across a table in a bright, modern office",
+  "pages": [
+   "/sba-loans/insurance-agencies/texas/"
+  ],
+  "source": "pexels",
+  "source_id": "6457568",
+  "title": "",
+  "creator": "Kampus Production",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/6457568/",
+  "provider": "pexels",
+  "attribution": "Photo by Kampus Production on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-physicians": {
+  "files": [
+   "sba-physicians-480.webp",
+   "sba-physicians-960.webp",
+   "sba-physicians-1440.webp"
+  ],
+  "width": 1600,
+  "height": 1066,
+  "alt": "Modern medical clinic waiting room with contemporary seating and clean decor",
+  "pages": [
+   "/sba-loans/physicians/"
+  ],
+  "source": "pexels",
+  "source_id": "8459996",
+  "title": "",
+  "creator": "Los Muertos Crew",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/8459996/",
+  "provider": "pexels",
+  "attribution": "Photo by Los Muertos Crew on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-plumbing-hvac": {
+  "files": [
+   "sba-plumbing-hvac-480.webp",
+   "sba-plumbing-hvac-960.webp",
+   "sba-plumbing-hvac-1440.webp"
+  ],
+  "width": 1600,
+  "height": 1066,
+  "alt": "HVAC technician servicing an outdoor wall-mounted condenser unit",
+  "pages": [
+   "/sba-loans/plumbing-hvac/"
+  ],
+  "source": "pexels",
+  "source_id": "7347538",
+  "title": "",
+  "creator": "Richard Low Hong",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/7347538/",
+  "provider": "pexels",
+  "attribution": "Photo by Richard Low Hong on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-restaurants": {
+  "files": [
+   "sba-restaurants-480.webp",
+   "sba-restaurants-960.webp",
+   "sba-restaurants-1440.webp"
+  ],
+  "width": 1600,
+  "height": 1066,
+  "alt": "Chefs working under hanging lamps in a busy restaurant kitchen during service",
+  "pages": [
+   "/sba-loans/restaurants/"
+  ],
+  "source": "pexels",
+  "source_id": "5490976",
+  "title": "",
+  "creator": "Rachel Claire",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/5490976/",
+  "provider": "pexels",
+  "attribution": "Photo by Rachel Claire on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-restaurants-california": {
+  "files": [
+   "sba-restaurants-california-480.webp",
+   "sba-restaurants-california-960.webp",
+   "sba-restaurants-california-1440.webp"
+  ],
+  "width": 1600,
+  "height": 1066,
+  "alt": "Beachfront pier restaurant with umbrellas and outdoor dining on a sunny day",
+  "pages": [
+   "/sba-loans/restaurants/california/"
+  ],
+  "source": "pexels",
+  "source_id": "32884007",
+  "title": "",
+  "creator": "Abhishek Navlakha",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/32884007/",
+  "provider": "pexels",
+  "attribution": "Photo by Abhishek Navlakha on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-restaurants-florida": {
+  "files": [
+   "sba-restaurants-florida-480.webp",
+   "sba-restaurants-florida-960.webp",
+   "sba-restaurants-florida-1440.webp"
+  ],
+  "width": 1600,
+  "height": 1066,
+  "alt": "Overhead view of a casual restaurant with a food counter, pendant lamps, and wooden tables",
+  "pages": [
+   "/sba-loans/restaurants/florida/"
+  ],
+  "source": "pexels",
+  "source_id": "2253643",
+  "title": "",
+  "creator": "Pixabay",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/2253643/",
+  "provider": "pexels",
+  "attribution": "Photo by Pixabay on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-restaurants-georgia": {
+  "files": [
+   "sba-restaurants-georgia-480.webp",
+   "sba-restaurants-georgia-960.webp",
+   "sba-restaurants-georgia-1440.webp"
+  ],
+  "width": 1600,
+  "height": 1066,
+  "alt": "Chef plating small dishes on wooden boards in a restaurant kitchen",
+  "pages": [
+   "/sba-loans/restaurants/georgia/"
+  ],
+  "source": "pexels",
+  "source_id": "1267320",
+  "title": "",
+  "creator": "Life Of Pix",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/1267320/",
+  "provider": "pexels",
+  "attribution": "Photo by Life Of Pix on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-veterinarians": {
+  "files": [
+   "sba-veterinarians-480.webp",
+   "sba-veterinarians-960.webp",
+   "sba-veterinarians-1440.webp"
+  ],
+  "width": 1600,
+  "height": 1066,
+  "alt": "Gloved veterinarian scanning a cat with a handheld digital device during an exam",
+  "pages": [
+   "/sba-loans/veterinarians/"
+  ],
+  "source": "pexels",
+  "source_id": "6235232",
+  "title": "",
+  "creator": "Tima Miroshnichenko",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/6235232/",
+  "provider": "pexels",
+  "attribution": "Photo by Tima Miroshnichenko on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "sba-veterinarians-california": {
+  "files": [
+   "sba-veterinarians-california-480.webp",
+   "sba-veterinarians-california-960.webp",
+   "sba-veterinarians-california-1440.webp"
+  ],
+  "width": 1600,
+  "height": 1066,
+  "alt": "Veterinarian examining a dog on an exam table in a modern clinic",
+  "pages": [
+   "/sba-loans/veterinarians/california/"
+  ],
+  "source": "pexels",
+  "source_id": "7469232",
+  "title": "",
+  "creator": "Mikhail Nilov",
+  "creator_url": "",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "landing_url": "https://www.pexels.com/photo/7469232/",
+  "provider": "pexels",
+  "attribution": "Photo by Mikhail Nilov on Pexels",
+  "attribution_required": false,
+  "modifications": "cropped, resized, converted to WebP; previously hotlinked",
+  "retrieved": "2026-12-04"
+ },
+ "tile-business": {
+  "files": [
+   "tile-business-480.webp",
+   "tile-business-960.webp",
+   "tile-business-1021.webp"
+  ],
+  "width": 1021,
+  "height": 681,
+  "alt": "Smiling shop owner in a black hijab standing inside her store beside shelves of goods",
+  "pages": [
+   "/"
+  ],
+  "source": "openverse",
+  "source_id": "fdac19a0-2304-4e44-8f77-a8dd503d8bc4",
+  "title": "Nasra Agil, owner Mogadishu's first",
+  "creator": "The African Union Mission in Somalia",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/3372982/free-photo-image-hijab-muslim-africa",
+  "provider": "rawpixel",
+  "attribution": "\"Nasra Agil, owner Mogadishu's first\" by The African Union Mission in Somalia is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-04"
+ }
+}

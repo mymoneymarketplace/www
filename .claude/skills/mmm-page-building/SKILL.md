@@ -30,11 +30,19 @@ they conflict:
   location pages.
 - **Rule 8 (indexer) is suspended:** do not submit ordinary pages to the Google Indexing API
   (it is documented only for JobPosting/BroadcastEvent). Use the sitemap.
+- **Design system (Dec 2026):** every page uses `assets/mmm.css` and the shared chrome in
+  `scripts/lib/chrome.js`. Read `DESIGN_SYSTEM.md` before any visual or template change and
+  `EDITORIAL_PUBLISHING_GUIDE.md` before publishing. Never hand-edit a page's header, nav,
+  breadcrumbs or footer: legacy pages get them from `scripts/apply-design-system.js`
+  (idempotent, run by `npm run build` and by the SBA generators).
 - **New hand-authored pages** go through `scripts/build-editorial.js` (content in
-  `content/pages/*.js`, shared `/assets/site.css` + `/assets/site.js`). Its CTA tokens add the
+  `content/pages/*.js`). It requires a licensed featured photo (`scripts/images/imagetool.py`,
+  recorded in `data/images.json` + `IMAGE_LICENSES.csv`). Its CTA tokens add the
   affiliation disclosure, `rel="nofollow sponsored"`, UTMs and Clarity click tracking.
 - **Navigation:** primary nav is Credit Cards / Business Loans / HELOC / Real Estate /
-  Resources; `scripts/update-nav.py` applies it to pages and generators.
+  Resources, defined once in `scripts/lib/chrome.js` (`NAV`). `scripts/update-nav.py` is superseded.
+- **Checks before commit:** `npm run build`, `npm test`, `node scripts/content-audit.js`
+  (no new CRITICAL/HIGH), `node scripts/qa/interaction-check.js`.
 - **Disclosure:** the three brands are affiliated companies. Never describe them as independent.
 
 ## Source of truth hierarchy

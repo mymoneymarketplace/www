@@ -35,7 +35,7 @@ New HELOC articles go under `/heloc/<slug>/`, investor articles under `/real-est
 ## 3. How to publish a page
 1. **Check for overlap.** Search `SEO_URL_INVENTORY.csv`, `content/pages/` and the sitemap for a page with the same search intent. If one exists, improve it instead of creating a near-duplicate. One intent, one URL.
 2. **Validate demand** with DataForSEO for the topic (not keyword variants of an existing page).
-3. **Write a module** in `content/pages/<slug>.js` (see the existing ones for the schema), then run:
+3. **Write a module** in `content/pages/<slug>.js` (schema, photo rules and an example module: `EDITORIAL_PUBLISHING_GUIDE.md`; design reference: `DESIGN_SYSTEM.md`), then run:
    ```
    node scripts/build-editorial.js        # renders pages; fails on broken links, title >60, meta >155
    node scripts/build-sitemap.js

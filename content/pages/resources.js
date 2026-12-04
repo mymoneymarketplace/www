@@ -1,7 +1,6 @@
-const card = (href, title, desc) => `<a class="rcard" href="${href}"><strong>${title}</strong><span>${desc}</span></a>`;
-const section = (id, h, intro, cards) => `<section class="hub-section" id="${id}"><h2>${h}</h2><p>${intro}</p><div class="card-grid">
-${cards.map(c => card(...c)).join('\n')}
-</div></section>`;
+// Resources hub: rendered by the hub template as photo article cards
+// (images resolve automatically from data/images.json by route).
+const section = (id, title, desc, cards, more) => ({ id, title, desc, alt: false, items: cards.map(([href, t, d]) => ({ href, title: t, desc: d })), ...(more || {}) });
 
 module.exports = {
     path: '/resources/',
@@ -14,16 +13,8 @@ module.exports = {
     crumbs: [['Resources', null]],
     published: '2026-12-04',
     modified: '2026-12-04',
-    body: [
-        `<div class="toc"><strong>Jump to</strong><ol>
-<li><a href="#home-equity">HELOCs &amp; Home Equity</a></li>
-<li><a href="#business">Business Financing</a></li>
-<li><a href="#sba">SBA Loans</a></li>
-<li><a href="#real-estate">Real Estate Financing</a></li>
-<li><a href="#cards">Credit Cards</a></li>
-<li><a href="#calculators">Financial Calculators</a></li>
-<li><a href="#guides">Personal Finance Guides</a></li>
-</ol></div>`,
+    intro: `<nav class="home-hero__chips topic-chips" aria-label="Jump to a topic"><a href="#home-equity">HELOCs &amp; Home Equity</a><a href="#business">Business Financing</a><a href="#sba">SBA Loans</a><a href="#real-estate">Real Estate</a><a href="#cards">Credit Cards</a><a href="#calculators">Calculators</a><a href="#guides">Personal Finance</a></nav>`,
+    sections: [
         section('home-equity', 'HELOCs &amp; Home Equity', 'Borrowing against the equity in your home: how lines are sized, what they cost, and how they compare with refinancing.', [
             ['/heloc/', 'HELOC Guide for 2027', 'How a home equity line of credit works, start to finish.'],
             ['/heloc/requirements/', 'HELOC Qualification Requirements', 'Equity, credit, DTI, documents and property rules.'],
@@ -81,5 +72,5 @@ module.exports = {
             ['/personal-loans/bad-credit/', 'Personal Loans for Bad Credit', 'What to expect and what to avoid.'],
             ['/savings/', 'Savings Accounts', 'How savings account types differ.'],
         ]),
-    ].join('\n'),
+    ],
 };

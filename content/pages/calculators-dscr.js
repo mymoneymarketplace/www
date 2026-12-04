@@ -10,26 +10,32 @@ module.exports = {
     published: '2026-12-04',
     modified: '2026-12-04',
     body: `
-<div class="calc" id="dscr-calc">
-  <div class="calc-grid">
-    <div><label for="rent">Monthly rent ($)</label><input id="rent" type="number" min="0" step="25" value="2600" inputmode="decimal"></div>
-    <div><label for="loan">Loan amount ($)</label><input id="loan" type="number" min="0" step="1000" value="280000" inputmode="decimal"></div>
-    <div><label for="rate">Assumed interest rate (%)</label><input id="rate" type="number" min="0" max="30" step="0.125" value="7.5" inputmode="decimal"></div>
-    <div><label for="term">Amortization (years)</label><select id="term"><option value="30" selected>30</option><option value="25">25</option><option value="20">20</option><option value="io">Interest-only</option></select></div>
-    <div><label for="tax">Annual property taxes ($)</label><input id="tax" type="number" min="0" step="100" value="4200" inputmode="decimal"></div>
-    <div><label for="ins">Annual insurance ($)</label><input id="ins" type="number" min="0" step="100" value="1800" inputmode="decimal"></div>
-    <div><label for="hoa">Monthly HOA dues ($)</label><input id="hoa" type="number" min="0" step="10" value="0" inputmode="decimal"></div>
-    <div><label for="target">Target DSCR</label><select id="target"><option value="1.0">1.00</option><option value="1.1">1.10</option><option value="1.2">1.20</option><option value="1.25" selected>1.25</option></select></div>
-  </div>
-  <div class="calc-out" aria-live="polite">
-    <div class="stat"><span>Principal &amp; interest</span><strong id="o-pi">&ndash;</strong></div>
-    <div class="stat"><span>Total PITIA</span><strong id="o-pitia">&ndash;</strong></div>
-    <div class="stat"><span>DSCR</span><strong id="o-dscr">&ndash;</strong></div>
-    <div class="stat"><span>Max loan at target DSCR</span><strong id="o-max">&ndash;</strong></div>
-  </div>
-  <p class="calc-note" id="o-note"></p>
-  <p class="calc-note">Estimates only, not a loan offer. Lenders decide which rent figure to use (lease or appraiser market rent), set their own DSCR minimums, and price loans from full underwriting.</p>
+<form class="calc" id="dscr-calc" novalidate onsubmit="return false">
+<div class="calc__inputs"><h2>The rental</h2>
+<div class="field"><label for="rent">Monthly rent</label><div class="input"><span>$</span><input id="rent" name="rent" type="text" inputmode="decimal" value="2,600" aria-describedby="rent-err rent-hint" autocomplete="off"></div><input type="range" data-for="rent" min="500" max="15000" step="25" value="2,600" aria-label="Monthly rent slider" tabindex="-1"><span class="hint" id="rent-hint">Use the lease or an appraiser’s market-rent estimate.</span><span class="err" id="rent-err" role="alert"></span></div>
+<div class="field"><label for="loan">Loan amount</label><div class="input"><span>$</span><input id="loan" name="loan" type="text" inputmode="decimal" value="280,000" aria-describedby="loan-err" autocomplete="off"></div><input type="range" data-for="loan" min="50000" max="2000000" step="5000" value="280,000" aria-label="Loan amount slider" tabindex="-1"><span class="err" id="loan-err" role="alert"></span></div>
+<div class="field"><label for="rate">Assumed interest rate</label><div class="input"><input id="rate" name="rate" type="text" inputmode="decimal" value="7.5" aria-describedby="rate-err rate-hint" autocomplete="off"><span>%</span></div><input type="range" data-for="rate" min="3" max="14" step="0.125" value="7.5" aria-label="Assumed interest rate slider" tabindex="-1"><span class="hint" id="rate-hint">Annual rate.</span><span class="err" id="rate-err" role="alert"></span></div>
+<div class="field"><label for="term">Amortization</label><div class="input"><select id="term" name="term"><option value="30" selected>30 years</option><option value="25">25 years</option><option value="20">20 years</option><option value="io">Interest-only</option></select></div></div>
+<div class="field"><label for="tax">Annual property taxes</label><div class="input"><span>$</span><input id="tax" name="tax" type="text" inputmode="decimal" value="4,200" aria-describedby="tax-err" autocomplete="off"></div><span class="err" id="tax-err" role="alert"></span></div>
+<div class="field"><label for="ins">Annual insurance</label><div class="input"><span>$</span><input id="ins" name="ins" type="text" inputmode="decimal" value="1,800" aria-describedby="ins-err" autocomplete="off"></div><span class="err" id="ins-err" role="alert"></span></div>
+<div class="field"><label for="hoa">Monthly HOA dues</label><div class="input"><span>$</span><input id="hoa" name="hoa" type="text" inputmode="decimal" value="0" aria-describedby="hoa-err" autocomplete="off"></div><span class="err" id="hoa-err" role="alert"></span></div>
+<div class="field"><label for="target">Target DSCR</label><div class="input"><select id="target" name="target" aria-describedby="target-hint"><option value="1.0">1.00</option><option value="1.1">1.10</option><option value="1.2">1.20</option><option value="1.25" selected>1.25</option></select></div><span class="hint" id="target-hint">Many lenders look for 1.00 to 1.25 or higher.</span></div>
+<div class="calc__actions"><button type="reset" class="btn btn--secondary btn--sm" id="calc-reset">Reset to example</button></div>
 </div>
+<div class="calc__results" aria-live="polite">
+<div><p class="label">Debt service coverage ratio</p><p class="calc__big" id="o-dscr">–</p><p class="calc__sub" id="o-dscr-sub"></p></div>
+<div class="calc__bar" aria-hidden="true"><i id="b-pi" style="background:var(--navy-700)"></i><i id="b-esc" style="background:var(--navy-200)"></i><i id="b-cf" style="background:var(--green-600)"></i></div>
+<div class="calc__legend" aria-hidden="true"><span><i style="background:var(--navy-700)"></i>Principal &amp; interest</span><span><i style="background:var(--navy-200)"></i>Taxes, insurance, HOA</span><span><i style="background:var(--green-600)"></i>Rent left over</span></div>
+<div class="calc__rows">
+<div><span>Principal &amp; interest</span><b id="o-pi">–</b></div>
+<div><span>Total PITIA</span><b id="o-pitia">–</b></div>
+<div><span>Rent minus PITIA</span><b id="o-cf">–</b></div>
+<div><span>Max loan at target DSCR</span><b id="o-max">–</b></div>
+</div>
+<p class="calc__note" id="o-note"></p>
+<p class="calc__disclaimer">Estimates only, not a loan offer. Lenders set rent, rate, reserve and DSCR requirements during underwriting. Cash flow shown is before vacancy, repairs and management.</p>
+</div>
+</form>
 
 <h2>The formula</h2>
 <div class="callout"><p><strong>DSCR = monthly rent &divide; monthly PITIA</strong></p>
@@ -48,24 +54,26 @@ module.exports = {
 
 {{CTA:fundrock:calculator}}
 `,
-    extraScript: `<script>
+    extraScript: `<script src="/assets/calc/finance.js"></script>
+<script>
 (function(){
-  var $=function(id){return document.getElementById(id);};
-  var fmt=function(n){return '$'+Math.round(n).toLocaleString('en-US');};
-  function pi(L,r,t){var i=r/12; if(t==='io') return L*i; var n=(+t)*12; return i>0?L*i/(1-Math.pow(1+i,-n)):L/n;}
+  var C=window.MMMCalc, f=document.getElementById('dscr-calc'), $=function(i){return document.getElementById(i);};
+  var IDS=['rent','loan','rate','term','tax','ins','hoa','target'], MAP={rent:'rent',loan:'loan',rate:'ratePct',term:'amortYears',tax:'taxesYearly',ins:'insuranceYearly',hoa:'hoaMonthly',target:'target'};
+  function show(errors){IDS.forEach(function(id){var e=$(id+'-err'); if(!e) return; var msg=errors[MAP[id]]||''; e.textContent=msg; $(id).closest('.input').classList.toggle('is-invalid',!!msg); $(id).setAttribute('aria-invalid',msg?'true':'false');});}
   function calc(){
-    var rent=+$('rent').value||0, L=+$('loan').value||0, r=(+$('rate').value||0)/100, t=$('term').value;
-    var esc=(+$('tax').value||0)/12+(+$('ins').value||0)/12+(+$('hoa').value||0), tgt=+$('target').value;
-    var p=pi(L,r,t), pitia=p+esc, d=pitia>0?rent/pitia:0;
-    var unit=pi(1,r,t), maxPI=rent/tgt-esc, maxL=unit>0&&maxPI>0?maxPI/unit:0;
-    $('o-pi').textContent=fmt(p)+'/mo';
-    $('o-pitia').textContent=fmt(pitia)+'/mo';
-    $('o-dscr').textContent=d.toFixed(2);
-    $('o-max').textContent=fmt(maxL);
-    var cf=rent-pitia;
-    $('o-note').textContent=(d>=tgt?'Meets':'Below')+' your target of '+tgt.toFixed(2)+'. Rent minus PITIA: '+(cf<0?'-':'')+fmt(Math.abs(cf))+'/mo (before vacancy, repairs and management).';
+    var inp={}; IDS.forEach(function(id){inp[MAP[id]]=$(id).value;}); if(inp.amortYears==='io') inp.amortYears=0;
+    var r=C.dscr(inp); show(r.ok?{}:r.errors);
+    if(!r.ok){['o-dscr','o-pi','o-pitia','o-cf','o-max'].forEach(function(i){$(i).textContent='–';}); $('o-dscr-sub').textContent=''; var n=$('o-note'); n.textContent='Check the highlighted fields to see your estimate.'; n.className='calc__note is-warn'; ['b-pi','b-esc','b-cf'].forEach(function(i){$(i).style.width='0';}); return;}
+    var m=C.money, x=r.inputs;
+    $('o-dscr').textContent=r.dscr.toFixed(2); $('o-dscr-sub').textContent=(r.meetsTarget?'Meets':'Below')+' your target of '+x.target.toFixed(2);
+    $('o-pi').textContent=m(r.principalInterest)+'/mo'; $('o-pitia').textContent=m(r.pitia)+'/mo'; $('o-cf').textContent=m(r.cashFlow)+'/mo'; $('o-max').textContent=m(r.maxLoan);
+    var base=Math.max(x.rent,r.pitia); $('b-pi').style.width=(r.principalInterest/base*100)+'%'; $('b-esc').style.width=(r.escrow/base*100)+'%'; $('b-cf').style.width=(Math.max(0,r.cashFlow)/base*100)+'%';
+    var n=$('o-note'); n.className=r.meetsTarget?'calc__note':'calc__note is-warn';
+    n.textContent=r.cashFlow<0?'Rent does not cover the full housing payment at these numbers.':'Rent covers PITIA '+r.dscr.toFixed(2)+' times. Cash flow is before vacancy, repairs and management.';
   }
-  ['rent','loan','rate','term','tax','ins','hoa','target'].forEach(function(id){$(id).addEventListener('input',calc);$(id).addEventListener('change',calc);});
+  f.addEventListener('input',function(e){var t=e.target; if(t.type==='range'){var o=$(t.getAttribute('data-for')); o.value=Number(t.value).toLocaleString('en-US');} else {var s=f.querySelector('input[type=range][data-for="'+t.id+'"]'); if(s){var v=Number(String(t.value).replace(/[$,%\s]/g,'')); if(isFinite(v)) s.value=v;}} calc();});
+  f.addEventListener('change',calc);
+  f.addEventListener('reset',function(){setTimeout(function(){f.querySelectorAll('input[type=range]').forEach(function(s){var o=$(s.getAttribute('data-for')); s.value=Number(String(o.value).replace(/,/g,''));}); calc();},0);});
   calc();
 })();
 </script>`,
