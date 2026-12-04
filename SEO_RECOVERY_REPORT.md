@@ -2,7 +2,7 @@
 
 - **Release date:** 2026-12-04
 - **Repository:** `mymoneymarketplace/www` (GitHub Pages, deploys from `main`)
-- **Rollback checkpoint:** git tag `pre-seo-cleanup-2026-12-04` (= production `main` @ `e004ef2`)
+- **Rollback checkpoint:** production `main` @ `e004ef2` (still in `main`'s history; the `pre-seo-cleanup-2026-12-04` tag could not be pushed from the release environment and exists only locally)
 - **Companion files:** `SEO_URL_INVENTORY.csv` (every URL, disposition, reason, status), `SEO_CONTENT_STRATEGY.md` (publishing rules for the daily automation)
 
 > Read this file, the inventory and the strategy before publishing or regenerating anything.
@@ -112,5 +112,19 @@ See section 6, which is filled in after deployment. Nothing is reported as remov
 6. **`master` branch:** its useful commits are merged into `main` by this release. Retire `master` so nobody works on an undeployed branch again.
 7. **Held SBA state pages (15):** re-evaluate only after recovery is confirmed, one at a time, with keyword demand and unique data (see strategy).
 
-## 6. Production verification results
-_Filled in after deploy; see the commit that follows the merge._
+## 6. Production verification results (2026-12-04)
+Release: PR mymoneymarketplace/www#1, merge commit `2ba86f6`. The GitHub Pages deployment of `2ba86f6` completed at 18:11 UTC (`last-modified` 18:12 UTC on live pages). Checks ran via the DataForSEO on-page crawler between 18:13 and 18:15 UTC.
+
+| Check | Result |
+|---|---|
+| Deployed tree (`2ba86f6`) | 139 `index.html` pages; **0** `business-loans/<city>-<st>/` files. GitHub Pages serves only files in the deployed tree, so every removed path falls through to `/404.html`. |
+| Removed city URLs, fetched live | **8 of 212** fetched individually after the deploy: akron-oh, new-york-ny, yonkers-ny, los-angeles-ca, houston-tx, miami-fl, chicago-il, washington-dc. All returned **HTTP 404** with the custom 404 page (5,071 bytes). The other 204 were not fetched one by one; their removal is confirmed by the deployed tree above. |
+| `/sitemap.xml` | HTTP 200, **26,212 bytes**, byte-for-byte the same size as the 139-URL sitemap in `main` (the old 343-URL sitemap was 65,414 bytes). 0 city URLs in that file. |
+| New pages (8) | `/resources/`, `/heloc/`, `/heloc/requirements/`, `/heloc/heloc-vs-cash-out-refinance/`, `/real-estate-financing/`, `/calculators/`, `/calculators/heloc/`, `/calculators/dscr/`: all **HTTP 200**, self-canonical, H1 and meta as built. |
+| `/business-loans/` | HTTP 200; 0 city links; guides grid present; "AFFILIATED FUNDING PARTNER" box; no GA placeholder; `/assets/site.js` loaded. |
+| Homepage | HTTP 200; 0 links to github.io; 0 city links; links to `/heloc/`; footer names FundRock Capital; no `GA_MEASUREMENT_ID`. |
+| `/disclosures/` | HTTP 200; names National HELOC, Lendmate Capital and FundRock Capital. |
+| Kept pages sampled | `/credit-cards/instacart-shoppers/`, `/sba-loans/after-bankruptcy/` (the two best-ranking URLs) and `/sba-loans/restaurants/texas/`: all HTTP 200, unchanged canonicals. |
+| Held SBA state page | `/sba-loans/dentists/florida/`: 404 (never deployed, still not deployed). |
+
+Follow-up commit (after this section was written): replaced the unsupported "Get funded in 24 hours" meta/og description and the "same-day funding" hero line on `/business-loans/`.
