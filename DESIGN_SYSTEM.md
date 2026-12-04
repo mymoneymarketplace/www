@@ -1,0 +1,183 @@
+# My Money Marketplace design system
+
+One stylesheet, one set of partials, every page. This document is the reference
+for anyone (person or automation) who builds or edits a page on
+mymoneymarketplace.com.
+
+| Piece | File | What it is |
+| --- | --- | --- |
+| Stylesheet | `assets/mmm.css` | Tokens, base, layout, global chrome, components, templates, legacy normalization. Loaded **last** in `<head>` on every page. |
+| Partials | `scripts/lib/chrome.js` | Header, navigation, breadcrumbs, footer, head assets, responsive `<picture>`/`<img>`, partner CTA panel, disclosure text. |
+| Icons | `scripts/lib/icons.js` | 30 Lucide icons (ISC licence, `assets/brand/LICENSE-lucide.txt`) inlined as SVG, `aria-hidden`. |
+| Editorial builder | `scripts/build-editorial.js` | Renders `content/pages/*.js` modules (homepage, hubs, guides, calculators). See `EDITORIAL_PUBLISHING_GUIDE.md`. |
+| Legacy applicator | `scripts/apply-design-system.js` | Puts the 130 generator-built pages (credit cards, SBA, product, legal) on the same chrome without regenerating their content. Idempotent. |
+| Calculator module | `assets/calc/finance.js` | Pure calculation + validation shared by the pages and `tests/calculators.test.js`. |
+| Photos | `data/images.json`, `assets/img/`, `IMAGE_LICENSES.csv` | Every photo with its source, licence and the pages it is used on. Managed with `scripts/images/imagetool.py`. |
+| Brand assets | `assets/brand/` | Logo (the existing logo, trimmed of its transparent margin, no redesign), favicons cut from the logo's own mark. |
+
+Benchmark: NerdWallet-style discovery hub (owner direction): friendly, calm,
+category-led, editorial photography, clean article previews, natural rather than
+aggressive conversion. Inspiration only; the identity below is our own (navy +
+green + lime from our logo).
+
+---
+
+## 1. Tokens
+
+All values live in `:root` in `assets/mmm.css`. Use the variables, never raw hex,
+in new CSS.
+
+### Colour
+
+| Token | Value | Use |
+| --- | --- | --- |
+| `--navy-800` | `#12294b` | Brand navy (logo wordmark). Hub/home hero background, footer. |
+| `--navy-900` | `#0b1f3a` | Headings on light backgrounds. |
+| `--navy-700` / `-100` / `-50` | `#1d3b66` / `#e6ecf5` / `#f3f6fb` | Secondary icon tiles, HELOC partner accent, subtle fills. |
+| `--green-600` | `#008254` | **Action colour**: primary buttons (unchanged from the previous site). |
+| `--green-700` / `-800` | `#006b45` / `#00553a` | Links, hover states, kicker text. |
+| `--green-200` / `-100` / `-50` | `#bfe3d1` / `#ddf2e8` / `#eff8f3` | Borders on hover, mint hero gradient, icon tiles. |
+| `--lime-400` / `-500` / `-100` | `#9ccb5b` / `#7fb241` / `#eef6e2` | Logo accent: emphasis on navy, FundRock accent, chart series. |
+| `--ink` / `--ink-2` / `--ink-3` | `#14213a` / `#3d4a5f` / `#5b677a` | Body text / secondary text / captions and meta. |
+| `--line` / `--line-2` | `#dbe2ea` / `#e9eef3` | Borders, dividers. |
+| `--surface` | `#f6f8fa` | Alternate section background. |
+| `--amber-*`, `--red-700`, `--blue-*` | | Warnings, errors, informational callouts only. |
+
+Measured WCAG 2.x contrast (all AA or better for their use):
+ink on white 16.0:1 · ink-2 on white 9.0:1 · ink-3 on white 5.7:1 · ink-3 on surface 5.4:1 ·
+white on green-600 button 4.9:1 · green-700 link on white 6.6:1 · white on navy-800 14.5:1 ·
+lime-400 on navy-800 7.7:1 · green-700 on mint 6.1:1.
+
+### Type
+
+Font: **Inter** (Google Fonts, 400–800), system-ui fallback. Base 17px / 1.7.
+
+| Token | Value | Use |
+| --- | --- | --- |
+| `--fs-display` | `clamp(34px, 4.6vw, 52px)` | Homepage H1 only |
+| `--fs-h1` | `clamp(30px, 3.6vw, 42px)` | Page H1 (all other templates) |
+| `--fs-h2` | `clamp(24px, 2.4vw, 30px)` | Section headings |
+| `--fs-h3` / `--fs-h4` | 20px / 17px | Card and sub-section headings |
+| `--fs-lg` / `--fs-base` / `--fs-sm` / `--fs-xs` | 19 / 17 / 14 / 12.5px | Dek, body, UI, captions |
+
+One H1 per page (enforced by the editorial builder). Headings keep a strict order.
+
+### Space, shape, layout
+
+* Spacing scale (4px base): `--s1` 4 · `--s2` 8 · `--s3` 12 · `--s4` 16 · `--s5` 24 · `--s6` 32 · `--s7` 48 · `--s8` 64 · `--s9` 96.
+* Radius: `--r-sm` 6 (inputs, tags) · `--r-md` 10 (cards, buttons, tables) · `--r-lg` 14 (photos, panels) · `--r-pill`.
+* Shadow: `--sh-1` resting, `--sh-2` hover/raised. Cards are flat with a border at rest.
+* Containers: `--w-page` 1200 (`.wrap`), `--w-wide` 960, `--w-prose` 720 (`.wrap--prose`, article body), gutter 24.
+* Header height `--header-h` 68 (sticky). `scroll-padding-top` keeps anchors clear of it.
+
+### Breakpoints
+
+| Width | Change |
+| --- | --- |
+| ≤ 1080px | Article sidebar drops below; inline "In this guide" TOC appears. |
+| ≤ 1024px | Header switches to the mobile drawer; 4/3-column grids become 2. |
+| ≤ 900px | Split heroes stack (photo first on legacy heroes); feature splits stack. |
+| ≤ 640px / 560px | Single-column grids; partner panels and their buttons go full width. |
+| ≤ 480px | Homepage category panel becomes 2 columns. |
+
+---
+
+## 2. Global chrome (every page)
+
+Generated only by `scripts/lib/chrome.js`; never hand-edit header/footer HTML in a page.
+Each block is wrapped in marker comments (`<!--mmm:header-->…<!--/mmm:header-->`,
+`crumbs`, `footer`, `head`, `main`, `banner`, `heromedia`) so it can be re-rendered
+in place.
+
+* **Head assets**: favicon set (`/favicon.ico`, 32px PNG, Apple touch icon), `theme-color` `#12294b`, `/assets/mmm.css?v=<version>`. Bump `CSS_VERSION` in `chrome.js` when `mmm.css` changes.
+* **Header** (`.mmm-header`): skip link → `#main`, logo (`/assets/brand/logo-80.webp`, 150×40 display), primary navigation in the fixed order **Credit Cards · Business Loans · HELOC · Real Estate · Resources**, each with a dropdown of live pages only, and one tool button ("Calculators"). No partner CTA in the header. Current section gets `aria-current` and a green underline.
+  * Desktop: dropdowns open on hover and keyboard focus (`:focus-within`).
+  * ≤1024px: hamburger toggles a full-height drawer (`.is-open`, `aria-expanded`, body scroll lock); top-level items expand as accordions; Escape closes. Logic in `assets/site.js`.
+* **Breadcrumbs** (`.mmm-crumbs`): directly under the header on every page except the homepage. Last item is `aria-current="page"`. The visible trail must match the page's BreadcrumbList JSON-LD (the applicator rebuilds it from the page's existing trail; JSON-LD is not touched).
+* **Footer** (`.mmm-footer`): navy, logo + one-line description, four link columns (Credit cards, Business, Home & real estate, Company) and the site-wide disclosure (affiliations with Lendmate Capital, National HELOC and FundRock Capital; compensation from partner links including credit card offers; not a lender; no advice).
+
+---
+
+## 3. Components
+
+All class names below are in `assets/mmm.css` §5.
+
+| Component | Markup | Notes |
+| --- | --- | --- |
+| Buttons | `.btn.btn--primary` (green), `.btn--secondary` (outline), `.btn--light` (on navy), `.btn--sm`, `.btn--block` | 44px min height. One primary per view. |
+| Text link with arrow | `.link-arrow` + `icon('arrow-right')` | "See all" links in section heads. |
+| Kicker / tag | `.kicker` (uppercase green label), `.kicker--light` on navy, `.tag` | Category label above titles. |
+| Photo | `C.picture(key, {eager, sizes, cls, noCaption})` → `figure.photo` with credit `figcaption` | Width/height always set (no CLS). Lazy unless `eager`. |
+| Article card | `articleCard({href,title,desc,kicker,image})` → `a.acard` | Photo (decorative alt, the title carries meaning) + kicker + title + description. Image resolves from `data/images.json` by route. |
+| Tile | `a.tile` with `.tile__icon(--navy/--lime)`; `.tile--row` horizontal | Icon tiles for categories and tools. |
+| Category panel | `.home-cats__panel` with `a.cat` | Homepage only; overlaps the hero. |
+| Feature split | `.feature-split(--flip)` | Photo + copy + checklist + actions. |
+| Checklist / pros-cons | `ul.checklist(--x)`, `.proscons` | Icons via CSS, no images. |
+| Table | `div.table-wrap > table.t` | Wrapper scrolls horizontally on small screens; page never scrolls sideways. Editorial builder wraps tables automatically. |
+| Callout | `.callout`, `.callout.warn`, `.callout.tip` | Formulas, caveats, tips. |
+| Key takeaways | `section.takeaways` | Top of articles (`takeaways: []` in a module). |
+| Table of contents | `nav.toc` (inline, ≤1080px) + sidebar "On this page" | Auto-built from `<h2 id>`. |
+| Stats / bar chart | `.stats > .stat`, `.barchart` (`{{BARS:…}}` token) | Only sourced numbers. |
+| FAQ | `section.faq-block > details/summary` | Mirrors FAQPage JSON-LD. |
+| Sources | `section.sources > ol` | Title, publisher, URL, accessed date. |
+| Partner CTA panel | `C.ctaPanel(brand, key, pageSlug)` / `{{CTA:brand:key}}` | See §5. |
+| Form field | `.field > label + .input(.input--prefix/suffix) + .hint + .err[role=alert]` | `aria-invalid` + `aria-describedby` set by the page script. |
+| Calculator | `form.calc > .calc__inputs + .calc__results(.calc__big, .calc__bar, .calc__legend, .calc__rows, .calc__note, .calc__disclaimer)` | Structure informed by the 21st.dev "Calculator Widget" pattern (inputs left, headline result + breakdown right), rebuilt in plain HTML/CSS. |
+| Byline / disclosure strip | `.byline`, `.disclosure-strip` | Dates are shown when content has them. |
+
+Icons: call `icon(name, size)` from `scripts/lib/icons.js`; add a new icon by
+copying its path data from `lucide-static` (same version) into that file.
+
+---
+
+## 4. Page templates
+
+| ID | Template | Built by | Structure |
+| --- | --- | --- | --- |
+| A | Homepage | `content/pages/home.js` (`type: 'home'`) | Navy hero (H1, lede, topic chips, photo) → overlapping category panel (6) + more-topics links → Popular guides (article cards) → credit card types (tiles) → three feature splits (home equity, business, real estate) → disclosed partner panels → trust row → footer. |
+| B | Financial product page | legacy pages + applicator (`t-product`), editorial `type: 'guide'` | Header, crumbs, mint hero (split with photo when one is mapped), content sections, in-page CTA, FAQ, related. |
+| C | Editorial article | `content/pages/*.js` (`type: 'article'`/`'guide'`) | Crumbs → split hero (kicker, H1, dek, byline with dates, actions, featured photo) → key takeaways → inline TOC (mobile) → body (tables, charts, examples, contextual photos, disclosed CTA) → FAQ → sources; sticky sidebar (TOC + calculators); related cards. |
+| D | Credit card pages | legacy + applicator (`t-cards`) | Same chrome; hero with profession/category photo when mapped; card reviews, comparison tables and CardRatings links unchanged. All 72 URLs preserved. |
+| E | SBA industry pages | legacy + applicator (`t-sba`), generators hooked | Self-hosted photo strip with credit → hero with the 6-question quiz → SBA data stats (sourced from SBA FOIA data) → programs → lenders → FAQ. Data and quizzes unchanged. |
+| F | Resource hubs | `type: 'hub'` | Navy hub hero (+photo) → optional intro (topic chips) → sections of article cards → optional prose. |
+| G | Calculators | `type: 'calculator'` | Text hero → `form.calc` tool → explanation prose → FAQ → sources → related. Math in `assets/calc/finance.js`, tested in `tests/calculators.test.js`. |
+| H | Legal pages | legacy + applicator (`t-legal`) | Text hero, narrow prose, "Last updated" date. |
+
+Body classes: `mmm t-<type>` (editorial) and `mmm mmm-legacy t-<template>` (legacy).
+§7 of `mmm.css` normalizes legacy markup (containers, hero, buttons, cards,
+tables, FAQ, CTA bands) under `.mmm-legacy` so page content renders in the
+system without rewriting it.
+
+---
+
+## 5. Partner lead-generation components
+
+Brands: **National HELOC** (home equity), **Lendmate Capital** (business funding),
+**FundRock Capital** (investment property). We do not access their repositories.
+
+* One component: `C.ctaPanel(brand, key, pageSlug)` (or the `{{CTA:brand:key}}` body token).
+* URL convention preserved: `?utm_source=mmm&utm_medium=referral&utm_campaign=<pageSlug>&utm_content=<key>`.
+* `rel="nofollow sponsored noopener"`, `target="_blank"`, `data-cta="<brand>-<slug>-<key>"` (read by the Clarity outbound tracking in `assets/site.js`, unchanged).
+* Every panel carries the affiliation sentence and a link to `/disclosures/`.
+* Placement rules (non-intrusive): no pop-ups, no sticky bars, no header CTA; at most two panels per article (one mid-article after the reader has the context, one at the end); homepage shows the three brands once, in their own clearly labelled section.
+* Legacy in-page CTAs (CardRatings links, Lendmate panels with their existing UTM values) are restyled only; their `href`, `rel` and attributes are not changed.
+
+---
+
+## 6. Photography
+
+* Must be relevant to the page, show real-world context (people, workplaces, homes), and be diverse across the site. A photo is not reused on unrelated pages; within a topic cluster the hub may reuse a child page's photo as a card thumbnail.
+* Accepted sources: Openverse results under **CC0, Public Domain Mark or CC BY** (no NC/ND/SA), photos already on the site under the **Pexels License** (now self-hosted), and **owner-supplied** images with their provenance recorded. Never Google Images; never invent licence details.
+* Pipeline: `python3 scripts/images/imagetool.py add <openverse_id> <key> --alt "…" --pages /route/ --aspect 3:2 --focus x,y` → crops, resizes to 480/960/1440 WebP (q76), records source, creator, licence, landing URL, modifications and date in `data/images.json`, and regenerates `IMAGE_LICENSES.csv`.
+* Markup: always through `C.picture()`/`C.imgTag()`: `srcset` + `sizes`, explicit `width`/`height`, `loading="lazy"` except the hero (`fetchpriority="high"`), descriptive `alt` (decorative `alt=""` only on card thumbnails whose title is the link text).
+* Credits: CC BY and Pexels photos show a credit caption (creator, source, licence link) under the photo; the full record is in `IMAGE_LICENSES.csv`.
+
+---
+
+## 7. Rules for changes
+
+1. Edit `assets/mmm.css` or `scripts/lib/*.js`, never a page's chrome by hand.
+2. Rebuild: `npm run build` (editorial → applicator → 404 → sitemap).
+3. Test: `npm test` (calculator math) and `node scripts/qa/interaction-check.js` (menus, calculators, tables).
+4. Audit: `node scripts/content-audit.js`: no new CRITICAL/HIGH.
+5. Do not change URLs, canonicals, titles, meta descriptions or JSON-LD as a side effect of design work; document any intended change in `VISUAL_AUDIT_REPORT.md`.

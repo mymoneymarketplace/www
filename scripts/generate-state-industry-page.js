@@ -2950,7 +2950,7 @@ function main() {
         console.error(`No config for ${key}. Configured: ${Object.keys(CONFIGS).join(', ')}`);
         process.exit(1);
     }
-    const html = renderPage(naicsCode, stateAbbr);
+    let html = renderPage(naicsCode, stateAbbr);
     const urlPath = `/sba-loans/${cfg.industryParentSlug}/${cfg.stateSlug}`;
     const outPath = path.join(__dirname, '..', 'sba-loans', cfg.industryParentSlug, cfg.stateSlug, 'index.html');
 
@@ -2964,6 +2964,9 @@ function main() {
     }
 
     fs.mkdirSync(path.dirname(outPath), { recursive: true });
+    // Shared design system chrome (header, breadcrumbs, footer, photo) — see scripts/apply-design-system.js
+    const dsRoute = '/' + path.relative(path.resolve(__dirname, '..'), path.dirname(outPath)).split(path.sep).join('/') + '/';
+    html = require('./apply-design-system').apply(html, dsRoute).html;
     fs.writeFileSync(outPath, html, 'utf8');
     console.log(`Wrote ${outPath} (${html.length.toLocaleString()} chars)`);
 }

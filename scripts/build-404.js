@@ -9,15 +9,15 @@ let html = render({
     metaDesc: 'The page you requested is not available. Browse our business financing, SBA, HELOC, real estate and credit card guides.',
     h1: 'Page not found', kicker: '404',
     dek: 'This page does not exist or has been retired. Our city-by-city business loan pages were consolidated into our main business financing guides.',
-    crumbs: [['Page not found', null]], published: '2026-12-04', modified: '2026-12-04',
-    body: `<div class="card-grid">
-<a class="rcard" href="/business-loans/"><strong>Business Loans</strong><span>Compare business loan types and how to qualify.</span></a>
-<a class="rcard" href="/sba-loans/"><strong>SBA Loans</strong><span>SBA guides by scenario and industry.</span></a>
-<a class="rcard" href="/heloc/"><strong>HELOC Guide</strong><span>How home equity lines of credit work.</span></a>
-<a class="rcard" href="/real-estate-financing/"><strong>Real Estate Financing</strong><span>DSCR, fix-and-flip, bridge and construction loans.</span></a>
-<a class="rcard" href="/credit-cards/"><strong>Credit Cards</strong><span>Card comparisons by category and audience.</span></a>
-<a class="rcard" href="/resources/"><strong>All Resources</strong><span>Every guide and calculator.</span></a>
-</div>`,
+    crumbs: [['Page not found', null]], published: '2026-12-04', modified: '2026-12-04', image: null,
+    sections: [{ title: 'Popular guides', items: [
+        { href: '/business-loans/', title: 'Business loans', desc: 'Compare business loan types and how to qualify.' },
+        { href: '/sba-loans/', title: 'SBA loans', desc: 'SBA guides by scenario and industry.' },
+        { href: '/heloc/', title: 'HELOC guide', desc: 'How home equity lines of credit work.' },
+        { href: '/real-estate-financing/', title: 'Real estate financing', desc: 'DSCR, fix-and-flip, bridge and construction loans.' },
+        { href: '/credit-cards/', title: 'Credit cards', desc: 'Card comparisons by category and audience.' },
+        { href: '/resources/', title: 'All resources', desc: 'Every guide and calculator.' },
+    ], cols: 3 }],
 });
 html = html.replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex, follow">')
     .replace(/\s*<link rel="canonical"[^>]*>/, '').replace(/\s*<meta property="og:url"[^>]*>/, '')

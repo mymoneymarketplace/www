@@ -9,11 +9,9 @@ module.exports = {
     crumbs: [['Resources', '/resources/'], ['Calculators', null]],
     published: '2026-12-04',
     modified: '2026-12-04',
-    body: `<div class="card-grid">
-<a class="rcard" href="/calculators/heloc/"><strong>HELOC Calculator</strong><span>How much home equity can you borrow? Estimate your maximum line from home value, mortgage balance and CLTV limit, plus draw and repayment payments.</span></a>
-<a class="rcard" href="/calculators/dscr/"><strong>DSCR Calculator</strong><span>Check a rental property&rsquo;s debt service coverage ratio and the largest loan the rent supports at your target DSCR.</span></a>
-</div>
-<h2>How to use these calculators</h2>
-<p>Each calculator uses the same core formula lenders use, with inputs you control. Results depend on your assumptions, especially the interest rate, which is why each tool lets you change it. Lenders base real decisions on an appraisal, verified income or rent, credit and their own guidelines.</p>
-<p>Want the context behind the numbers? Read the <a href="/heloc/">HELOC guide</a> or the <a href="/real-estate-financing/">real estate investor financing guide</a>.</p>`,
+    sections: [{ id: 'tools', title: 'Borrowing calculators', desc: 'Pick a tool. Every result is an estimate built from your own inputs, not a loan offer.', cols: 2, items: [
+        { href: '/calculators/heloc/', kicker: 'Home equity', title: 'HELOC Calculator', desc: 'How much home equity can you borrow? Estimate your maximum line from home value, mortgage balance and CLTV limit, plus draw and repayment payments.' },
+        { href: '/calculators/dscr/', kicker: 'Rental property', title: 'DSCR Calculator', desc: 'Check a rental property’s debt service coverage ratio and the largest loan the rent supports at your target DSCR.' },
+    ] }, { id: 'how', title: 'How to use these calculators', html: `<div class="prose"><p>Each calculator uses the same core formula lenders use, with inputs you control. Results depend on your assumptions, especially the interest rate, which is why each tool lets you change it. Lenders base real decisions on an appraisal, verified income or rent, credit and their own guidelines.</p>
+<p>Want the context behind the numbers? Read the <a href="/heloc/">HELOC guide</a> or the <a href="/real-estate-financing/">real estate investor financing guide</a>.</p></div>`, items: [] }],
 };

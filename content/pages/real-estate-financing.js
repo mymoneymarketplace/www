@@ -9,6 +9,12 @@ module.exports = {
     crumbs: [['Resources', '/resources/'], ['Real Estate Financing', null]],
     published: '2026-12-04',
     modified: '2026-12-04',
+    takeaways: [
+        'A DSCR loan qualifies a rental mainly on whether its rent covers the housing payment, not on your personal income.',
+        'Many DSCR lenders look for a ratio of 1.00 to 1.25 or higher for standard pricing.',
+        'Fix-and-flip, bridge and construction loans are short-term and underwritten on the deal, with rehab or construction money released in draws.',
+        'Consumer-mortgage protections often do not apply to business-purpose investor loans, so read the note and prepayment terms carefully.',
+    ],
     body: `
 <div class="toc"><strong>In this guide</strong><ol>
 <li><a href="#landscape">How investor loans differ from home loans</a></li>

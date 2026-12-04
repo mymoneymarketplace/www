@@ -9,6 +9,15 @@ module.exports = {
     crumbs: [['Resources', '/resources/'], ['HELOC Guide', null]],
     published: '2026-12-04',
     modified: '2026-12-04',
+    takeaways: [
+        'A HELOC is a revolving line secured by your home, usually in second position behind your existing mortgage.',
+        'Lenders size the line with a combined loan-to-value (CLTV) cap; many cap it somewhere between 80% and 90% for a primary residence.',
+        'Most HELOCs have a variable rate (an index plus a margin), so payments can change.',
+        'Payments usually rise when the draw period ends and repayment of principal begins.',
+    ],
+    sources: [
+        { title: 'Publication 936, Home Mortgage Interest Deduction', publisher: 'Internal Revenue Service', url: 'https://www.irs.gov/publications/p936', accessed: '2026-12-04' },
+    ],
     body: `
 <div class="toc"><strong>In this guide</strong><ol>
 <li><a href="#what">What a HELOC is</a></li>
