@@ -1,6 +1,6 @@
 # Content Audit Report
 
-_Generated: 2026-12-04T21:10:25.704Z · Duration: 0.8s · Pages scanned: 139_
+_Generated: 2026-12-07T17:49:15.518Z · Duration: 0.8s · Pages scanned: 139_
 
 ## Summary
 

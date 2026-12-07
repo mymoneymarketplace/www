@@ -6,7 +6,20 @@ publishing (2–3 articles a day). Editorial rules (topics, facts, disclosures,
 cadence, no location pages, no Indexing API) are in `SEO_CONTENT_STRATEGY.md`
 and still apply; this guide covers the **page format and the build**.
 
-Design reference: `DESIGN_SYSTEM.md`.
+Design reference: `DESIGN_SYSTEM.md` (§9 interior templates, §10 homepage).
+
+## 0. Approved design: what every new page inherits (final, 2026-12)
+
+The design below is approved and final. A module that follows §2 gets all of it
+from the build; **do not add inline styles, page-level CSS, new fonts or scripts**.
+
+* **Type:** serif headlines (Source Serif 4) for the H1 and section H2s; sans for body, H3 and UI. Write plain `<h2 id>`/`<h3>`; never style headings yourself.
+* **Article layout:** kicker → H1 → dek → byline with real dates → featured photo → key takeaways → body → FAQ → sources, with a desktop rail ("On this page" from your H2s, plus calculators) and a related-resources list. The rail TOC is automatic: give each H2 an id (missing ids are generated) and do not number H2s by hand.
+* **Category hubs:** a page that owns a topic (like `/heloc/`) can add a `category` object (§2) to get the hub layout (topic strip, lead feature, guide list) above its guide. Only use it for a true section hub, never for a single article.
+* **Surfaces:** flat, square, hairline rules, pale sage panels, restrained green. Use the existing components (`callout`, `checklist`, `proscons`, `table.t`, tokens in §3) rather than new markup.
+* **Photography:** one licensed, natural-light, contemporary photo per article, registered with `imagetool.py` (§1 step 2). No stock with watermarks, no illustrations posing as photos, no Google Images.
+* **Trust and compliance:** no invented authors, rates, statistics, counts, awards, testimonials or badges. Partner CTAs only through `{{CTA:…}}` tokens (disclosure, `rel="nofollow sponsored noopener"`, UTM and `data-cta` are added for you). Clarity ID `xmyn125cca` is injected by the build; never add another tag.
+* **The homepage is curated and off-limits to daily publishing.** Do not edit `content/pages/home.js`, `assets/home.js`, `assets/calc/finance.js` or sections 9–10 of `assets/mmm.css`. Surface a new article by linking it from its hub and `/resources/`; homepage changes need the owner.
 
 ---
 
@@ -50,6 +63,10 @@ module.exports = {
   modified: '2026-12-05',
   image: 'heloc-rates',             // data/images.json key; omitted = the photo registered for this path; null = none
   takeaways: ['…', '…', '…'],       // optional "Key takeaways" box (3–5 short bullets)
+  category: {                       // optional, section hubs only (see /heloc/): adds the category-hub layout
+    label: 'HELOC', topics: [{ title, desc, href }],            // 3–6 topics (existing URLs or #h2-ids)
+    lead: { href, kicker, title, desc }, guides: [{ href, title, desc }], guideTitle: '…',
+  },
   toc: true,                        // default: auto TOC from <h2 id="…"> when there are 3+; false to disable
   heroActions: [{ label: 'Try the HELOC calculator', href: '/calculators/heloc/', style: 'primary' }], // optional
   body: `…`,                        // HTML + tokens (§3)
@@ -155,4 +172,6 @@ and called automatically by `scripts/generate-industry-page.js` and
 - [ ] At most two disclosed CTA tokens, matched to the topic's brand.
 - [ ] `node scripts/content-audit.js` adds no CRITICAL/HIGH findings.
 - [ ] Linked from its hub and `/resources/`; sitemap rebuilt.
+- [ ] No edits to the homepage files or to `assets/mmm.css` (§0); no inline styles or new scripts.
+- [ ] Before merging, fetch `main` and rebase/merge so another day's article is never overwritten.
 - [ ] After merge: live URL 200, canonical correct (production verification).

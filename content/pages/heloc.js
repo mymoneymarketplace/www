@@ -9,6 +9,26 @@ module.exports = {
     crumbs: [['Resources', '/resources/'], ['HELOC Guide', null]],
     published: '2026-12-04',
     modified: '2026-12-04',
+    heroActions: [{ label: 'Calculate your equity', href: '/calculators/heloc/', style: 'primary' }, { label: 'Read the guide', href: '#guide', style: 'secondary' }],
+    // Category-hub presentation (layout only; title, H1, dates and the guide below are unchanged)
+    category: {
+        label: 'HELOC',
+        topics: [
+            { title: 'Start here', desc: 'How a HELOC works', href: '#what' },
+            { title: 'Rates &amp; costs', desc: 'Index, margin and fees', href: '#costs' },
+            { title: 'Eligibility', desc: 'What lenders check', href: '/heloc/requirements/' },
+            { title: 'Comparisons', desc: 'HELOC vs. cash-out refi', href: '/heloc/heloc-vs-cash-out-refinance/' },
+            { title: 'Calculator', desc: 'Estimate your line', href: '/calculators/heloc/' },
+        ],
+        lead: { href: '/heloc/requirements/', kicker: 'Eligibility', title: 'HELOC qualification requirements for 2027', desc: 'Equity, credit, debt-to-income and the documents lenders review before they approve a line.' },
+        guides: [
+            { href: '/heloc/heloc-vs-cash-out-refinance/', title: 'HELOC vs. cash-out refinance', desc: 'Compare two ways to borrow against your home.' },
+            { href: '/calculators/heloc/', title: 'HELOC borrowing calculator', desc: 'Estimate your maximum line and payments.' },
+            { href: '#costs', title: 'What drives HELOC rates and costs', desc: 'Variable rates, margins and fees explained.' },
+            { href: '/real-estate-financing/', title: 'Real estate investor financing', desc: 'When a rental or flip needs a different loan.' },
+        ],
+        guideTitle: 'How a home equity line of credit works',
+    },
     takeaways: [
         'A HELOC is a revolving line secured by your home, usually in second position behind your existing mortgage.',
         'Lenders size the line with a combined loan-to-value (CLTV) cap; many cap it somewhere between 80% and 90% for a primary residence.',

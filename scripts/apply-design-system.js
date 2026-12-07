@@ -107,6 +107,34 @@ function heroPhoto(html, route, report) {
     return html.replace(m[0], () => `<section class="hero hero--split"><div class="${m[1]}"><div class="hero-txt">${m[2]}</div>${heroMedia(key)}</div></section>`);
 }
 
+const CARD_TYPES_TABLE = `<!--mmm:cardtypes--><section class="mmm-cardtypes" aria-labelledby="cardtypes-h"><div class="container">
+<h2 id="cardtypes-h">Compare card types</h2>
+<p>The right structure depends on how and where you spend, more than on your job title. Use your last three months of statements to see which row fits.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Card type</th><th scope="col">Usually fits</th><th scope="col">What to check before applying</th></tr></thead><tbody>
+<tr><th scope="row">Flat-rate rewards</th><td data-label="Usually fits">Spending spread across many kinds of purchases</td><td data-label="What to check">Annual fee, the earn rate on every purchase, redemption options</td></tr>
+<tr><th scope="row">Category rewards</th><td data-label="Usually fits">Most spending falls in a few categories, such as groceries, gas or dining</td><td data-label="What to check">Spending caps, rotating-category activation, how merchants are coded</td></tr>
+<tr><th scope="row">Travel rewards</th><td data-label="Usually fits">Regular flights or hotel stays</td><td data-label="What to check">Annual fee, foreign transaction fees, what points are worth when redeemed</td></tr>
+<tr><th scope="row">No annual fee</th><td data-label="Usually fits">Lighter use, or a card you plan to keep open for years</td><td data-label="What to check">Lower earn rates and fewer benefits than fee cards</td></tr>
+<tr><th scope="row">0% intro APR / balance transfer</th><td data-label="Usually fits">Paying down an existing balance or a planned large purchase</td><td data-label="What to check">Transfer fee, length of the intro period, the rate that applies afterwards</td></tr>
+</tbody></table></div>
+<p class="mmm-cardtypes__note">General comparison of card structures. Rates, fees and rewards are set by each issuer and change; confirm current terms on the issuer&rsquo;s site.</p>
+</div></section><!--/mmm:cardtypes-->`;
+function cardGuide(out, report) {
+    const kick = '<!--mmm:cardkicker--><p class="kicker">Credit cards</p><!--/mmm:cardkicker-->';
+    const disc = '<!--mmm:carddisc--><p class="mmm-hero-disc"><a href="/disclosures/">Advertiser disclosure</a><span>Card terms change; confirm them with the issuer before applying.</span></p><!--/mmm:carddisc-->';
+    if (!/<!--mmm:cardkicker-->/.test(out)) { out = out.replace(/(<div class="hero-txt">\s*)(<h1)/, `$1${kick}\n$2`); report.changes.push('card-kicker'); }
+    if (!/<!--mmm:carddisc-->/.test(out)) { out = out.replace(/(<div class="hero-txt">[\s\S]*?)(\s*<\/div><!--mmm:heromedia-->)/, `$1\n${disc}$2`); report.changes.push('card-disclosure'); }
+    const again = replaceMarked(out, 'cardtypes', CARD_TYPES_TABLE);
+    if (again !== null) out = again;
+    else {
+        const i = out.indexOf('<section class="purpose-section">');
+        const j = out.indexOf('</section>', i) + '</section>'.length;
+        out = out.slice(0, j) + '\n' + CARD_TYPES_TABLE + out.slice(j);
+        report.changes.push('card-types');
+    }
+    return out;
+}
+
 function apply(html, route) {
     const report = { route, changes: [] };
     if (/<body class="mmm t-/.test(html)) return { html, report: { route, skipped: 'editorial page' } };
@@ -197,6 +225,9 @@ function apply(html, route) {
         }
     }
     // 7. the external logo is no longer rendered in the page chrome; JSON-LD keeps it unchanged.
+    // 8. credit card guides: kicker + disclosure line in the hero, and a card-type comparison table
+    //    (general structures only: no card names, rates or bonuses) ahead of the partner comparison link
+    if (tpl === 'cards' && /<section class="purpose-section">/.test(out)) out = cardGuide(out, report);
     return { html: out, report };
 }
 
