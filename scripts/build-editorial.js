@@ -150,7 +150,7 @@ function jsonLd(p) {
 
 function byline(p) {
     if (p.type === 'hub' || p.type === 'home') return '';
-    return `<p class="byline"><span>By <b>My Money Marketplace editorial team</b></span><span>Published ${fmtDate(p.published)}</span>${p.modified !== p.published ? `<span>Updated ${fmtDate(p.modified)}</span>` : ''}<span><a href="/disclosures/">Advertiser disclosure</a></span></p>`;
+    return `<p class="byline"><span>By <b>My Money Marketplace editorial team</b></span><span>Published ${fmtDate(p.published)}</span>${p.modified !== p.published ? `<span>Updated ${fmtDate(p.modified)}</span>` : ''}<span><a href="/disclosures/">Disclosures</a></span></p>`;
 }
 function actions(p) {
     if (!p.heroActions || !p.heroActions.length) return '';

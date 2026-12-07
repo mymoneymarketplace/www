@@ -92,7 +92,7 @@ function crumbs(items) { // items: [[label, href|null], ...] including Home
 
 // Superset of every disclosure the legacy page footers carried (advertiser disclosure from the card pages,
 // SBA origination note from the SBA/product pages, "not a lender" note from the business-loans hub).
-const DISCLOSURE = '<strong>Advertiser Disclosure:</strong> My Money Marketplace publishes financial education and comparison guides. Some offers on this site are from companies that compensate us. We have affiliated business relationships with Lendmate Capital, National HELOC and FundRock Capital, and we may receive compensation when you click links to partner products, including credit card offers. This may influence which products we write about and where they appear, but it does not affect our editorial integrity or recommendations. Affiliated companies are not independent recommendations. This site is not a lender and does not make credit decisions. We do not originate loans, including SBA loans; SBA loan applications are processed through SBA-authorized lenders. We do not provide financial, legal or tax advice. Rates, terms and eligibility are set by each provider and can change without notice; review the full terms on the provider&rsquo;s website before applying.';
+const DISCLOSURE = '<strong>Disclosure:</strong> My Money Marketplace is a free financial education and information platform designed to help individuals, business owners and real estate investors make informed financial decisions. We do not receive referral fees, affiliate commissions or other compensation from the financial companies featured on our platform. My Money Marketplace has affiliated business relationships with National HELOC, Lendmate Capital and FundRock Capital. Links to these companies are provided as resources for visitors exploring financing options. My Money Marketplace is not a lender and does not make lending decisions. We do not originate loans, including SBA loans; SBA loan applications are processed through SBA-authorized lenders. Information provided on this website is for educational purposes and does not constitute financial, legal or tax advice. Rates, terms and eligibility are set by each provider and can change without notice; review the full terms on the provider&rsquo;s website before applying.';
 
 function footer() {
     const col = (title, links) => `<div><h2>${title}</h2><ul>${links.map(([t, h]) => `<li><a href="${h}">${t}</a></li>`).join('')}</ul></div>`;
@@ -182,7 +182,7 @@ function ctaPanel(brandKey, key, pageSlug, over = {}) {
 <div class="cta-panel__icon">${icon(b.icon, 26)}</div>
 <div><h3>${over.heading || b.heading}</h3><p>${over.text || b.text}</p>
 <a class="btn btn--primary" href="${href}" rel="nofollow sponsored noopener" target="_blank" data-cta="${brandKey}-${pageSlug}-${key}">${over.button || b.button} ${icon('arrow-right', 18)}</a></div>
-<p class="affil">Affiliated company: My Money Marketplace has an affiliated business relationship with ${b.name} and may benefit if you use its services. This is not an independent recommendation. <a href="/disclosures/">Disclosures</a>.</p>
+<p class="affil">Affiliated company: My Money Marketplace has an affiliated business relationship with ${b.name} This link is provided as a resource for visitors exploring financing options and is not an independent recommendation. <a href="/disclosures/">Disclosures</a>.</p>
 </aside>`;
 }
 

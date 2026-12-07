@@ -2399,7 +2399,7 @@ ${renderRelatedGuidesSection(cfg)}
     <div class="container">
         <div class="footer-grid">
             <div class="footer-col"><h4>Products</h4><a href="/personal-loans/">Personal Loans</a><a href="/business-loans/">Business Loans</a><a href="/sba-loans/">SBA Loans</a><a href="/credit-cards/">Credit Cards</a><a href="/savings/">Savings</a></div>
-            <div class="footer-col"><h4>About</h4><p>My Money Marketplace helps consumers and small business owners compare financial products and get matched with lenders. We have affiliated business relationships with Lendmate Capital, National HELOC and FundRock Capital, and we may receive compensation when you click links to partner products (<a href="/disclosures/">disclosures</a>). We do not originate SBA loans; applications are processed through SBA-authorized lenders. We do not provide financial, legal, or tax advice.</p></div>
+            <div class="footer-col"><h4>About</h4><p>My Money Marketplace helps consumers and small business owners compare financial products and get matched with lenders. We have affiliated business relationships with National HELOC, Lendmate Capital and FundRock Capital; links to these companies are provided as resources for visitors exploring financing options. We do not receive referral fees, affiliate commissions or other compensation from the financial companies featured on our platform (<a href="/disclosures/">disclosures</a>). We do not originate SBA loans; applications are processed through SBA-authorized lenders. We do not provide financial, legal, or tax advice.</p></div>
         </div>
     </div>
     <div class="footer-bottom"><div class="container">&copy; 2026 My Money Marketplace. All rights reserved.</div></div>

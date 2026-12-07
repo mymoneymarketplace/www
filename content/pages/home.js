@@ -45,7 +45,7 @@ function partnerHref(C, brand, key) {
 function partnerLink(C, brand, key, label, cls) {
     return `<a class="${cls}" href="${partnerHref(C, brand, key)}" rel="nofollow sponsored noopener" target="_blank" data-cta="${brand}-home-${key}">${label} ${arrow}</a>`;
 }
-const affil = (C, brand) => `<p class="hx-affil">Affiliated company: My Money Marketplace has an affiliated business relationship with ${C.BRANDS[brand].name} and may benefit if you use its services. This is not an independent recommendation. <a href="/disclosures/">Disclosures</a>.</p>`;
+const affil = (C, brand) => `<p class="hx-affil">Affiliated company: My Money Marketplace has an affiliated business relationship with ${C.BRANDS[brand].name} This link is provided as a resource for visitors exploring financing options and is not an independent recommendation. <a href="/disclosures/">Disclosures</a>.</p>`;
 
 function estimator(C) {
     const owed = EST.mortgageBalance / EST.homeValue * 100, line = est.maxLine / EST.homeValue * 100;
@@ -231,7 +231,7 @@ function resources(C) {
 function trust() {
     const items = [
         ['Education first', 'Our guides explain how products work, what lenders check and what things cost before you apply anywhere.'],
-        ['Relationships disclosed', 'We name our affiliated companies, label every partner link and explain how we may benefit.'],
+        ['Relationships disclosed', 'We name our affiliated companies, label every link to them and explain the relationship.'],
         ['Useful tools, sourced data', 'Calculators show their inputs and math. SBA lending statistics come from public SBA loan-level data, cited on each page.'],
         ['Your decision, informed', 'Terms are set by each provider and change. We encourage comparing options and reading full terms before you commit.'],
     ];
