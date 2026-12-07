@@ -190,7 +190,7 @@ Direction: category-led discovery with an editorial hierarchy. CSS: section 9 of
 - **Surfaces.** Flat: square corners (`--r-*: 2px`), hairline rules (`--rule`), one pale sage panel colour (`--sage`), no card shadows (`--sh-1: none`). Green is reserved for kickers, links and the primary button.
 - **Article** (`layoutArticle`): editorial head → photo → takeaways → body; desktop rail with "On this page" built from every `<h2>` (ids are assigned automatically when missing; leading "1." numbering is stripped from TOC labels) plus the calculators box; related resources as a ruled list (`.ed-list`).
 - **Category hub** (`layoutCategory`, enabled by a `category` object on the module, e.g. `/heloc/`): sage hero panel with photo → topic strip (`.ed-strip`, 3–6 topics) → "Start with the essentials" (lead feature + guide list) → the full guide that lives at that URL, with its title, H1 and dates unchanged.
-- **Credit card guides** (legacy, applicator): "Credit cards" kicker over the H1, the advertiser-disclosure line under it, and the general "Compare card types" table (no rates, fees or offers; issuer terms note). Markers `mmm:cardkicker`, `mmm:carddisc`, `mmm:cardtypes` keep the applicator idempotent.
+- **Credit card guides** (legacy, applicator): "Credit cards" kicker over the H1, the disclosure line under it, and the general "Compare card types" table (no rates, fees or offers; issuer terms note). Markers `mmm:cardkicker`, `mmm:carddisc`, `mmm:cardtypes` keep the applicator idempotent.
 - **Footer on legacy pages:** footer headings are reset so legacy `h2` styles cannot enlarge them.
 
 New pages inherit all of this from the module fields; do not add page-level CSS.
