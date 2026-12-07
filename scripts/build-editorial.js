@@ -84,7 +84,7 @@ function renderBody(p) {
     return b;
 }
 function tocFrom(html) {
-    return [...html.matchAll(/<h2 id="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g)].map(m => [m[1], stripTags(m[2])]);
+    return [...html.matchAll(/<h2 id="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g)].map(m => [m[1], stripTags(m[2]).replace(/^\d+\.\s+/, '')]);
 }
 
 /* ---------- partials ---------- */
@@ -150,7 +150,7 @@ function jsonLd(p) {
 
 function byline(p) {
     if (p.type === 'hub' || p.type === 'home') return '';
-    return `<p class="byline"><span>By <b>My Money Marketplace editorial team</b></span><span>Published ${fmtDate(p.published)}</span>${p.modified !== p.published ? `<span>Updated ${fmtDate(p.modified)}</span>` : ''}</p>`;
+    return `<p class="byline"><span>By <b>My Money Marketplace editorial team</b></span><span>Published ${fmtDate(p.published)}</span>${p.modified !== p.published ? `<span>Updated ${fmtDate(p.modified)}</span>` : ''}<span><a href="/disclosures/">Advertiser disclosure</a></span></p>`;
 }
 function actions(p) {
     if (!p.heroActions || !p.heroActions.length) return '';
@@ -179,34 +179,78 @@ function articleCard(r, o = {}) {
     const img = k ? `<div class="acard__img">${C.imgTag(k, { decorative: true, sizes: o.sizes })}</div>` : '';
     return `<a class="acard${o.horizontal ? ' acard--h' : ''}" href="${r.href}">${img}<div class="acard__body">${r.kicker ? `<p class="kicker">${r.kicker}</p>` : ''}<strong>${r.title}</strong>${r.desc ? `<span>${r.desc}</span>` : ''}</div></a>`;
 }
-function relatedBlock(p) {
-    if (!p.related || !p.related.length) return '';
-    const n = p.related.length;
-    return `<section class="section section--alt"><div class="wrap"><div class="section-head"><h2>Related resources</h2></div>
-<div class="grid grid--${n >= 4 ? 4 : n === 1 ? 2 : n}">${p.related.map(r => articleCard(r)).join('')}</div></div></section>`;
-}
-function asideBlock(p, toc) {
-    const tocHtml = toc.length >= 3 ? `<div class="aside-box"><h2>On this page</h2><ul>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join('')}${p.faqs && p.faqs.length ? '<li><a href="#faq">FAQs</a></li>' : ''}</ul></div>` : '';
-    const tools = `<div class="aside-box"><h2>Calculators</h2><ul><li><a href="/calculators/heloc/">HELOC calculator</a></li><li><a href="/calculators/dscr/">DSCR calculator</a></li><li><a href="/calculators/">All calculators</a></li></ul></div>`;
-    return `<aside class="article__aside" aria-label="Page tools"><div class="sticky">${tocHtml}${tools}</div></aside>`;
-}
-
 /* ---------- layouts ---------- */
-function layoutArticle(p) {
-    const body = renderBody(p);
+// Tools box (right rail on desktop, in the reading flow on smaller screens). Topic from the path unless the module sets p.tools.
+function toolsFor(p) {
+    if (p.tools) return p.tools;
+    if (p.path.startsWith('/heloc')) return { title: 'Estimate your home equity', text: 'See how much of your equity a lender could let you borrow, and what the payments might be.', label: 'Try the HELOC calculator', href: '/calculators/heloc/' };
+    if (p.path.startsWith('/real-estate')) return { title: 'Check a rental&rsquo;s DSCR', text: 'See whether the rent covers the full payment, the test DSCR lenders use.', label: 'Try the DSCR calculator', href: '/calculators/dscr/' };
+    return { title: 'Run the numbers', text: 'Free calculators for home equity and rental property loans.', label: 'See calculators', href: '/calculators/' };
+}
+function toolsBox(p) {
+    const t = toolsFor(p);
+    const links = (p.related || []).slice(0, 3).map(r => `<li><a href="${r.href}">${r.title}</a></li>`).join('');
+    return `<aside class="ed-tools" aria-label="Tools and related guides"><h2>${t.title}</h2><p>${t.text}</p><a class="btn btn--primary" href="${t.href}">${t.label}</a>${links ? `<ul>${links}</ul>` : ''}</aside>`;
+}
+function articleGrid(p, o = {}) {
+    let body = renderBody(p);
+    // give unanchored section headings a stable id so every guide gets a contents list
+    const seen = new Set([...body.matchAll(/ id="([^"]+)"/g)].map(m => m[1]));
+    body = body.replace(/<h2>([\s\S]*?)<\/h2>/g, (m, t) => {
+        let id = stripTags(t).toLowerCase().replace(/&[a-z]+;/g, '').replace(/^\d+\.\s*/, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').split('-').slice(0, 6).join('-') || 'section';
+        while (seen.has(id)) id += '-2';
+        seen.add(id);
+        return `<h2 id="${id}">${t}</h2>`;
+    });
     const toc = p.toc === false ? [] : tocFrom(body);
+    // a hand-written contents list at the top of the body duplicates the generated one
+    if (toc.length >= 3) body = body.replace(/^\s*<div class="toc">[\s\S]*?<\/div>/, '');
+    const tocItems = toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join('') + (p.faqs && p.faqs.length ? '<li><a href="#faq">Frequently asked questions</a></li>' : '');
     const inlineToc = toc.length >= 3 ? `<nav class="toc toc--inline" aria-label="In this guide"><strong>In this guide</strong><ol>${toc.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join('')}</ol></nav>` : '';
+    const rail = toc.length >= 3 ? `<nav class="rail" aria-label="In this guide (sidebar)"><h2>In this guide</h2><ol>${tocItems}</ol></nav>` : '<div></div>';
     const tk = p.takeaways && p.takeaways.length ? `<section class="takeaways"><h2>Key takeaways</h2><ul class="checklist">${p.takeaways.map(t => `<li>${t}</li>`).join('')}</ul></section>` : '';
-    return `${pageHero(p)}
-<div class="article" id="main">
-<article class="prose">${tk}${inlineToc}
+    const k = o.noPhoto ? null : imgKey(p);
+    const photo = k ? C.picture(k, { eager: true, sizes: '(max-width: 760px) 100vw, 680px' }) : '';
+    return `<div class="ed-article"${o.id ? ` id="${o.id}"` : ''}>
+${rail}
+<article class="prose">${photo}${tk}${inlineToc}
 ${body}
 ${faqBlock(p)}
 ${sourcesBlock(p)}
 </article>
-${asideBlock(p, toc)}
+${toolsBox(p)}
+</div>`;
+}
+function relatedList(p) {
+    if (!p.related || !p.related.length) return '';
+    return `<section class="ed-wrap ed-sec" aria-labelledby="related-h"><div class="ed-head"><h2 id="related-h">Related resources</h2></div>
+<ul class="ed-list ed-list--flush">${p.related.map(r => `<li><a href="${r.href}"><strong>${r.title}</strong>${r.desc ? `<span>${r.desc}</span>` : ''}</a></li>`).join('')}</ul></section>`;
+}
+function layoutArticle(p) {
+    if (p.category) return layoutCategory(p);
+    return `<header class="ed-article-head">${p.kicker ? `<p class="kicker">${esc(p.kicker)}</p>` : ''}<h1>${p.h1}</h1><p class="dek">${p.dek}</p>${byline(p)}${actions(p)}</header>
+<main id="main">${articleGrid(p)}</main>
+${relatedList(p)}`;
+}
+// Category hub (e.g. /heloc/): editorial introduction, topic strip, lead feature + supporting guides,
+// then the full guide that lives at this URL (content, H1, title and dates unchanged).
+function layoutCategory(p) {
+    const c = p.category, k = imgKey(p);
+    const strip = `<nav class="ed-strip" style="--n:${c.topics.length}" aria-label="${esc(c.label)} topics">${c.topics.map(t => `<a href="${t.href}"><strong>${t.title}</strong>${t.desc ? `<span>${t.desc}</span>` : ''}</a>`).join('')}</nav>`;
+    const lk = c.lead.image || C.imageForRoute(c.lead.href);
+    const lead = `<div class="ed-lead"><a class="ed-lead__feature" href="${c.lead.href}">${lk ? C.picture(lk, { sizes: '(max-width: 900px) 100vw, 680px', noCaption: true }) : ''}<p class="kicker" style="margin-top:var(--s4)">${c.lead.kicker || ''}</p><strong>${c.lead.title}</strong><span>${c.lead.desc}</span></a>
+<ul class="ed-list">${c.guides.map(g => `<li><a href="${g.href}"><strong>${g.title}</strong><span>${g.desc}</span></a></li>`).join('')}</ul></div>`;
+    return `<div class="ed-wrap" style="padding-top:var(--s5)">
+<section class="ed-panel ed-hero${stripTags(p.h1).length > 48 ? ' ed-hero--long' : ''}"><div>${p.kicker ? `<p class="kicker">${esc(p.kicker)}</p>` : ''}<h1>${p.h1}</h1><p class="ed-hero__dek">${p.dek}</p>${actions(p)}</div>
+${k ? C.picture(k, { eager: true, sizes: '(max-width: 900px) 100vw, 560px' }) : ''}</section>
+${strip}
+<section class="ed-sec" style="padding-top:0" aria-labelledby="essentials-h"><div class="ed-head"><h2 id="essentials-h">${c.essentialsTitle || 'Start with the essentials'}</h2></div>${lead}</section>
 </div>
-${relatedBlock(p)}`;
+<main id="main">
+<header class="ed-article-head" id="guide" style="padding-top:var(--s8)"><p class="kicker">${c.guideKicker || 'The complete guide'}</p><h2 style="font-size:var(--fs-h1);max-width:22ch;margin:0">${c.guideTitle}</h2>${byline(p)}</header>
+${articleGrid(p, { noPhoto: true })}
+</main>
+${relatedList(p)}`;
 }
 function layoutCalculator(p) {
     const body = renderBody(p);
@@ -216,7 +260,7 @@ function layoutCalculator(p) {
     return `<section class="phero phero--text"><div class="phero__inner"><div>${p.kicker ? `<p class="kicker">${esc(p.kicker)}</p>` : ''}<h1>${p.h1}</h1><p class="dek">${p.dek}</p>${byline(p)}</div></div></section>
 <div class="wrap" id="main" style="padding-top:var(--s6)">${tool}</div>
 <div class="article article--single"><article class="prose">${rest}${faqBlock(p)}${sourcesBlock(p)}</article></div>
-${relatedBlock(p)}`;
+${relatedList(p)}`;
 }
 function hubSection(s) {
     const cards = (s.items || []).map(it => articleCard(it)).join('');

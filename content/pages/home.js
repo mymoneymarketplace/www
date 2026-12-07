@@ -24,65 +24,58 @@ const CARD_TYPES = [
     ['/credit-cards/#audiences', 'users', 'Cards by profession', 'Picks for nurses, contractors, freelancers and more.'],
 ];
 
-function renderHome({ C, icon, hubSection }) {
+function renderHome({ C, icon }) {
     const hero = pick(C, 'home-hero', 'tile-sba');
-    const helocImg = pick(C, 'heloc');
-    const bizImg = pick(C, 'tile-business', 'business-loans');
-    const reImg = pick(C, 'tile-realestate', 'real-estate-financing');
-    const split = (img, flip, inner) => `<div class="feature-split${flip ? ' feature-split--flip' : ''}">${img ? C.picture(img, { sizes: '(max-width: 900px) 100vw, 560px' }) : ''}<div>${inner}</div></div>`;
-    return `<section class="home-hero"><div class="home-hero__arc" aria-hidden="true"></div><div class="home-hero__inner">
-<div><p class="kicker kicker--light">Financial education &amp; comparison</p>
+    const story = (img, href, kicker, title, desc) => `<a class="ed-story" href="${href}">${img ? C.picture(img, { sizes: '(max-width: 900px) 100vw, 480px', noCaption: true }) : ''}<p class="kicker">${kicker}</p><strong>${title}</strong><span>${desc}</span></a>`;
+    const list = items => `<ul class="ed-list">${items.map(([h, t, d]) => `<li><a href="${h}"><strong>${t}</strong><span>${d}</span></a></li>`).join('')}</ul>`;
+    return `<div class="ed-wrap" style="padding-top:var(--s5)">
+<section class="ed-panel ed-hero ed-hero--long home-ed-hero">
+<div><p class="kicker">Financial education &amp; comparison</p>
 <h1>Compare financial products. <em>Make smarter money decisions.</em></h1>
-<p class="home-hero__lede">Plain-English guides to credit cards, business loans, SBA financing, home equity and real estate investor loans, free to use.</p>
-<nav class="home-hero__chips" aria-label="Popular topics">
-<a href="/credit-cards/">${icon('credit-card', 16)}Credit cards</a><a href="/business-loans/">${icon('briefcase', 16)}Business loans</a><a href="/heloc/">${icon('house', 16)}HELOCs</a><a href="/calculators/">${icon('calculator', 16)}Calculators</a>
-</nav></div>
-${hero ? C.picture(hero, { eager: true, sizes: '(max-width: 900px) 0px, 560px', noCaption: true }) : ''}
-</div></section>
+<p class="ed-hero__dek">Plain-English guides to credit cards, business loans, SBA financing, home equity and real estate investor loans, free to use.</p>
+<p class="actions"><a class="btn btn--primary" href="/resources/">Explore the guides</a><a class="link-arrow" href="/calculators/">Run the numbers ${icon('arrow-right', 16)}</a></p></div>
+${hero ? C.picture(hero, { eager: true, sizes: '(max-width: 900px) 100vw, 560px', noCaption: true }) : ''}
+</section>
+<nav class="ed-strip" style="--n:6" aria-label="Browse by category">${CATS.map(([h, , t, s]) => `<a href="${h}"><strong>${t}</strong><span>${s}</span></a>`).join('')}</nav>
+<p class="home-more">More topics: ${MORE.map(([h, t]) => `<a href="${h}">${t}</a>`).join(' · ')}</p>
+</div>
 <main id="main">
-<section class="home-cats" aria-labelledby="cats-h"><div class="wrap">
-<h2 id="cats-h" class="visually-hidden">Browse by category</h2>
-<div class="home-cats__panel">${CATS.map(([h, ic, t, s, v]) => `<a class="cat" href="${h}"><span class="tile__icon${v ? ' tile__icon--' + v : ''}">${icon(ic, 28)}</span>${t}<small>${s}</small></a>`).join('')}</div>
-<p class="home-cats__more">More topics: ${MORE.map(([h, t]) => `<a href="${h}">${t}</a>`).join(' · ')}</p>
+<section class="ed-wrap ed-sec" id="guides" aria-labelledby="guides-h">
+<div class="ed-head"><h2 id="guides-h">Make sense of your money</h2><a class="more" href="/resources/">Explore all resources &rarr;</a></div>
+<div class="ed-stories">
+${story(pick(C, 'heloc'), '/heloc/', 'Home equity', 'HELOC Guide for 2027', 'How HELOCs work, what lenders check and how to compare offers.')}
+${story(pick(C, 'tile-business', 'business-loans'), '/business-loans/', 'Business funding', 'Compare business loans', 'Term loans, lines of credit, equipment and working capital, and what lenders look for.')}
+${story(pick(C, 'tile-realestate', 'real-estate-financing'), '/real-estate-financing/', 'Real estate', 'Real estate investor financing', 'DSCR, fix-and-flip, bridge and construction loans compared.')}
 </div></section>
-${hubSection({ id: 'guides', title: 'Popular guides', desc: 'Start with the questions readers ask most.', href: '/resources/', more: 'Browse all guides', cols: 4, items: [
-        { href: '/heloc/', kicker: 'Home equity', title: 'HELOC Guide for 2027', desc: 'How HELOCs work, what lenders check and how to compare offers.' },
-        { href: '/real-estate-financing/', kicker: 'Real estate', title: 'Real Estate Investor Financing', desc: 'DSCR, fix-and-flip, bridge and construction loans compared.' },
-        { href: '/sba-loans/requirements/', kicker: 'SBA loans', title: 'SBA Loan Requirements', desc: 'Credit, equity injection, eligibility and documents.' },
-        { href: '/business-loans/', kicker: 'Business loans', title: 'Compare Business Loans', desc: 'Term loans, lines of credit, equipment and working capital.' },
-    ] })}
-<section class="section section--alt" id="credit-cards"><div class="wrap">
-<div class="section-head"><div><h2>Find a credit card for how you spend</h2><p>Browse cards by type, or by the work you do.</p></div><a class="more link-arrow" href="/credit-cards/">All credit cards ${icon('arrow-right', 16)}</a></div>
-<div class="grid grid--3">${CARD_TYPES.map(([h, ic, t, d]) => `<a class="tile tile--row" href="${h}"><span class="tile__icon">${icon(ic, 24)}</span><span><strong>${t}</strong><span>${d}</span></span></a>`).join('')}</div>
-</div></section>
-<section class="section"><div class="wrap">
-${split(helocImg, false, `<p class="kicker">Home equity</p><h2>See how much of your home equity you could borrow</h2>
-<p>A HELOC lets you borrow against your home as you need it. Lenders usually cap total borrowing at a percentage of the home&rsquo;s value, so the line depends on your balance, your home&rsquo;s value and the lender&rsquo;s limit.</p>
-<ul class="checklist"><li>How lines are sized and what lenders check</li><li>Draw-period vs. repayment-period payments</li><li>HELOC vs. cash-out refinance, side by side</li></ul>
-<p class="actions"><a class="btn btn--primary" href="/calculators/heloc/">Try the HELOC calculator</a> <a class="btn btn--secondary" href="/heloc/">Read the HELOC guide</a></p>`)}
-</div></section>
-<section class="section section--alt"><div class="wrap">
-${split(bizImg, true, `<p class="kicker">Business financing</p><h2>Understand business loans before you apply</h2>
-<p>Compare term loans, lines of credit, equipment financing and SBA loans: what each is for, how lenders evaluate your business and which documents to have ready.</p>
-<ul class="checklist"><li>SBA requirements and 18 industry guides built on public SBA loan data</li><li>Equipment, working capital and line-of-credit guides</li></ul>
-<p class="actions"><a class="btn btn--primary" href="/business-loans/">Compare business loans</a> <a class="btn btn--secondary" href="/sba-loans/">Explore SBA loans</a></p>`)}
-</div></section>
-<section class="section"><div class="wrap">
-${split(reImg, false, `<p class="kicker">Real estate investing</p><h2>Finance rental and investment properties</h2>
-<p>Investor loans are underwritten on the property as much as the borrower. Learn how DSCR, fix-and-flip, bridge and construction loans work, then check whether a rental&rsquo;s rent covers its payment.</p>
-<p class="actions"><a class="btn btn--primary" href="/calculators/dscr/">Try the DSCR calculator</a> <a class="btn btn--secondary" href="/real-estate-financing/">Read the investor guide</a></p>`)}
-</div></section>
-<section class="section section--alt" aria-labelledby="partners-h"><div class="wrap">
-<div class="section-head"><div><h2 id="partners-h">Ready to explore offers?</h2><p>These affiliated companies review requests directly. Using them is optional; our guides are free either way.</p></div></div>
+<section class="ed-wrap ed-sec home-split" aria-labelledby="tools-h">
+<div><div class="ed-head"><h2 id="tools-h">Tools for the big decisions</h2><a class="more" href="/calculators/">All calculators &rarr;</a></div>
+${list([
+        ['/calculators/heloc/', 'HELOC calculator', 'See how much of your home equity you could borrow, and what draw and repayment payments might be.'],
+        ['/calculators/dscr/', 'DSCR calculator', 'Check whether a rental&rsquo;s rent covers its payment before you make an offer.'],
+        ['/heloc/heloc-vs-cash-out-refinance/', 'HELOC vs. cash-out refinance', 'Two ways to borrow against your home, side by side.'],
+    ])}</div>
+<div><div class="ed-head"><h2 id="sba-h">Small business &amp; SBA</h2><a class="more" href="/sba-loans/">SBA loans &rarr;</a></div>
+${list([
+        ['/sba-loans/requirements/', 'SBA loan requirements', 'Credit, equity injection, eligibility and documents.'],
+        ['/sba-loans/', 'SBA loans by industry', '18 industry guides built on public SBA loan-level data.'],
+        ['/equipment-financing/', 'Equipment financing', 'How equipment loans and leases are structured.'],
+    ])}</div>
+</section>
+<section class="ed-wrap ed-sec" id="credit-cards" aria-labelledby="cards-h">
+<div class="ed-head"><div><h2 id="cards-h">Find a credit card for how you spend</h2><p>Browse cards by type, or by the work you do.</p></div><a class="more" href="/credit-cards/">All credit cards &rarr;</a></div>
+<div class="ed-cols" style="--n:3">${CARD_TYPES.map(([h, , t, d]) => `<a href="${h}"><strong>${t}</strong><p>${d}</p></a>`).join('')}</div>
+</section>
+<section class="ed-wrap ed-sec" aria-labelledby="partners-h">
+<div class="ed-head"><div><h2 id="partners-h">Ready to explore offers?</h2><p>These affiliated companies review requests directly. Using them is optional; our guides are free either way.</p></div></div>
 <div class="grid grid--3 partner-grid">${C.ctaPanel('heloc', 'home', 'home')}${C.ctaPanel('lendmate', 'home', 'home')}${C.ctaPanel('fundrock', 'home', 'home')}</div>
+</section>
+<section class="ed-wrap ed-sec" aria-labelledby="trust-h">
+<div class="ed-head"><h2 id="trust-h">Why trust My Money Marketplace</h2></div>
+<div class="ed-cols" style="--n:3">
+<div><strong>Relationships disclosed</strong><p>We name our affiliated companies and label every partner link.</p></div>
+<div><strong>Sourced data</strong><p>SBA lending statistics come from public SBA loan-level data, cited on each page.</p></div>
+<div><strong>Education first</strong><p>Guides explain how products work and what lenders check before you apply.</p></div>
 </div></section>
-<section class="section" aria-labelledby="trust-h"><div class="wrap">
-<div class="section-head"><div><h2 id="trust-h">Why trust My Money Marketplace</h2></div></div>
-<div class="trust">
-<div><span class="tile__icon">${icon('shield-check', 26)}</span><p><strong>Relationships disclosed</strong>We name our affiliated companies and label every partner link.</p></div>
-<div><span class="tile__icon tile__icon--navy">${icon('chart-column', 26)}</span><p><strong>Sourced data</strong>SBA lending statistics come from public SBA loan-level data, cited on each page.</p></div>
-<div><span class="tile__icon tile__icon--lime">${icon('book-open', 26)}</span><p><strong>Education first</strong>Guides explain how products work and what lenders check before you apply.</p></div>
-</div></div></section>
 </main>`;
 }
 

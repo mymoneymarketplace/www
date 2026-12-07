@@ -11,7 +11,7 @@ const { icon } = require('./icons');
 
 const ROOT = path.resolve(__dirname, '..', '..');
 const SITE = 'https://mymoneymarketplace.com';
-const CSS_VERSION = '20261204';
+const CSS_VERSION = '20261207';
 // Legacy absolute logo URL is still referenced by existing JSON-LD (unchanged).
 const LOGO_URL = 'https://assets.cdn.filesafe.space/ViERfxWPyzGokVuzinGu/media/69ded38080b446d0fb84f50e.png';
 
