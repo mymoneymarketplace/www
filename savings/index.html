@@ -99,16 +99,6 @@
         .rates-table .apy-cell { font-weight: 600; color: var(--green); }
         .rates-disclaimer { max-width: 800px; margin: 16px auto 0; font-size: 12px; color: var(--text-muted); text-align: center; }
 
-        /* ── Rate Capture ── */
-        .rates-capture { padding: 56px 0; background: var(--green); text-align: center; }
-        .rates-capture h2 { font-size: 24px; font-weight: 700; color: var(--white); margin-bottom: 12px; }
-        .rates-capture > .container-narrow > p { font-size: 15px; color: rgba(255,255,255,0.92); max-width: 560px; margin: 0 auto 24px; line-height: 1.6; }
-        .capture-form { display: flex; gap: 10px; max-width: 520px; margin: 0 auto; flex-wrap: wrap; justify-content: center; }
-        .capture-form input { flex: 1 1 180px; padding: 12px 14px; font-size: 14px; border: 1px solid var(--white); border-radius: 6px; font-family: inherit; color: var(--text); }
-        .capture-form button { padding: 12px 22px; font-size: 14px; font-weight: 600; color: var(--green); background: var(--white); border: none; border-radius: 6px; cursor: pointer; transition: background 0.2s; }
-        .capture-form button:hover { background: var(--bg-light); }
-        .capture-form button:disabled { opacity: 0.7; cursor: default; }
-        .capture-note { font-size: 12px; color: rgba(255,255,255,0.82); max-width: 520px; margin: 16px auto 0; }
 
         /* ── Content ── */
         .content-section { padding: 56px 0; }
@@ -221,44 +211,30 @@
                 <h3>High Yield Savings</h3>
                 <p class="desc">Online savings accounts that pay well above the national average, with same-day access to your cash.</p>
                 <div class="apy-range">Variable rate, tracks the federal funds rate</div>
-                <a href="#rates-capture" class="card-link">Get current rates &rarr;</a>
+                <a href="#how-rates-work" class="card-link">See how rates compare &rarr;</a>
             </div>
             <div class="product-card">
                 <div class="product-icon" style="background:#1a6bb0;"></div>
                 <h3>Money Market Accounts</h3>
                 <p class="desc">Savings rates plus check-writing and debit-card access, usually at a higher minimum balance.</p>
                 <div class="apy-range">Variable rate, tracks the federal funds rate</div>
-                <a href="#rates-capture" class="card-link">Get current rates &rarr;</a>
+                <a href="#how-rates-work" class="card-link">See how rates compare &rarr;</a>
             </div>
             <div class="product-card">
                 <div class="product-icon" style="background:#e6850a;"></div>
                 <h3>CDs</h3>
                 <p class="desc">Lock in a fixed rate for a set term in exchange for leaving the money untouched until it matures.</p>
                 <div class="apy-range">Fixed rate, set when you open the CD</div>
-                <a href="#rates-capture" class="card-link">Get current rates &rarr;</a>
+                <a href="#how-rates-work" class="card-link">See how rates compare &rarr;</a>
             </div>
             <div class="product-card">
                 <div class="product-icon" style="background:#7b2d8b;"></div>
                 <h3>Online Savings</h3>
                 <p class="desc">Digital-first banks that pass their lower overhead on to you as higher yields than most branch banks.</p>
                 <div class="apy-range">Variable rate, tracks the federal funds rate</div>
-                <a href="#rates-capture" class="card-link">Get current rates &rarr;</a>
+                <a href="#how-rates-work" class="card-link">See how rates compare &rarr;</a>
             </div>
         </div>
-    </div>
-</section>
-
-<!-- Rate capture -->
-<section class="rates-capture" id="rates-capture">
-    <div class="container-narrow">
-        <h2>Get this month's top savings rates</h2>
-        <p>Savings rates move with the Fed, so today's best account may not be next month's. Drop your email and we'll send the highest-yield savings, money market, and CD offers we're currently tracking.</p>
-        <form id="ratesForm" class="capture-form" novalidate>
-            <input type="text" id="rc-name" name="firstName" placeholder="First name" autocomplete="given-name" aria-label="First name" required>
-            <input type="email" id="rc-email" name="email" placeholder="Email address" autocomplete="email" aria-label="Email address" required>
-            <button type="submit">Email me the rates &rarr;</button>
-        </form>
-        <p class="capture-note" id="rc-status">We send current rates and occasional savings tips. No spam, and you can unsubscribe anytime.</p>
     </div>
 </section>
 
@@ -396,43 +372,6 @@
 </div>
 <div class="mmm-footer__legal"><div><p><strong>Disclosure:</strong> My Money Marketplace is a free financial education and information platform designed to help individuals, business owners and real estate investors make informed financial decisions. We do not receive referral fees, affiliate commissions or other compensation from the financial companies featured on our platform. My Money Marketplace has affiliated business relationships with National HELOC, Lendmate Capital and FundRock Capital. Links to these companies are provided as resources for visitors exploring financing options. My Money Marketplace is not a lender and does not make lending decisions. We do not originate loans, including SBA loans; SBA loan applications are processed through SBA-authorized lenders. Information provided on this website is for educational purposes and does not constitute financial, legal or tax advice. Rates, terms and eligibility are set by each provider and can change without notice; review the full terms on the provider&rsquo;s website before applying. <a href="/disclosures/">Read our disclosures</a>.</p><p>&copy; 2026 My Money Marketplace. All rights reserved.</p></div></div>
 </footer><!--/mmm:footer-->
-
-<script>
-(function(){
-    var f = document.getElementById('ratesForm');
-    if (!f) return;
-    f.addEventListener('submit', function(e){
-        e.preventDefault();
-        var name = document.getElementById('rc-name').value.trim();
-        var email = document.getElementById('rc-email').value.trim();
-        var status = document.getElementById('rc-status');
-        if (!name || !email) { status.textContent = 'Please enter your first name and email.'; return; }
-        var btn = f.querySelector('button');
-        btn.disabled = true; btn.textContent = 'Sending...';
-        fetch('https://lead-capture-worker.mymoneymarketplace.workers.dev/contact', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-                firstName: name,
-                email: email,
-                referrerPage: 'https://mymoneymarketplace.com/savings/',
-                utmCampaign: 'savings-rates-capture'
-            })
-        }).then(function(r){
-            if (r.ok) {
-                f.style.display = 'none';
-                status.textContent = 'Thanks! Current savings rates are on the way to your inbox.';
-            } else {
-                status.textContent = 'Something went wrong. Please try again in a moment.';
-                btn.disabled = false; btn.innerHTML = 'Email me the rates &rarr;';
-            }
-        }).catch(function(){
-            status.textContent = 'Something went wrong. Please try again in a moment.';
-            btn.disabled = false; btn.innerHTML = 'Email me the rates &rarr;';
-        });
-    });
-})();
-</script>
 
 <script src="/assets/site.js" defer></script>
 </body>
