@@ -181,3 +181,62 @@ Brands: **National HELOC** (home equity), **Lendmate Capital** (business funding
 3. Test: `npm test` (calculator math) and `node scripts/qa/interaction-check.js` (menus, calculators, tables).
 4. Audit: `node scripts/content-audit.js`: no new CRITICAL/HIGH.
 5. Do not change URLs, canonicals, titles, meta descriptions or JSON-LD as a side effect of design work; document any intended change in `VISUAL_AUDIT_REPORT.md`.
+
+## 10. Homepage experience (2026-12)
+
+The homepage (`/`) has its own composition. It is built from `content/pages/home.js` by `scripts/build-editorial.js`, styled by section 10 of `assets/mmm.css` (every rule scoped to `body.t-home`) and enhanced by `assets/home.js` (loaded deferred on the homepage only, after `assets/calc/finance.js`). Interior templates are unaffected.
+
+### Section order
+1. **Header**: the shared header. On the homepage only, it gets a translucent, blurred background once the page scrolls (solid white where `backdrop-filter` is unsupported), and the desktop dropdowns fade in over 180ms.
+2. **Hero**: about 45% text and 55% photo, max width 1360px.
+   - The H1 keeps the established wording ("Compare financial products. Make smarter money decisions.") and is styled as the eyebrow.
+   - "Make your next money move count." is display copy in a `<p>`, not a second H1.
+   - Photo: `home-hero` (licensed, eager, `fetchpriority="high"`).
+3. **Home equity estimator** (`#estimator`): a navy panel overlapping the bottom-right of the photo on desktop. It sits in normal flow on tablet and phone.
+   - It calls `MMMCalc.heloc` with `draw:0`, the same function as `/calculators/heloc/`.
+   - The server renders the default example ($650,000 home value, $280,000 balances, 80% → $240,000), so it is correct without JavaScript.
+   - It links to the full calculator and to National HELOC, with the affiliate disclosure and `utm_content=estimator`.
+4. **Discovery tabs** (`#discover`): four goals, built as WAI-ARIA tabs with arrow, Home and End keys.
+   - An inline one-line script adds `.is-js` to the section. Without JavaScript, all four panels render one after another and the inert tab buttons are hidden.
+5. **Editorial bento**: the HELOC Guide for 2027 as the lead story, a calculator feature, then three supporting stories (business, real estate, credit cards).
+6. **Financing** (`#financing`): three affiliated companies.
+   - On desktop with JavaScript, a sticky photo panel changes as each section crosses the middle of the viewport (IntersectionObserver, no scroll hijacking).
+   - On mobile, or without JavaScript, each section shows its own photo.
+   - Links keep `utm_campaign=home&utm_content=home`, `rel="nofollow sponsored noopener"` and the standard affiliate disclosure.
+7. **Tools** (navy): HELOC and DSCR previews whose numbers are computed at build time from `finance.js`, labelled as illustrative example inputs. Nothing on the page shows rates or offers.
+8. **Resources**: a different composition for each topic (feature plus list, list plus SBA industry chips, navy text block, card-type grid, and an inline row of further topics).
+9. **Trust**: four editorial points. No counts, awards, testimonials or badges.
+10. **Footer**: the shared footer, unchanged.
+
+### Motion (21st.dev references reproduced natively; no React, Tailwind or Framer Motion)
+| Effect | Reference | Implementation | Timing |
+|---|---|---|---|
+| Mask Reveal | @balick/mask-reveal | navy `::after` overlay wipes off the hero photo (`scaleX` 1→0) while the photo settles from `scale(1.04)`; the photo itself paints at once, so LCP is not delayed | 800ms, once; off below 761px |
+| Vertical Cut Reveal | @cnippet-dev/vertical-cut-reveal | each display line slides up inside an `overflow:hidden` line box (CSS keyframes, no JavaScript) | 560ms, 80ms stagger |
+| Animated Tabs | @kuratlielia/tabs | sliding indicator (`transform`) and panel crossfade; panels share one grid cell, so the height stays stable | 200ms / 250ms |
+| Number Ticker | @danielpetho/basic-number-ticker | rAF tween from the value on screen; a new input restarts from there, so updates never queue; instant under reduced motion | 280ms |
+| Sticky Scroll Reveal | Aceternity sticky-scroll-reveal | `position:sticky` and IntersectionObserver; crossfade between photos | 450ms |
+
+All motion is disabled under `prefers-reduced-motion: reduce`.
+
+The display lines are fixed (`white-space:nowrap`, one line each), so the font swap from the fallback to Source Serif 4 cannot change their height. This keeps CLS at 0.
+
+### Performance budget
+The homepage adds 2.4 KB gzipped of `home.js` and 1.8 KB of `finance.js`, against a budget of 20 KB. There are no third-party requests beyond the existing Clarity tag. Below-the-fold photos are lazy-loaded.
+
+Lighthouse 12 benchmark (local gzip server, Clarity blocked for consistency, median of 3 runs):
+
+| Build | Device | Perf | LCP | CLS | TBT | JS | Images | Total | Requests |
+|---|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| production (465f255) | mobile | 93 | 2.69 s | 0.000 | 0 ms | 1.5 KB | 293 KB | 366 KB | 14 |
+| this homepage | mobile | 99 | 1.81 s | 0.000 | 0 ms | 6.0 KB | 337 KB | 464 KB | 18 |
+| production (465f255) | desktop | 99 | 0.76 s | 0.000 | 0 ms | 1.5 KB | 378 KB | 451 KB | 17 |
+| this homepage | desktop | 99 | 0.72 s | 0.000 | 0 ms | 6.0 KB | 516 KB | 643 KB | 24 |
+
+Lighthouse is a lab measurement. It does not measure real-user INP.
+
+### Rules
+- Keep the H1 wording, title, description, canonical and JSON-LD unless the owner approves a change.
+- Only link to existing URLs.
+- Partner links must go through the `partnerLink()` helper so UTM parameters, `rel`, `data-cta` and the disclosure stay consistent.
+- New photos must come from `scripts/images/imagetool.py`, with recorded licences.
