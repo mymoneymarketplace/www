@@ -188,9 +188,13 @@ generators no longer touch `../seo-pages`. Do not re-introduce that dependency.
 `https://lendmatecapital.com/?utm_source=mmm&utm_medium=referral&utm_campaign=<page-specific>`
 with `rel="nofollow sponsored"`; the audit requires `utm_campaign` to start
 `sba-<slug>` plus a `utm_content`. Never `utm_medium=parasite` (manual-action risk).
-Credit-card pages: CardRatings affiliate `src=705663` — **live** and already in the
-credit-cards pages (e.g. `cardratings.com/...?src=705663`). Any page recommending an
-affiliated company carries a compensation/affiliation disclosure.
+Credit-card pages link to CardRatings (`cardratings.com/...?src=705663`) for card
+information; the owner confirmed (2026-12-07) that CardRatings does not pay MMM, so
+label it "Card information provided by CardRatings", never as compensated. MMM receives
+no referral fees, affiliate commissions or other compensation from featured financial
+companies. Any page linking to an affiliated company (National HELOC, Lendmate Capital,
+FundRock Capital) carries the affiliation note: links are provided as resources and are
+not independent recommendations. Never write that MMM is paid, compensated or "may benefit".
 
 ## Build workflow for content batches
 

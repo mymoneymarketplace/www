@@ -121,7 +121,7 @@ const CARD_TYPES_TABLE = `<!--mmm:cardtypes--><section class="mmm-cardtypes" ari
 </div></section><!--/mmm:cardtypes-->`;
 function cardGuide(out, report) {
     const kick = '<!--mmm:cardkicker--><p class="kicker">Credit cards</p><!--/mmm:cardkicker-->';
-    const disc = '<!--mmm:carddisc--><p class="mmm-hero-disc"><a href="/disclosures/">Advertiser disclosure</a><span>Card terms change; confirm them with the issuer before applying.</span></p><!--/mmm:carddisc-->';
+    const disc = '<!--mmm:carddisc--><p class="mmm-hero-disc"><a href="/disclosures/">Disclosures</a><span>Card terms change; confirm them with the issuer before applying.</span></p><!--/mmm:carddisc-->';
     if (!/<!--mmm:cardkicker-->/.test(out)) { out = out.replace(/(<div class="hero-txt">\s*)(<h1)/, `$1${kick}\n$2`); report.changes.push('card-kicker'); }
     if (!/<!--mmm:carddisc-->/.test(out)) { out = out.replace(/(<div class="hero-txt">[\s\S]*?)(\s*<\/div><!--mmm:heromedia-->)/, `$1\n${disc}$2`); report.changes.push('card-disclosure'); }
     const again = replaceMarked(out, 'cardtypes', CARD_TYPES_TABLE);

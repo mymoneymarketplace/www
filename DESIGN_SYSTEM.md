@@ -94,7 +94,7 @@ in place.
   * Desktop: dropdowns open on hover and keyboard focus (`:focus-within`).
   * ≤1024px: hamburger toggles a full-height drawer (`.is-open`, `aria-expanded`, body scroll lock); top-level items expand as accordions; Escape closes. Logic in `assets/site.js`.
 * **Breadcrumbs** (`.mmm-crumbs`): directly under the header on every page except the homepage. Last item is `aria-current="page"`. The visible trail must match the page's BreadcrumbList JSON-LD (the applicator rebuilds it from the page's existing trail; JSON-LD is not touched).
-* **Footer** (`.mmm-footer`): navy, logo + one-line description, four link columns (Credit cards, Business, Home & real estate, Company) and the site-wide disclosure (affiliations with Lendmate Capital, National HELOC and FundRock Capital; compensation from partner links including credit card offers; not a lender; no advice).
+* **Footer** (`.mmm-footer`): navy, logo + one-line description, four link columns (Credit cards, Business, Home & real estate, Company) and the site-wide disclosure (owner-approved wording, 2026-12-07: free education platform; no referral fees, affiliate commissions or other compensation from featured financial companies; affiliated business relationships with National HELOC, Lendmate Capital and FundRock Capital, linked as resources; not a lender; educational, not financial, legal or tax advice).
 
 ---
 
