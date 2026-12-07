@@ -263,10 +263,11 @@ Key data + config locations:
 - Google Indexing API requires OWNER-level GSC access (Ownership Verification → Add
   Owner, NOT Users and Permissions — the latter's "Full user" does not satisfy the
   API's ownership check). Full walkthrough in `docs/development.md`.
-- Lead pipeline (Cloudflare Worker → Zapier → GoHighLevel tag `mmm-lead` + Resend):
-  the **worker code** lives in the sibling `seo-pages` repo, NOT here (this repo has no
-  worker source). But mmm-site **pages embed the worker's capture form** — the deployed
-  endpoint is `https://lead-capture-worker.mymoneymarketplace.workers.dev/contact`
-  (POST JSON `{email, firstName, referrerPage, utmCampaign}`; `email`+`firstName`
-  required; unknown `referrerPage` falls back to `leadType:general`). `/contact/` and
-  the `/savings/` rate-capture both post to it. Verify worker URL/state in `seo-pages`.
+- Forms: as of 2026-12-07 the site has NO lead-capture, contact or email sign-up
+  forms. The old `/contact/` form and `/savings/` rate capture posted to
+  `lead-capture-worker.mymoneymarketplace.workers.dev`, whose hostname did not
+  resolve when checked, so both were removed. `/contact/` now lists contact@mymoneymarketplace.com
+  (mailto; privacy requests use the subject "Privacy request") and routes financing
+  questions directly to NationalHELOC.com, LendmateCapital.com and FundRockCapital.com.
+  Do not add forms, CRM connections or backend services without owner approval, and
+  update /privacy/ and /terms/ if that ever changes. Calculators stay client-side.
