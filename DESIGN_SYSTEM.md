@@ -134,9 +134,9 @@ copying its path data from `lucide-static` (same version) into that file.
 
 | ID | Template | Built by | Structure |
 | --- | --- | --- | --- |
-| A | Homepage | `content/pages/home.js` (`type: 'home'`) | Navy hero (H1, lede, topic chips, photo) → overlapping category panel (6) + more-topics links → Popular guides (article cards) → credit card types (tiles) → three feature splits (home equity, business, real estate) → disclosed partner panels → trust row → footer. |
+| A | Homepage | `content/pages/home.js` (`type: 'home'`) | Dedicated composition, documented in §10 (final, approved 2026-12). Not a template for other pages. |
 | B | Financial product page | legacy pages + applicator (`t-product`), editorial `type: 'guide'` | Header, crumbs, mint hero (split with photo when one is mapped), content sections, in-page CTA, FAQ, related. |
-| C | Editorial article | `content/pages/*.js` (`type: 'article'`/`'guide'`) | Crumbs → split hero (kicker, H1, dek, byline with dates, actions, featured photo) → key takeaways → inline TOC (mobile) → body (tables, charts, examples, contextual photos, disclosed CTA) → FAQ → sources; sticky sidebar (TOC + calculators); related cards. |
+| C | Editorial article | `content/pages/*.js` (`type: 'article'`/`'guide'`) | Crumbs → editorial head (kicker, serif H1, dek, byline with dates, actions) → featured photo → key takeaways → body (tables, charts, examples, contextual photos, disclosed CTA) → FAQ → sources, with a sticky rail on desktop (auto TOC from the H2s + calculators) → related resources list. With a `category` field the page renders as a category hub (§9). |
 | D | Credit card pages | legacy + applicator (`t-cards`) | Same chrome; hero with profession/category photo when mapped; card reviews, comparison tables and CardRatings links unchanged. All 72 URLs preserved. |
 | E | SBA industry pages | legacy + applicator (`t-sba`), generators hooked | Self-hosted photo strip with credit → hero with the 6-question quiz → SBA data stats (sourced from SBA FOIA data) → programs → lenders → FAQ. Data and quizzes unchanged. |
 | F | Resource hubs | `type: 'hub'` | Navy hub hero (+photo) → optional intro (topic chips) → sections of article cards → optional prose. |
@@ -182,17 +182,31 @@ Brands: **National HELOC** (home equity), **Lendmate Capital** (business funding
 4. Audit: `node scripts/content-audit.js`: no new CRITICAL/HIGH.
 5. Do not change URLs, canonicals, titles, meta descriptions or JSON-LD as a side effect of design work; document any intended change in `VISUAL_AUDIT_REPORT.md`.
 
-## 10. Homepage experience (2026-12)
+## 9. Editorial refinement (2026-12, approved; applies to every interior page)
+
+Direction: category-led discovery with an editorial hierarchy. CSS: section 9 of `assets/mmm.css`; markup: `scripts/build-editorial.js` (editorial pages) and `scripts/apply-design-system.js` (legacy pages).
+
+- **Type.** Page and section headlines (`h1`, `h2`) use **Source Serif 4** (SIL OFL, self-hosted in `assets/fonts/`, `font-display:swap`, no preload). UI text, `h3`/`h4`, the footer, rails, takeaways and calculator panels stay in the sans font. Sizes: `--fs-display` clamp(40–68px), `--fs-h1` clamp(34–54px), `--fs-h2` clamp(26–34px).
+- **Surfaces.** Flat: square corners (`--r-*: 2px`), hairline rules (`--rule`), one pale sage panel colour (`--sage`), no card shadows (`--sh-1: none`). Green is reserved for kickers, links and the primary button.
+- **Article** (`layoutArticle`): editorial head → photo → takeaways → body; desktop rail with "On this page" built from every `<h2>` (ids are assigned automatically when missing; leading "1." numbering is stripped from TOC labels) plus the calculators box; related resources as a ruled list (`.ed-list`).
+- **Category hub** (`layoutCategory`, enabled by a `category` object on the module, e.g. `/heloc/`): sage hero panel with photo → topic strip (`.ed-strip`, 3–6 topics) → "Start with the essentials" (lead feature + guide list) → the full guide that lives at that URL, with its title, H1 and dates unchanged.
+- **Credit card guides** (legacy, applicator): "Credit cards" kicker over the H1, the advertiser-disclosure line under it, and the general "Compare card types" table (no rates, fees or offers; issuer terms note). Markers `mmm:cardkicker`, `mmm:carddisc`, `mmm:cardtypes` keep the applicator idempotent.
+- **Footer on legacy pages:** footer headings are reset so legacy `h2` styles cannot enlarge them.
+
+New pages inherit all of this from the module fields; do not add page-level CSS.
+
+## 10. Homepage experience (final, approved 2026-12)
 
 The homepage (`/`) has its own composition. It is built from `content/pages/home.js` by `scripts/build-editorial.js`, styled by section 10 of `assets/mmm.css` (every rule scoped to `body.t-home`) and enhanced by `assets/home.js` (loaded deferred on the homepage only, after `assets/calc/finance.js`). Interior templates are unaffected.
 
 ### Section order
 1. **Header**: the shared header. On the homepage only, it gets a translucent, blurred background once the page scrolls (solid white where `backdrop-filter` is unsupported), and the desktop dropdowns fade in over 180ms.
-2. **Hero**: about 45% text and 55% photo, max width 1360px.
+2. **Hero**: about 45% text and 55% photo (16:10), max width 1360px, columns vertically centred. At 1440×900 the headline, photo, estimate and both conversion actions fit above the fold. On tablet and phone (≤900px) the wrappers dissolve (`display:contents`) and the order becomes eyebrow H1 → display line → photo → lede → primary button → scrollable category chips → estimator. Below 560px the lede shows only its first sentence (the rest stays in the HTML) and the secondary "Calculate your home equity" link is hidden because the estimator follows directly.
    - The H1 keeps the established wording ("Compare financial products. Make smarter money decisions.") and is styled as the eyebrow.
    - "Make your next money move count." is display copy in a `<p>`, not a second H1.
    - Photo: `home-hero` (licensed, eager, `fetchpriority="high"`).
-3. **Home equity estimator** (`#estimator`): a navy panel overlapping the bottom-right of the photo on desktop. It sits in normal flow on tablet and phone.
+3. **Home equity estimator** (`#estimator`): a light, compact white card (3px green top rule, hairline shadow, 368px wide) that overlaps only the lower right of the photo on desktop. Home value and loan balances sit side by side; the result reads on one line; the partner button is full width; "Full HELOC calculator" is in the card's header row. On tablet and phone it sits in normal flow after the hero copy; below 560px the two dollar sliders are hidden (the text fields remain) to keep it short.
+   - The illustrative CLTV is 80% by default. The 60–90% slider is labelled **hypothetical**, with the note that it is not an offer and that each lender, including our affiliate, sets its own limit, often lower. Keep that wording, the "Illustrative estimate only…" note and the affiliate disclosure.
    - It calls `MMMCalc.heloc` with `draw:0`, the same function as `/calculators/heloc/`.
    - The server renders the default example ($650,000 home value, $280,000 balances, 80% → $240,000), so it is correct without JavaScript.
    - It links to the full calculator and to National HELOC, with the affiliate disclosure and `utm_content=estimator`.
@@ -204,9 +218,12 @@ The homepage (`/`) has its own composition. It is built from `content/pages/home
    - On mobile, or without JavaScript, each section shows its own photo.
    - Links keep `utm_campaign=home&utm_content=home`, `rel="nofollow sponsored noopener"` and the standard affiliate disclosure.
 7. **Tools** (navy): HELOC and DSCR previews whose numbers are computed at build time from `finance.js`, labelled as illustrative example inputs. Nothing on the page shows rates or offers.
-8. **Resources**: a different composition for each topic (feature plus list, list plus SBA industry chips, navy text block, card-type grid, and an inline row of further topics).
+8. **Resources** (`#resources`): a different composition for each topic (feature plus list, list plus SBA industry chips, navy text block, card-type grid, a row of further topics). Each topic group is a `<details class="hx-acc" open>` whose `<summary>` holds the `<h3>`. It is open in the HTML (desktop and no-JS show everything and the summary does not toggle there); an inline script collapses the groups at ≤760px so phones scan topic names first. Every link stays in the HTML; a `#credit-cards` link opens its group.
 9. **Trust**: four editorial points. No counts, awards, testimonials or badges.
 10. **Footer**: the shared footer, unchanged.
+
+### Mobile length
+At 390px the page is 9,777px (was 15,011px, −35%) with no link removed: tighter section spacing (48px), smaller photos (2:1 panels and financing photos, 104px story thumbnails in a row layout), the bento calculator card and the calculator-hub tile hidden on phones (the navy tools section and its "All calculators" link cover them), and collapsed resource groups.
 
 ### Motion (21st.dev references reproduced natively; no React, Tailwind or Framer Motion)
 | Effect | Reference | Implementation | Timing |
@@ -222,16 +239,20 @@ All motion is disabled under `prefers-reduced-motion: reduce`.
 The display lines are fixed (`white-space:nowrap`, one line each), so the font swap from the fallback to Source Serif 4 cannot change their height. This keeps CLS at 0.
 
 ### Performance budget
-The homepage adds 2.4 KB gzipped of `home.js` and 1.8 KB of `finance.js`, against a budget of 20 KB. There are no third-party requests beyond the existing Clarity tag. Below-the-fold photos are lazy-loaded.
+The homepage adds about 2.8 KB gzipped of `home.js` and 1.8 KB of `finance.js`, against a budget of 20 KB. There are no third-party requests beyond the existing Clarity tag. Below-the-fold photos are lazy-loaded.
 
 Lighthouse 12 benchmark (local gzip server, Clarity blocked for consistency, median of 3 runs):
 
 | Build | Device | Perf | LCP | CLS | TBT | JS | Images | Total | Requests |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|
 | production (465f255) | mobile | 93 | 2.69 s | 0.000 | 0 ms | 1.5 KB | 293 KB | 366 KB | 14 |
-| this homepage | mobile | 99 | 1.81 s | 0.000 | 0 ms | 6.0 KB | 337 KB | 464 KB | 18 |
+| approved preview (e82cf9b) | mobile | 99 | 1.81 s | 0.000 | 0 ms | 6.0 KB | 337 KB | 464 KB | 18 |
+| **final homepage** | mobile | 99 | 1.88 s | 0.001 | 0 ms | 6.4 KB | 435 KB | 563 KB | 22 |
 | production (465f255) | desktop | 99 | 0.76 s | 0.000 | 0 ms | 1.5 KB | 378 KB | 451 KB | 17 |
-| this homepage | desktop | 99 | 0.72 s | 0.000 | 0 ms | 6.0 KB | 516 KB | 643 KB | 24 |
+| approved preview (e82cf9b) | desktop | 99 | 0.72 s | 0.000 | 0 ms | 6.0 KB | 516 KB | 643 KB | 24 |
+| **final homepage** | desktop | 99 | 0.73 s | 0.000 | 0 ms | 6.4 KB | 516 KB | 645 KB | 24 |
+
+(The mobile image total is higher than the preview because the shorter page brings more lazy photos inside the browser's preload distance; story thumbnails request the 480px file on phones.)
 
 Lighthouse is a lab measurement. It does not measure real-user INP.
 
@@ -239,4 +260,6 @@ Lighthouse is a lab measurement. It does not measure real-user INP.
 - Keep the H1 wording, title, description, canonical and JSON-LD unless the owner approves a change.
 - Only link to existing URLs.
 - Partner links must go through the `partnerLink()` helper so UTM parameters, `rel`, `data-cta` and the disclosure stay consistent.
-- New photos must come from `scripts/images/imagetool.py`, with recorded licences.
+- New photos must come from `scripts/images/imagetool.py`, with recorded licences. The hero keeps `home-hero` (StockSnap, CC0) until a sharper licensed lifestyle photo is registered; swap it by registering the new image under the same key (≥1440px wide).
+- The homepage is curated by hand. Daily publishing does not edit `content/pages/home.js`, `assets/home.js` or section 10 of `assets/mmm.css`; new articles are linked from their hub and `/resources/` instead (see `EDITORIAL_PUBLISHING_GUIDE.md`).
+- Before release, run the homepage checks: estimator maths and ticker, tabs keyboard, financing observer, partner `rel`/UTM, one H1, reduced motion, no-JS, and the resource `<details>` behaviour.

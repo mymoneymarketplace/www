@@ -6,6 +6,7 @@
  *    number ticker (~280ms, restarts from the shown value, never queues)
  *  - discovery tabs: WAI-ARIA tabs with a sliding indicator
  *  - financing: sticky visual follows the section in view (IntersectionObserver, desktop only)
+ *  - resources: topic groups are <details>, static on desktop, collapsible on phones
  */
 (function () {
   if (!document.body.classList.contains('t-home')) return;
@@ -115,6 +116,25 @@
     place(current());
     window.addEventListener('resize', function () { place(current()); });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { place(current()); });
+  }
+
+  /* Resource groups: <details> collapsed on small screens (inline script in the page),
+     always open and static on wider screens, opened when a link targets something inside */
+  var accs = [].slice.call(document.querySelectorAll('#resources .hx-acc'));
+  if (accs.length) {
+    var small = window.matchMedia('(max-width: 760px)');
+    accs.forEach(function (d) {
+      d.querySelector('summary').addEventListener('click', function (e) { if (!small.matches) e.preventDefault(); });
+    });
+    var openAll = function () { if (!small.matches) accs.forEach(function (d) { d.open = true; }); };
+    if (small.addEventListener) small.addEventListener('change', openAll); else if (small.addListener) small.addListener(openAll);
+    var openTarget = function () {
+      var t = location.hash && document.getElementById(location.hash.slice(1));
+      var d = t && (t.closest ? t.closest('.hx-acc') || t.querySelector('.hx-acc') : null);
+      if (d) d.open = true;
+    };
+    window.addEventListener('hashchange', openTarget);
+    openTarget();
   }
 
   /* Financing: sticky visual follows the step in view (desktop) */

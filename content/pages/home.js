@@ -55,15 +55,17 @@ function estimator(C) {
 <input class="hx-range" type="range" min="${min}" max="${max}" step="${step}" value="${v}" data-for="hx-${id}" aria-label="${label} slider">
 </div>`;
     return `<section class="hx-est" id="estimator" aria-labelledby="hx-est-h">
-<p class="hx-est__kicker">Home equity estimator</p>
+<div class="hx-est__head"><p class="hx-est__kicker">Home equity estimator</p><a class="hx-est__full" href="/calculators/heloc/">Full HELOC calculator ${arrow}</a></div>
 <h2 id="hx-est-h">How much could you borrow?</h2>
 <form class="hx-est__form" onsubmit="return false" novalidate>
+<div class="hx-est__pair">
 ${field('hv', 'Estimated home value', 'homeValue', 100000, 2000000, 5000, EST.homeValue)}
-${field('mb', 'Mortgage and other home loan balances', 'mortgageBalance', 0, 1500000, 5000, EST.mortgageBalance)}
+${field('mb', 'All home loan balances', 'mortgageBalance', 0, 1500000, 5000, EST.mortgageBalance)}
+</div>
 <div class="hx-field hx-field--cltv">
-<label for="hx-cltv">Illustrative combined loan-to-value <output for="hx-cltv" data-out="cltv">${EST.cltvPct}%</output></label>
+<label for="hx-cltv">Hypothetical combined loan-to-value <output for="hx-cltv" data-out="cltv">${EST.cltvPct}%</output></label>
 <input class="hx-range" id="hx-cltv" type="range" min="60" max="90" step="5" value="${EST.cltvPct}" data-k="cltvPct" aria-describedby="hx-cltv-note">
-<span class="hx-field__hint" id="hx-cltv-note">Lenders set their own limits; many use a lower figure.</span>
+<span class="hx-field__hint" id="hx-cltv-note">Hypothetical 60&ndash;90% range, not an offer. Each lender, including our affiliate, sets its own limit, often lower.</span>
 </div>
 </form>
 <div class="hx-est__result" aria-live="polite" aria-atomic="true">
@@ -78,7 +80,6 @@ ${field('mb', 'Mortgage and other home loan balances', 'mortgageBalance', 0, 150
 </ul>
 <p class="hx-est__note">Illustrative estimate only, not an approval or a loan offer. Lenders also review credit, income and the property, so the amount available to you could be lower or zero.</p>
 <div class="hx-est__actions">
-<a class="hx-est__full" href="/calculators/heloc/">Full HELOC calculator ${arrow}</a>
 ${partnerLink(C, 'heloc', 'estimator', 'Explore HELOC options', 'hx-est__partner')}
 </div>
 ${affil(C, 'heloc')}
@@ -92,7 +93,7 @@ function hero(C) {
 <div class="hx-hero__text">
 <h1 id="hx-h1" class="hx-eyebrow">Compare financial products. Make smarter money decisions.</h1>
 <p class="hx-display"><span class="hx-line"><span>Make your next</span></span> <span class="hx-line"><span>money move</span></span> <span class="hx-line"><span><em>count.</em></span></span></p>
-<p class="hx-lede">Explore smarter ways to borrow, invest and grow. Discover financing options, compare financial products and make more informed decisions.</p>
+<p class="hx-lede">Explore smarter ways to borrow, invest and grow.<span class="hx-lede__more"> Discover financing options, compare financial products and make more informed decisions.</span></p>
 <p class="hx-actions"><a class="hx-btn" href="#discover">Explore your options ${arrow}</a><a class="hx-textlink" href="/calculators/heloc/">Calculate your home equity ${arrow}</a></p>
 <nav class="hx-quick" aria-label="Browse by category">${CATS.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}</nav>
 </div>
@@ -146,9 +147,9 @@ function bento(C) {
 <div class="hx-bento">
 ${story('hx-story--lead', pick(C, 'heloc'), '/heloc/', 'Home equity', 'HELOC Guide for 2027', 'How a home equity line of credit works, how lenders size the line, what it really costs and when a HELOC is the wrong tool.', '(max-width: 900px) 100vw, 860px')}
 <a class="hx-toolcard" href="/calculators/"><span class="hx-kicker">Financial calculators</span><strong>Run the numbers before you apply.</strong><span>Estimate a home equity line, or check whether a rental&rsquo;s rent covers its payment.</span><span class="hx-toolcard__rows"><span>HELOC calculator</span><span>DSCR calculator</span></span><span class="hx-textlink">Open the calculators ${arrow}</span></a>
-${story('', pick(C, 'tile-business', 'business-loans'), '/business-loans/', 'Business financing', 'Compare business loans', 'Term loans, lines of credit, equipment and working capital, and what lenders look for.', '(max-width: 900px) 100vw, 420px')}
-${story('', pick(C, 'tile-realestate', 'real-estate-financing'), '/real-estate-financing/', 'Real estate investing', 'Real estate investor financing', 'DSCR, fix-and-flip, bridge and construction loans compared.', '(max-width: 900px) 100vw, 420px')}
-${story('', pick(C, 'cc-cash-back'), '/credit-cards/', 'Credit cards', 'Compare credit cards', 'Cash back, travel, balance transfer and business cards, plus picks by profession.', '(max-width: 900px) 100vw, 420px')}
+${story('', pick(C, 'tile-business', 'business-loans'), '/business-loans/', 'Business financing', 'Compare business loans', 'Term loans, lines of credit, equipment and working capital, and what lenders look for.', '(max-width: 760px) 104px, (max-width: 900px) 100vw, 420px')}
+${story('', pick(C, 'tile-realestate', 'real-estate-financing'), '/real-estate-financing/', 'Real estate investing', 'Real estate investor financing', 'DSCR, fix-and-flip, bridge and construction loans compared.', '(max-width: 760px) 104px, (max-width: 900px) 100vw, 420px')}
+${story('', pick(C, 'cc-cash-back'), '/credit-cards/', 'Credit cards', 'Compare credit cards', 'Cash back, travel, balance transfer and business cards, plus picks by profession.', '(max-width: 760px) 104px, (max-width: 900px) 100vw, 420px')}
 </div>
 </section>`;
 }
@@ -207,21 +208,23 @@ function tools() {
 
 function resources(C) {
     const list = items => `<ul class="hx-links">${items.map(([h, t]) => `<li><a href="${h}">${t} ${arrow}</a></li>`).join('')}</ul>`;
-    return `<section class="hx-sec hx-wrap hx-res" aria-labelledby="hx-res-h">
+    // Each topic group is a <details> element: open in the HTML (no-JS and desktop show everything),
+    // collapsed on small screens by the inline script below so mobile visitors scan topic names first.
+    const acc = (title, body) => `<details class="hx-acc" open><summary><h3>${title}</h3></summary>${body}</details>`;
+    return `<section class="hx-sec hx-wrap hx-res" id="resources" aria-labelledby="hx-res-h">
 <div class="hx-sechead"><p class="hx-kicker">Explore by topic</p><h2 id="hx-res-h">Guides for the decisions that matter.</h2></div>
 <div class="hx-res__equity">
 <a class="hx-res__feature" href="/heloc/heloc-vs-cash-out-refinance/">${C.picture(pick(C, 'heloc-heloc-vs-cash-out-refinance'), { sizes: '(max-width: 900px) 100vw, 640px', noCaption: true })}<span class="hx-kicker">Home equity &amp; HELOCs</span><strong>HELOC vs. cash-out refinance: which costs less? ${arrow}</strong></a>
-<div><h3>Home equity &amp; HELOCs</h3>${list([['/heloc/', 'HELOC Guide for 2027'], ['/heloc/requirements/', 'HELOC qualification requirements'], ['/calculators/heloc/', 'HELOC calculator']])}</div>
+<div>${acc('Home equity &amp; HELOCs', list([['/heloc/', 'HELOC Guide for 2027'], ['/heloc/requirements/', 'HELOC qualification requirements'], ['/calculators/heloc/', 'HELOC calculator']]))}</div>
 </div>
-<div class="hx-res__biz">
-<div><h3>Small business &amp; SBA financing</h3>${list([['/business-loans/', 'Compare business loans'], ['/sba-loans/', 'SBA loans'], ['/sba-loans/requirements/', 'SBA loan requirements'], ['/line-of-credit/', 'Business lines of credit'], ['/working-capital/', 'Working capital'], ['/equipment-financing/', 'Equipment financing']])}</div>
-<div class="hx-res__ind"><p class="hx-res__label">SBA guides by industry, built on public SBA loan-level data</p><ul class="hx-chips hx-chips--links">${SBA_INDUSTRIES.map(([s, t]) => `<li><a href="/sba-loans/${s}/">${t}</a></li>`).join('')}<li><a href="/sba-loans/">All industries ${arrow}</a></li></ul></div>
-</div>
+<div class="hx-res__biz">${acc('Small business &amp; SBA financing', `<div class="hx-res__bizgrid"><div>${list([['/business-loans/', 'Compare business loans'], ['/sba-loans/', 'SBA loans'], ['/sba-loans/requirements/', 'SBA loan requirements'], ['/line-of-credit/', 'Business lines of credit'], ['/working-capital/', 'Working capital'], ['/equipment-financing/', 'Equipment financing']])}</div>
+<div class="hx-res__ind"><p class="hx-res__label">SBA guides by industry, built on public SBA loan-level data</p><ul class="hx-chips hx-chips--links">${SBA_INDUSTRIES.map(([s, t]) => `<li><a href="/sba-loans/${s}/">${t}</a></li>`).join('')}<li><a href="/sba-loans/">All industries ${arrow}</a></li></ul></div></div>`)}</div>
 <div class="hx-res__pair">
-<div class="hx-res__re"><h3>Real estate investing</h3><p>DSCR, fix-and-flip, bridge and construction loans, and how investor lenders size a deal.</p>${list([['/real-estate-financing/', 'Real estate investor financing'], ['/calculators/dscr/', 'DSCR calculator']])}</div>
-<div class="hx-res__cards" id="credit-cards"><h3>Credit card comparisons</h3><div class="hx-cardtypes">${CARD_TYPES.map(([h, t, d]) => `<a href="${h}"><strong>${t}</strong><span>${d}</span></a>`).join('')}</div><a class="hx-textlink" href="/credit-cards/">All credit cards ${arrow}</a></div>
+<div class="hx-res__re">${acc('Real estate investing', `<p>DSCR, fix-and-flip, bridge and construction loans, and how investor lenders size a deal.</p>${list([['/real-estate-financing/', 'Real estate investor financing'], ['/calculators/dscr/', 'DSCR calculator']])}`)}</div>
+<div class="hx-res__cards" id="credit-cards">${acc('Credit card comparisons', `<div class="hx-cardtypes">${CARD_TYPES.map(([h, t, d]) => `<a href="${h}"><strong>${t}</strong><span>${d}</span></a>`).join('')}</div><a class="hx-textlink" href="/credit-cards/">All credit cards ${arrow}</a>`)}</div>
 </div>
-<div class="hx-res__edu"><h3>Financial education</h3><p>More topics: ${MORE.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}</p></div>
+<div class="hx-res__edu">${acc('Financial education', `<p>More topics: ${MORE.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')}</p>`)}</div>
+<script>if(matchMedia('(max-width: 760px)').matches)[].forEach.call(document.querySelectorAll('#resources .hx-acc'),function(d){d.open=false})</script>
 </section>`;
 }
 
