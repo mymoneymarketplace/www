@@ -665,7 +665,7 @@ ${JSON.stringify(schema, null, 4)}
             </div>
             <div class="footer-col">
                 <h4>About</h4>
-                <p>My Money Marketplace helps consumers and small business owners compare financial products and get matched with lenders. We have affiliated business relationships with National HELOC, Lendmate Capital and FundRock Capital; links to these companies are provided as resources for visitors exploring financing options. We do not receive referral fees, affiliate commissions or other compensation from the financial companies featured on our platform (<a href="/disclosures/">disclosures</a>). We do not provide financial, legal, or tax advice.</p>
+                <p>My Money Marketplace helps consumers and small business owners compare financial products. We have affiliated business relationships with National HELOC, Lendmate Capital and FundRock Capital; links to these companies are provided as resources for visitors exploring financing options. We do not receive referral fees, affiliate commissions or other compensation from the financial companies featured on our platform (<a href="/disclosures/">disclosures</a>). We do not provide financial, legal, or tax advice.</p>
             </div>
         </div>
     </div>

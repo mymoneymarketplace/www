@@ -559,7 +559,7 @@ ${renderEligibility(p.eligibility)}
             </div>
             <div class="footer-col">
                 <h4>About</h4>
-                <p>My Money Marketplace helps consumers and small business owners compare financial products and get matched with lenders. We have affiliated business relationships with National HELOC, Lendmate Capital and FundRock Capital; links to these companies are provided as resources for visitors exploring financing options. We do not receive referral fees, affiliate commissions or other compensation from the financial companies featured on our platform (<a href="/disclosures/">disclosures</a>). We do not provide financial, legal, or tax advice.</p>
+                <p>My Money Marketplace helps consumers and small business owners compare financial products. We have affiliated business relationships with National HELOC, Lendmate Capital and FundRock Capital; links to these companies are provided as resources for visitors exploring financing options. We do not receive referral fees, affiliate commissions or other compensation from the financial companies featured on our platform (<a href="/disclosures/">disclosures</a>). We do not provide financial, legal, or tax advice.</p>
             </div>
         </div>
     </div>
@@ -661,7 +661,7 @@ const SCENARIOS = [
     {
         slug: 'sba-loans/startups',
         title: 'SBA Loans for Startups 2026 | My Money Marketplace',
-        metaDesc: 'Compare SBA loan options for startups and new businesses. See if you qualify for SBA Microloans, 7(a) Small Loans, or Community Advantage. Take our 2-minute quiz to get matched.',
+        metaDesc: 'Compare SBA loan options for startups and new businesses. See if you qualify for SBA Microloans, 7(a) Small Loans, or Community Advantage. Take our 2-minute quiz to see which options may fit.',
         articleHeadline: 'SBA Loans for Startups: The 2026 Guide',
         datePublished: '2026-04-21',
         breadcrumb: [
@@ -673,9 +673,9 @@ const SCENARIOS = [
         heroSub: 'SBA loans for new businesses under two years old, including programs designed specifically for startups and pre-revenue founders. See which one fits your situation in 60 seconds.',
         heroValueProp: 'Answer 6 questions. Get a real eligibility read in 60 seconds.',
         financialService: {
-            name: 'SBA Startup Loan Matching',
-            serviceType: 'SBA loan guidance and lender matching for early-stage businesses',
-            description: 'My Money Marketplace helps startup founders compare SBA Microloan, 7(a) Small Loan, and Community Advantage options and get matched with preferred lenders experienced in startup underwriting.'
+            name: 'SBA Startup Loan Education',
+            serviceType: 'SBA loan education and lender comparison for early-stage businesses',
+            description: 'My Money Marketplace helps startup founders compare SBA Microloan, 7(a) Small Loan, and Community Advantage options and identify preferred lenders experienced in startup underwriting.'
         },
 
         quiz: {
@@ -785,13 +785,13 @@ const SCENARIOS = [
                     badge: 'SBA-possible, alternative-preferred',
                     headline: 'SBA is possible — alternatives may fund faster',
                     body: "Your profile could qualify for SBA, but one or more factors (time in business, credit, or collateral) mean approval isn't guaranteed and may take time. Alternative lenders often fund similar amounts in 24-72 hours with more flexible underwriting.",
-                    ctaLabel: 'See what Lendmate can match you with',
+                    ctaLabel: 'Explore funding options with Lendmate',
                     utmContent: 'profile-b-possible'
                 },
                 C: {
                     badge: 'Alternative-first',
                     headline: "SBA likely isn't the right fit yet",
-                    body: 'Your current profile faces long odds on conventional SBA approval. Most borrowers in this position build the business and credit for 6-12 months with alternative financing, then revisit SBA once the profile strengthens. Lendmate can match you with funding that works today.',
+                    body: 'Your current profile faces long odds on conventional SBA approval. Most borrowers in this position build the business and credit for 6-12 months with alternative financing, then revisit SBA once the profile strengthens. Lendmate Capital, an affiliated company, offers financing options you can explore today.',
                     ctaLabel: 'See what funding you can access now',
                     utmContent: 'profile-c-alternative'
                 },
@@ -799,7 +799,7 @@ const SCENARIOS = [
                     badge: 'Microloan / CDC candidate',
                     headline: 'SBA Microloan or Community Advantage is your path',
                     body: 'Your situation (small amount, early stage, or franchise) fits programs designed specifically for startups — SBA Microloan (up to $50K via non-profit intermediaries) or Community Advantage (up to $350K in underserved markets). These have different criteria and faster timelines than conventional SBA.',
-                    ctaLabel: 'Get matched with the right lender',
+                    ctaLabel: 'Explore funding options with Lendmate',
                     utmContent: 'profile-d-microloan'
                 }
             }
@@ -962,9 +962,9 @@ const SCENARIOS = [
         heroSub: 'SBA loan paths for personal credit in the 540 to 679 range, with honest framing on what approval actually looks like at each tier. See which program fits your profile in 60 seconds.',
         heroValueProp: 'Answer 6 questions. Get a credit-realistic read in under a minute.',
         financialService: {
-            name: 'SBA Loan Matching for Lower-Credit Borrowers',
-            serviceType: 'SBA loan guidance and lender matching for borrowers with credit 540-679',
-            description: 'My Money Marketplace helps borrowers with credit in the 540-679 range compare SBA Microloan, Community Advantage, and conventional 7(a) options and get matched with preferred lenders experienced in lower-credit underwriting.'
+            name: 'SBA Loan Education for Lower-Credit Borrowers',
+            serviceType: 'SBA loan education and lender comparison for borrowers with credit 540-679',
+            description: 'My Money Marketplace helps borrowers with credit in the 540-679 range compare SBA Microloan, Community Advantage, and conventional 7(a) options and identify preferred lenders experienced in lower-credit underwriting.'
         },
 
         quiz: {
@@ -1088,13 +1088,13 @@ const SCENARIOS = [
                     badge: 'Borderline SBA candidate',
                     headline: "You're in the zone where SBA is possible",
                     body: 'Your credit and business fundamentals put you in borderline SBA territory — possible, but not guaranteed, and usually slow. Alternative lenders often fund similar amounts in 24 to 72 hours with credit criteria more flexible than SBA. Compare both tracks before committing time to a full SBA application.',
-                    ctaLabel: 'See what Lendmate can match you with',
+                    ctaLabel: 'Explore funding options with Lendmate',
                     utmContent: 'profile-b-possible'
                 },
                 C: {
                     badge: 'Alternative-first path',
                     headline: 'Build the foundation first, then come back to SBA',
-                    body: "Conventional SBA lenders rarely approve credit in the sub-640 range without substantial compensating factors, and even the SBA Microloan program typically expects you to be above 575 with stable income. That's not a permanent no — it's a sequencing decision. Most borrowers in your position use alternative financing for 6 to 12 months to build revenue and payment history, then return to SBA when the profile clears the bar. Lendmate can match you with lenders that work with your current credit today.",
+                    body: "Conventional SBA lenders rarely approve credit in the sub-640 range without substantial compensating factors, and even the SBA Microloan program typically expects you to be above 575 with stable income. That's not a permanent no — it's a sequencing decision. Most borrowers in your position use alternative financing for 6 to 12 months to build revenue and payment history, then return to SBA when the profile clears the bar. Lendmate Capital, an affiliated company, offers financing options you can explore with your current credit.",
                     ctaLabel: 'See what funding you can access now',
                     utmContent: 'profile-c-alternative'
                 },
@@ -1102,7 +1102,7 @@ const SCENARIOS = [
                     badge: 'Microloan / CDC candidate',
                     headline: 'SBA Microloan is the right starting point',
                     body: "Your profile fits the SBA Microloan program (up to $50,000 via non-profit intermediaries) and potentially Community Advantage (up to $350,000 in underserved markets). These programs were built with lower credit thresholds and shorter operating history requirements than conventional SBA 7(a) — and intermediary lenders often pair the loan with free business development support that conventional lenders don't offer.",
-                    ctaLabel: 'Get matched with the right lender',
+                    ctaLabel: 'Explore funding options with Lendmate',
                     utmContent: 'profile-d-microloan'
                 }
             }
@@ -1264,7 +1264,7 @@ const SCENARIOS = [
         closingCta: {
             heading: 'Ready to see what you actually qualify for?',
             bodyHtml: 'Lendmate Capital matches you to lenders that work with your current credit — not a wishlist version of it. Two minutes, no hard pull until you pick an offer. See the broader <a href="/sba-loans">SBA loans hub</a> or compare <a href="/business-loans">alternative business loans</a> if SBA is not the right fit today.',
-            buttonLabel: 'See what Lendmate can match you with',
+            buttonLabel: 'Explore funding options with Lendmate',
             utmCampaign: 'sba-bad-credit-closing-cta'
         }
     },
@@ -1300,9 +1300,9 @@ const SCENARIOS = [
         heroSub: 'SBA collateral rules change by loan size. Under $50K, SBA policy doesn\u2019t require collateral at all. Above $500K, it does. The zone in between is where most borrowers actually sit \u2014 and where the answer depends on which lender reviews your file.',
         heroValueProp: 'Answer 6 questions. See which SBA tier your loan size falls into.',
         financialService: {
-            name: 'SBA Loan Matching for Asset-Light Businesses',
-            serviceType: 'SBA loan guidance and lender matching for borrowers without real estate or equipment collateral',
-            description: 'My Money Marketplace helps asset-light founders compare SBA Microloan, 7(a) Small Loan, and lender-flexible SBA pathways that do not require real estate or equipment collateral, and get matched with preferred lenders comfortable underwriting collateral-light applications.'
+            name: 'SBA Loan Education for Asset-Light Businesses',
+            serviceType: 'SBA loan education and lender comparison for borrowers without real estate or equipment collateral',
+            description: 'My Money Marketplace helps asset-light founders compare SBA Microloan, 7(a) Small Loan, and lender-flexible SBA pathways that do not require real estate or equipment collateral, and identify preferred lenders comfortable underwriting collateral-light applications.'
         },
 
         quiz: {
@@ -1433,8 +1433,8 @@ const SCENARIOS = [
                 B: {
                     badge: 'SBA-possible',
                     headline: 'SBA is possible; the right program depends on loan size',
-                    body: "Your profile works for SBA, and the missing collateral isn't disqualifying on its own. The key question is loan size: under $50K is clearly SBA's no-collateral zone; $50K-$500K puts you in the lender-discretion tier where 'to the extent available' applies; above $500K moves into SBA's collateral-required range. A lender match helps identify SBA-preferred lenders comfortable with collateral-light files at your loan size.",
-                    ctaLabel: 'See what Lendmate can match you with',
+                    body: "Your profile works for SBA, and the missing collateral isn't disqualifying on its own. The key question is loan size: under $50K is clearly SBA's no-collateral zone; $50K-$500K puts you in the lender-discretion tier where 'to the extent available' applies; above $500K moves into SBA's collateral-required range. Comparing lenders helps identify SBA-preferred lenders comfortable with collateral-light files at your loan size.",
+                    ctaLabel: 'Explore funding options with Lendmate',
                     utmContent: 'profile-b-possible'
                 },
                 C: {
@@ -1448,7 +1448,7 @@ const SCENARIOS = [
                     badge: 'No-collateral SBA zone',
                     headline: "You're in SBA's no-collateral territory",
                     body: "SBA explicitly does not require collateral for 7(a) loans at $50,000 or less, and the Microloan program (up to $50,000 via non-profit intermediaries) is designed without collateral requirements. At your loan size, you're squarely in the no-collateral zone. Personal guarantee is still required from all 20%+ owners, and a UCC blanket lien on business assets may still be filed, but no specific asset pledge is needed.",
-                    ctaLabel: 'Get matched with the right lender',
+                    ctaLabel: 'Explore funding options with Lendmate',
                     utmContent: 'profile-d-microloan'
                 }
             }
@@ -1611,7 +1611,7 @@ const SCENARIOS = [
         closingCta: {
             heading: 'Know your tier. See your SBA options.',
             bodyHtml: 'Under $50K is SBA\u2019s explicit no-collateral zone. $50K-$500K is lender discretion, and the right lender match matters more than any other variable. Lendmate Capital matches collateral-light files to SBA-preferred lenders that work at your loan size. See the broader <a href="/sba-loans">SBA loans hub</a> or compare <a href="/business-loans">alternative business loans</a> if SBA is not the right fit today.',
-            buttonLabel: 'See what Lendmate can match you with',
+            buttonLabel: 'Explore funding options with Lendmate',
             utmCampaign: 'sba-no-collateral-closing-cta'
         }
     },
@@ -1647,9 +1647,9 @@ const SCENARIOS = [
         heroSub: "Franchise is the smoothest SBA path available. Around 10% of all SBA loans go to franchises, and listed brands in the SBA Franchise Directory move through underwriting in days rather than weeks. If you've selected your franchise, the question isn't whether SBA works \u2014 it's which program and which lender.",
         heroValueProp: 'Answer 6 questions. See which SBA program fits your franchise and fee tier.',
         financialService: {
-            name: 'SBA Franchise Loan Matching',
-            serviceType: 'SBA loan guidance and lender matching for franchise acquisitions',
-            description: 'My Money Marketplace helps franchise candidates compare SBA 7(a), Community Advantage, and Microloan options and get matched with franchise-experienced SBA lenders who understand Directory status, royalty structures, multi-unit development rights, and franchisor working-capital requirements.'
+            name: 'SBA Franchise Loan Education',
+            serviceType: 'SBA loan education and lender comparison for franchise acquisitions',
+            description: 'My Money Marketplace helps franchise candidates compare SBA 7(a), Community Advantage, and Microloan options and identify franchise-experienced SBA lenders who understand Directory status, royalty structures, multi-unit development rights, and franchisor working-capital requirements.'
         },
 
         quiz: {
@@ -1767,14 +1767,14 @@ const SCENARIOS = [
                     badge: "SBA's preferred lane",
                     headline: "Your franchise is in SBA's preferred lane",
                     body: "A Directory-listed franchise combined with your credit, liquid capital, and fee tier puts you in the smoothest SBA path available. Franchise-experienced 7(a) lenders review these files in days because the brand-level underwriting is already complete \u2014 they focus entirely on you. Expect 45-75 days from application to funding for fees in the $50K-$500K range.",
-                    ctaLabel: 'Get matched with franchise-experienced SBA lenders',
+                    ctaLabel: 'Explore funding options with Lendmate',
                     utmContent: 'profile-a-strong'
                 },
                 B: {
                     badge: 'Franchise-ready with lender-match focus',
                     headline: 'SBA is within reach; the right franchise lender matters',
                     body: "Your profile qualifies for SBA franchise financing, but lender experience with franchises makes the difference. Franchise-experienced 7(a) lenders understand the nuances generalist banks often miss: royalty-adjusted DSCR, franchisor approval requirements, multi-unit development rights, working-capital layering. If your franchise isn't yet in the SBA Directory, that's not disqualifying \u2014 but it adds lender review time and narrows the lender pool.",
-                    ctaLabel: 'Get matched with franchise-experienced SBA lenders',
+                    ctaLabel: 'Explore funding options with Lendmate',
                     utmContent: 'profile-b-possible'
                 },
                 C: {
@@ -1788,7 +1788,7 @@ const SCENARIOS = [
                     badge: 'Microloan fit for sub-$50K fee',
                     headline: 'A sub-$50K franchise fee fits SBA Microloan',
                     body: "Franchise fees under $50K fit SBA Microloan territory (up to $50K via non-profit intermediaries) without collateral requirements. Microloans are uncommon for franchises because most franchisors price above this tier, but when the fee genuinely fits, Microloan is the simplest SBA path. Plan for working capital on top: first-year franchise operations typically need an additional $50K-$150K beyond the initial fee.",
-                    ctaLabel: 'Get matched with the right lender',
+                    ctaLabel: 'Explore funding options with Lendmate',
                     utmContent: 'profile-d-microloan'
                 }
             }
@@ -1929,7 +1929,7 @@ const SCENARIOS = [
             heading: 'The franchise SBA process, step by step',
             intro: "Most franchise SBA closings take 45-75 days when the brand is listed. Unlisted brands add 3-6 weeks for lender-level brand review.",
             steps: [
-                { title: 'Verify Directory listing first', text: 'Check sba.gov/franchise-directory before anything else. A listed brand opens the wide lender pool; an unlisted brand requires narrower lender matching.' },
+                { title: 'Verify Directory listing first', text: 'Check sba.gov/franchise-directory before anything else. A listed brand opens the wide lender pool; an unlisted brand requires narrower lender selection.' },
                 { title: 'Model the full project cost', text: 'Franchise fee + build-out + equipment + opening inventory + working capital for months 1-12. Lenders want the SBA loan structured to cover the full project, not just the fee.' },
                 { title: 'Document liquid capital', text: 'Franchisors typically require liquid capital minimums separate from SBA requirements. Document cash, brokerage, and home equity. Keep the franchisor and lender aligned on what counts.' },
                 { title: 'Build the application package', text: 'FDD (full document), signed franchise agreement, 3 years of personal tax returns, SBA Form 413, SBA Form 1919, personal resume, detailed franchise-specific 3-year financial projections referencing FDD Item 19.' },
@@ -1952,8 +1952,8 @@ const SCENARIOS = [
 
         closingCta: {
             heading: 'Know your Directory status. Know your program fit.',
-            bodyHtml: "Franchise is the smoothest SBA path, but franchise-experienced lender matching still matters. Lendmate Capital routes franchise files to 7(a) lenders that understand Directory status, royalty-adjusted DSCR, and multi-unit development. See the broader <a href=\"/sba-loans\">SBA loans hub</a> or compare <a href=\"/business-loans\">traditional business loans</a> if SBA isn't the right fit for your deal.",
-            buttonLabel: 'Get matched with franchise-experienced SBA lenders',
+            bodyHtml: "Franchise is the smoothest SBA path, but choosing a franchise-experienced lender still matters. Lendmate Capital routes franchise files to 7(a) lenders that understand Directory status, royalty-adjusted DSCR, and multi-unit development. See the broader <a href=\"/sba-loans\">SBA loans hub</a> or compare <a href=\"/business-loans\">traditional business loans</a> if SBA isn't the right fit for your deal.",
+            buttonLabel: 'Compare franchise-experienced SBA lenders',
             utmCampaign: 'sba-franchise-closing-cta'
         }
     }
