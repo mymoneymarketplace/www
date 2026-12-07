@@ -69,3 +69,6 @@ module.exports = {
         { href: '/heloc/heloc-vs-cash-out-refinance/', title: 'HELOC vs. cash-out refinance', desc: 'Compare the two main ways to tap equity.' },
     ],
 };
+
+// December 2026 HELOC editorial integration
+module.exports.body += "<p>After reviewing eligibility, compare <a href=\"/heloc/rates/\">HELOC rates and costs</a> and the differences between a <a href=\"/heloc/heloc-vs-home-equity-loan/\">HELOC and a home equity loan</a>.</p>";
