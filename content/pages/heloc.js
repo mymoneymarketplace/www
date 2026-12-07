@@ -142,3 +142,8 @@ module.exports = {
         { href: '/real-estate-financing/', title: 'Real estate investor financing', desc: 'DSCR, fix-and-flip, bridge and construction loans.' },
     ],
 };
+
+// December 2026 HELOC editorial integration
+module.exports.category.guides.push(...[{"href":"/heloc/rates/","title":"HELOC rates in 2027","desc":"Compare variable pricing, fees and illustrative monthly payments."},{"href":"/heloc/heloc-vs-home-equity-loan/","title":"HELOC vs. home equity loan","desc":"Compare a revolving line and a lump-sum loan."}]);
+module.exports.related.push(...[{"href":"/heloc/rates/","title":"HELOC rates in 2027","desc":"Compare variable pricing, fees and illustrative monthly payments."},{"href":"/heloc/heloc-vs-home-equity-loan/","title":"HELOC vs. home equity loan","desc":"Compare a revolving line and a lump-sum loan."}]);
+module.exports.body += "<p>Explore our <a href=\"/heloc/rates/\">2027 HELOC rates and costs guide</a> or compare a <a href=\"/heloc/heloc-vs-home-equity-loan/\">HELOC with a home equity loan</a> before you borrow.</p>";

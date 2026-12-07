@@ -74,3 +74,6 @@ module.exports = {
         ]),
     ],
 };
+
+// December 2026 HELOC editorial integration
+module.exports.sections.find(s => s.id === 'home-equity').items.push(...[{"href":"/heloc/rates/","title":"HELOC rates in 2027","desc":"Compare variable pricing, fees and illustrative monthly payments."},{"href":"/heloc/heloc-vs-home-equity-loan/","title":"HELOC vs. home equity loan","desc":"Compare a revolving line and a lump-sum loan."}]);

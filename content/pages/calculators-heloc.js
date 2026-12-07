@@ -93,3 +93,6 @@ module.exports = {
         { href: '/calculators/dscr/', title: 'DSCR calculator', desc: 'For rental property financing.' },
     ],
 };
+
+// December 2026 HELOC editorial integration
+module.exports.body += "<p>For help interpreting these estimates, see <a href=\"/heloc/rates/\">HELOC rates and payment scenarios</a> and <a href=\"/heloc/heloc-vs-home-equity-loan/\">the comparison with fixed home equity loans</a>.</p>";
