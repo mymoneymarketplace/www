@@ -182,7 +182,7 @@ function ctaPanel(brandKey, key, pageSlug, over = {}) {
 <div class="cta-panel__icon">${icon(b.icon, 26)}</div>
 <div><h3>${over.heading || b.heading}</h3><p>${over.text || b.text}</p>
 <a class="btn btn--primary" href="${href}" rel="nofollow sponsored noopener" target="_blank" data-cta="${brandKey}-${pageSlug}-${key}">${over.button || b.button} ${icon('arrow-right', 18)}</a></div>
-<p class="affil">Affiliated company: My Money Marketplace has an affiliated business relationship with ${b.name} This link is provided as a resource for visitors exploring financing options and is not an independent recommendation. <a href="/disclosures/">Disclosures</a>.</p>
+<p class="affil">Affiliated company: My Money Marketplace has an affiliated business relationship with ${b.name}. This link is provided as a resource for visitors exploring financing options and is not an independent recommendation. <a href="/disclosures/">Disclosures</a>.</p>
 </aside>`;
 }
 
