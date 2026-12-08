@@ -95,3 +95,5 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += '<p>To isolate the effect of principal payments even when rates stay unchanged, see our <a href="/heloc/draw-period/">draw-period and repayment-period examples</a>.</p>';

@@ -1,0 +1,61 @@
+name: One-time SEO release build (December 8)
+on:
+  push:
+    branches:
+      - seo/2026-12-08-payment-and-dscr
+permissions:
+  contents: write
+concurrency:
+  group: seo-2026-12-08-payment-and-dscr
+  cancel-in-progress: false
+jobs:
+  build-editorial-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Baseline content findings
+        run: |
+          node scripts/content-audit.js
+          grep -E '^\- \*\*\[(CRITICAL|HIGH)\]' data/content-audit-report.md | sort > /tmp/mmm-before.txt || true
+      - name: Register and verify licensed article photography
+        run: |
+          python3 -m pip install --disable-pip-version-check Pillow
+          python3 scripts/images/imagetool.py add cb251e7e-6a2c-4217-bc06-8afbaa5a1f7a heloc-draw-period --alt 'Person writing notes in a notebook while using a desk calculator beside binders and paperwork' --pages /heloc/draw-period/ --aspect 3:2
+          python3 scripts/images/imagetool.py add cab5df90-832d-46d2-ae31-880fd7b0f963 dscr-rental-loans --alt 'Newly built two-story single-family house with an attached garage and a fresh lawn' --pages /real-estate-financing/dscr-loans/ --aspect 3:2
+      - name: Required build and content checks
+        run: |
+          npm run build
+          npm test
+          node scripts/content-audit.js
+          grep -E '^\- \*\*\[(CRITICAL|HIGH)\]' data/content-audit-report.md | sort > /tmp/mmm-after.txt || true
+          comm -13 /tmp/mmm-before.txt /tmp/mmm-after.txt > /tmp/mmm-new.txt
+          test ! -s /tmp/mmm-new.txt || { cat /tmp/mmm-new.txt; exit 1; }
+          test "$(grep -c '<loc>' sitemap.xml)" = 143
+          git diff --exit-code -- index.html content/pages/home.js assets/home.js assets/mmm.css assets/calc/finance.js
+          python3 - <<'PY'
+          import json, pathlib, re
+          m = json.loads(pathlib.Path('data/images.json').read_text())
+          for route,key in [('/heloc/draw-period/','heloc-draw-period'),('/real-estate-financing/dscr-loans/','dscr-rental-loans')]:
+              p = pathlib.Path(route.strip('/')+'/index.html')
+              s=p.read_text()
+              assert re.search(r'<link[^>]*rel="canonical"[^>]*href="https://mymoneymarketplace.com'+re.escape(route)+'"',s), route
+              assert len(re.findall(r'<h1[ >]',s,re.I))==1
+              assert route in m[key]['pages'] and m[key]['license'].startswith(('CC0','CC BY','PDM'))
+              for f in m[key]['files']: assert pathlib.Path('assets/img',f).stat().st_size>0
+              assert route in pathlib.Path('resources/index.html').read_text()
+              assert s.count('data-cta=')>=1
+          PY
+      - name: Existing interaction checks
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install chromium
+          node scripts/qa/interaction-check.js
+      - name: Commit generated release assets to this branch only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content/pages/ data/images.json IMAGE_LICENSES.csv assets/img/heloc-draw-period-*.webp assets/img/dscr-rental-loans-*.webp sitemap.xml heloc/draw-period/index.html heloc/index.html heloc/rates/index.html heloc/requirements/index.html calculators/heloc/index.html real-estate-financing/dscr-loans/index.html real-estate-financing/index.html calculators/dscr/index.html calculators/index.html resources/index.html
+          git diff --cached --check
+          git commit -m 'Build and validate December 8 editorial release'
+          git push origin HEAD:seo/2026-12-08-payment-and-dscr

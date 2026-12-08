@@ -96,3 +96,5 @@ module.exports = {
 
 // December 2026 HELOC editorial integration
 module.exports.body += "<p>For help interpreting these estimates, see <a href=\"/heloc/rates/\">HELOC rates and payment scenarios</a> and <a href=\"/heloc/heloc-vs-home-equity-loan/\">the comparison with fixed home equity loans</a>.</p>";
+
+module.exports.body += '<p>Compare estimated interest-only and amortizing payments in our <a href="/heloc/draw-period/">draw and repayment planning guide</a>.</p>';

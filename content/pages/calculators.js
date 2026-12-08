@@ -15,3 +15,5 @@ module.exports = {
     ] }, { id: 'how', title: 'How to use these calculators', html: `<div class="prose"><p>Each calculator uses the same core formula lenders use, with inputs you control. Results depend on your assumptions, especially the interest rate, which is why each tool lets you change it. Lenders base real decisions on an appraisal, verified income or rent, credit and their own guidelines.</p>
 <p>Want the context behind the numbers? Read the <a href="/heloc/">HELOC guide</a> or the <a href="/real-estate-financing/">real estate investor financing guide</a>.</p></div>`, items: [] }],
 };
+
+module.exports.sections.find(s=>s.id==='how').html += '<p>Rental investors can also use the <a href="/real-estate-financing/dscr-loans/">DSCR rental property loan guide</a> to interpret the estimate.</p>';

@@ -88,3 +88,5 @@ module.exports = {
         { href: '/calculators/', title: 'All calculators', desc: 'Borrowing and qualification tools.' },
     ],
 };
+
+module.exports.body += '<p>For help distinguishing the ratio from actual profitability, see our <a href="/real-estate-financing/dscr-loans/">DSCR loan and rental cash-flow guide</a>.</p>';
