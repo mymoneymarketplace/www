@@ -147,3 +147,8 @@ module.exports = {
 module.exports.category.guides.push(...[{"href":"/heloc/rates/","title":"HELOC rates in 2027","desc":"Compare variable pricing, fees and illustrative monthly payments."},{"href":"/heloc/heloc-vs-home-equity-loan/","title":"HELOC vs. home equity loan","desc":"Compare a revolving line and a lump-sum loan."}]);
 module.exports.related.push(...[{"href":"/heloc/rates/","title":"HELOC rates in 2027","desc":"Compare variable pricing, fees and illustrative monthly payments."},{"href":"/heloc/heloc-vs-home-equity-loan/","title":"HELOC vs. home equity loan","desc":"Compare a revolving line and a lump-sum loan."}]);
 module.exports.body += "<p>Explore our <a href=\"/heloc/rates/\">2027 HELOC rates and costs guide</a> or compare a <a href=\"/heloc/heloc-vs-home-equity-loan/\">HELOC with a home equity loan</a> before you borrow.</p>";
+
+// December 8 editorial integration
+module.exports.category.guides.push({"href":"/heloc/draw-period/","title":"HELOC draw and repayment periods","desc":"Plan for payment changes before the line stops accepting new draws."});
+module.exports.related.push({"href":"/heloc/draw-period/","title":"HELOC draw and repayment periods","desc":"Plan for payment changes before the line stops accepting new draws."});
+module.exports.body += '<p>For a worked example of payment changes, read our <a href="/heloc/draw-period/">HELOC draw and repayment periods guide</a>.</p>';

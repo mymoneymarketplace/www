@@ -1921,6 +1921,32 @@
   "modifications": "cropped to 3:2, resized, converted to WebP",
   "retrieved": "2026-12-04"
  },
+ "dscr-rental-loans": {
+  "files": [
+   "dscr-rental-loans-480.webp",
+   "dscr-rental-loans-960.webp",
+   "dscr-rental-loans-987.webp"
+  ],
+  "width": 987,
+  "height": 658,
+  "alt": "Newly built two-story single-family house with an attached garage and a fresh lawn",
+  "pages": [
+   "/real-estate-financing/dscr-loans/"
+  ],
+  "source": "openverse",
+  "source_id": "cab5df90-832d-46d2-ae31-880fd7b0f963",
+  "title": "Real estate & house image",
+  "creator": "",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://www.rawpixel.com/image/6020841/photo-image-public-domain-plant-blue",
+  "provider": "rawpixel",
+  "attribution": "\"Real estate & house image\" is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-08"
+ },
  "equipment-financing": {
   "files": [
    "equipment-financing-480.webp",
@@ -1974,6 +2000,31 @@
   "modifications": "cropped, resized, converted to WebP",
   "provenance": "AI-generated image created in ChatGPT and supplied by the site owner on 2026-12-04 via share link https://chatgpt.com/s/i_6b13095d4e0c8191a8d835e5ff3386cb for use on this site",
   "retrieved": "2026-12-04"
+ },
+ "heloc-draw-period": {
+  "files": [
+   "heloc-draw-period-480.webp",
+   "heloc-draw-period-960.webp"
+  ],
+  "width": 960,
+  "height": 640,
+  "alt": "Person writing notes in a notebook while using a desk calculator beside binders and paperwork",
+  "pages": [
+   "/heloc/draw-period/"
+  ],
+  "source": "openverse",
+  "source_id": "cb251e7e-6a2c-4217-bc06-8afbaa5a1f7a",
+  "title": "Calculator Calendar",
+  "creator": "Tevarak",
+  "creator_url": "https://stocksnap.io/account",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "landing_url": "https://stocksnap.io/photo/calculator-calendar-RFVHCUGML3",
+  "provider": "stocksnap",
+  "attribution": "\"Calculator Calendar\" by Tevarak is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+  "attribution_required": false,
+  "modifications": "cropped to 3:2, resized, converted to WebP",
+  "retrieved": "2026-12-08"
  },
  "heloc-heloc-vs-cash-out-refinance": {
   "files": [
