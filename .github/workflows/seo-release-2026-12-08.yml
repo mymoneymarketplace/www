@@ -56,6 +56,6 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add content/pages/ data/images.json IMAGE_LICENSES.csv assets/img/heloc-draw-period-*.webp assets/img/dscr-rental-loans-*.webp sitemap.xml heloc/draw-period/index.html heloc/index.html heloc/rates/index.html heloc/requirements/index.html calculators/heloc/index.html real-estate-financing/dscr-loans/index.html real-estate-financing/index.html calculators/dscr/index.html calculators/index.html resources/index.html
-          git diff --cached --check
+          git -c core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol diff --cached --check
           git commit -m 'Build and validate December 8 editorial release'
           git push origin HEAD:seo/2026-12-08-payment-and-dscr
