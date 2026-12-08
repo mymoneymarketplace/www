@@ -56,15 +56,9 @@ module.exports = {
       "accessed": "2026-12-08"
     },
     {
-      "title": "Loan programs (affiliated provider)",
-      "publisher": "FundRock Capital",
-      "url": "https://fundrockcapital.com/programs",
-      "accessed": "2026-12-08"
-    },
-    {
-      "title": "How to calculate DSCR for a rental property (affiliated provider)",
-      "publisher": "FundRock Capital",
-      "url": "https://fundrockcapital.com/resources/dscr/how-to-calculate-dscr",
+      "title": "Comptroller’s Handbook: Commercial Real Estate Lending, p. 43",
+      "publisher": "Office of the Comptroller of the Currency",
+      "url": "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf#page=47",
       "accessed": "2026-12-08"
     }
   ],
