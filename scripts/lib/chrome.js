@@ -102,7 +102,7 @@ function footer() {
 ${col('Credit Cards', [['All credit cards', '/credit-cards/'], ['Cash back', '/credit-cards/cash-back/'], ['Travel rewards', '/credit-cards/travel-rewards/'], ['0% APR', '/credit-cards/0-apr/'], ['Business cards', '/credit-cards/business/']])}
 ${col('Business', [['Business loans', '/business-loans/'], ['SBA loans', '/sba-loans/'], ['Equipment financing', '/equipment-financing/'], ['Line of credit', '/line-of-credit/'], ['Working capital', '/working-capital/']])}
 ${col('Home &amp; Real Estate', [['HELOC guide', '/heloc/'], ['HELOC requirements', '/heloc/requirements/'], ['HELOC calculator', '/calculators/heloc/'], ['Investor financing', '/real-estate-financing/'], ['DSCR calculator', '/calculators/dscr/']])}
-${col('Company', [['All resources', '/resources/'], ['Personal loans', '/personal-loans/'], ['Savings', '/savings/'], ['Contact', '/contact/'], ['Disclosures', '/disclosures/'], ['Privacy', '/privacy/'], ['Terms', '/terms/']])}
+${col('Company', [['All resources', '/resources/'], ['Personal loans', '/personal-loans/'], ['Savings', '/savings/'], ['About us', '/about/'], ['Editorial standards', '/editorial-standards/'], ['Contact', '/contact/'], ['Disclosures', '/disclosures/'], ['Privacy', '/privacy/'], ['Terms', '/terms/']])}
 </div>
 <div class="mmm-footer__legal"><div><p>${DISCLOSURE} <a href="/disclosures/">Read our disclosures</a>.</p><p>&copy; 2026 My Money Marketplace. All rights reserved.</p></div></div>
 </footer><!--/mmm:footer-->`;
