@@ -62,6 +62,7 @@ module.exports = {
         ]),
         section('calculators', 'Financial Calculators', 'Run the numbers before you talk to a lender.', [
             ['/calculators/heloc/', 'HELOC Calculator', 'Maximum line and draw-period payment.'],
+            ['/calculators/home-equity-loan/', 'Home Equity Loan Payment Calculator', 'Fixed monthly payments, total interest and upfront costs.'],
             ['/calculators/dscr/', 'DSCR Calculator', 'Debt service coverage for rental loans.'],
             ['/calculators/', 'All Calculators', 'Every calculator in one place.'],
         ]),
