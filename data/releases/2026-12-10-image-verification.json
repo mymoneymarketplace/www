@@ -1,0 +1,47 @@
+[
+  {
+    "file": "heloc-draw-period-480.webp",
+    "http_status": 200,
+    "bytes": 13216
+  },
+  {
+    "file": "heloc-draw-period-960.webp",
+    "http_status": 200,
+    "bytes": 30466
+  },
+  {
+    "file": "real-estate-financing-1024.webp",
+    "http_status": 200,
+    "bytes": 183696
+  },
+  {
+    "file": "real-estate-financing-480.webp",
+    "http_status": 200,
+    "bytes": 47046
+  },
+  {
+    "file": "real-estate-financing-960.webp",
+    "http_status": 200,
+    "bytes": 158504
+  },
+  {
+    "file": "resources-hero-480.webp",
+    "http_status": 200,
+    "bytes": 6060
+  },
+  {
+    "file": "resources-hero-960.webp",
+    "http_status": 200,
+    "bytes": 14440
+  },
+  {
+    "file": "sba-requirements-480.webp",
+    "http_status": 200,
+    "bytes": 9696
+  },
+  {
+    "file": "sba-requirements-960.webp",
+    "http_status": 200,
+    "bytes": 22778
+  }
+]

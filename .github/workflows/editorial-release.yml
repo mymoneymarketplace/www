@@ -1,0 +1,65 @@
+name: Prepare editorial release
+
+on:
+  push:
+    branches:
+      - 'publish/**'
+    paths:
+      - 'content/pages/**'
+      - 'data/images.json'
+      - 'IMAGE_LICENSES.csv'
+      - 'data/releases/current.json'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'assets/img/**'
+      - 'assets/calc/**'
+      - '.github/workflows/editorial-release.yml'
+  workflow_dispatch:
+    inputs:
+      request:
+        description: Repository path to the release request
+        default: data/releases/current.json
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mmm-editorial-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.repository == 'mymoneymarketplace/www' && startsWith(github.ref, 'refs/heads/publish/')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      RELEASE_REQUEST: ${{ inputs.request || 'data/releases/current.json' }}
+      RELEASE_BRANCH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          ref: ${{ github.sha }}
+      - name: Generate and validate production files
+        run: node scripts/prepare-editorial-release.js --request "$RELEASE_REQUEST" --baseline-ref origin/main
+      - name: Test publication accounting and existing calculators
+        run: npm test
+      - name: Preserve protected design and calculator sources
+        run: |
+          git diff --exit-code origin/main HEAD -- content/pages/home.js assets/home.js assets/mmm.css assets/calc/finance.js
+          git diff --exit-code -- content/pages/home.js assets/home.js assets/mmm.css assets/calc/finance.js
+      - name: Commit generated files to the publishing branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- '*.html' sitemap.xml data/release-build-status.json
+          git -c core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol diff --cached --check
+          if ! git diff --cached --quiet; then
+            git commit -m 'Prepare validated editorial release artifacts'
+            git push origin "HEAD:$RELEASE_BRANCH"
+          fi
+          printf 'Prepared branch commit: %s\n' "$(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Report current publication deficit
+        run: node scripts/publication-ledger.js status --json >> "$GITHUB_STEP_SUMMARY"

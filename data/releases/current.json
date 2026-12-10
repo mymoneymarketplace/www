@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-10-publication-reliability",
+  "publication_date": "2026-12-10",
+  "maintenance": true,
+  "articles": [],
+  "trust_pages": [],
+  "calculator_pages": [
+    {
+      "module": "content/pages/calculators-home-equity-loan.js"
+    }
+  ]
+}

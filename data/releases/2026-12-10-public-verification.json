@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://mymoneymarketplace.com/heloc/closing-costs/",
+    "http_status": 200,
+    "canonical": "https://mymoneymarketplace.com/heloc/closing-costs/",
+    "canonical_correct": true,
+    "h1": "HELOC closing costs and fees: compare the full cost",
+    "date_correct": true,
+    "verified_at": "2026-12-10T13:46:51.805986+00:00"
+  },
+  {
+    "url": "https://mymoneymarketplace.com/heloc/documents-checklist/",
+    "http_status": 200,
+    "canonical": "https://mymoneymarketplace.com/heloc/documents-checklist/",
+    "canonical_correct": true,
+    "h1": "HELOC documents checklist: prepare your application pack",
+    "date_correct": true,
+    "verified_at": "2026-12-10T13:46:51.759592+00:00"
+  },
+  {
+    "url": "https://mymoneymarketplace.com/business-loans/documents-checklist/",
+    "http_status": 200,
+    "canonical": "https://mymoneymarketplace.com/business-loans/documents-checklist/",
+    "canonical_correct": true,
+    "h1": "Business Loan Documents Checklist: Prepare for 2027",
+    "date_correct": true,
+    "verified_at": "2026-12-10T13:46:51.630286+00:00"
+  },
+  {
+    "url": "https://mymoneymarketplace.com/real-estate-financing/rental-property-cash-flow/",
+    "http_status": 200,
+    "canonical": "https://mymoneymarketplace.com/real-estate-financing/rental-property-cash-flow/",
+    "canonical_correct": true,
+    "h1": "How to Calculate Rental Property Cash Flow",
+    "date_correct": true,
+    "verified_at": "2026-12-10T13:46:51.586276+00:00"
+  },
+  {
+    "url": "https://mymoneymarketplace.com/about/",
+    "http_status": 200,
+    "canonical": "https://mymoneymarketplace.com/about/",
+    "canonical_correct": true,
+    "h1": "About My Money Marketplace",
+    "date_correct": true,
+    "verified_at": "2026-12-10T13:46:51.629527+00:00"
+  },
+  {
+    "url": "https://mymoneymarketplace.com/editorial-standards/",
+    "http_status": 200,
+    "canonical": "https://mymoneymarketplace.com/editorial-standards/",
+    "canonical_correct": true,
+    "h1": "Our editorial standards",
+    "date_correct": true,
+    "verified_at": "2026-12-10T13:46:51.759992+00:00"
+  }
+]

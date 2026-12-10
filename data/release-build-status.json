@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "request_id": "2026-12-10-publication-reliability",
+  "request_file": "data/releases/current.json",
+  "publication_date": "2026-12-10",
+  "result": "passed",
+  "article_count": 0,
+  "calculator_count": 1,
+  "trust_page_count": 0,
+  "sitemap_count": 150,
+  "checks": [
+    "request-and-source-validation",
+    "build-editorial.js",
+    "apply-design-system.js",
+    "build-404.js",
+    "build-sitemap.js",
+    "calculator-tests",
+    "content-audit-no-new-critical-or-high",
+    "rendered-metadata-discovery-and-sitemap"
+  ],
+  "errors": [],
+  "audit": {
+    "baseline_ref": "origin/main",
+    "baseline_findings": 58,
+    "after_findings": 58,
+    "new_blocking_findings": []
+  },
+  "discovery": [
+    {
+      "path": "/calculators/home-equity-loan/",
+      "hub": "/calculators/",
+      "contextual_inbound": []
+    }
+  ]
+}

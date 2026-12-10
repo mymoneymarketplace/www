@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "timezone": "America/New_York",
+  "daily_target": 2,
+  "start_date": "2026-12-07",
+  "articles": [
+    {
+      "type": "article",
+      "path": "/heloc/rates/",
+      "url": "https://mymoneymarketplace.com/heloc/rates/",
+      "title": "HELOC Rates in 2027: Compare Costs and Payments",
+      "actual_publication_date": "2026-12-07",
+      "production_commit": "ddec8ab69115c1124006e868e7eea5133b7401cb",
+      "deployment": {
+        "status": "success",
+        "run_id": "47937164116",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/47937164116"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/rates/",
+        "verified_at": "2026-12-10T13:50:21.082608+00:00",
+        "fetched_at": "2026-12-10T13:50:21.082608+00:00",
+        "evidence": "Independent public HTTP GET on December 10, 2026 returned 200 with the exact article canonical. The original publication date and production commit are retained from the successful historical release."
+      }
+    },
+    {
+      "type": "article",
+      "path": "/heloc/heloc-vs-home-equity-loan/",
+      "url": "https://mymoneymarketplace.com/heloc/heloc-vs-home-equity-loan/",
+      "title": "HELOC vs. Home Equity Loan: 2027 Comparison",
+      "actual_publication_date": "2026-12-07",
+      "production_commit": "ddec8ab69115c1124006e868e7eea5133b7401cb",
+      "deployment": {
+        "status": "success",
+        "run_id": "47937164116",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/47937164116"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/heloc-vs-home-equity-loan/",
+        "verified_at": "2026-12-10T13:50:21.085158+00:00",
+        "fetched_at": "2026-12-10T13:50:21.085158+00:00",
+        "evidence": "Independent public HTTP GET on December 10, 2026 returned 200 with the exact article canonical. The original publication date and production commit are retained from the successful historical release."
+      }
+    },
+    {
+      "type": "article",
+      "path": "/heloc/draw-period/",
+      "url": "https://mymoneymarketplace.com/heloc/draw-period/",
+      "title": "HELOC Draw Period vs. Repayment Period: Plan for 2027",
+      "actual_publication_date": "2026-12-08",
+      "production_commit": "9cb241ead18737cbecbca46d6f5e34b02b5f83d3",
+      "deployment": {
+        "status": "success",
+        "run_id": "48110566938",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/48110566938"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/draw-period/",
+        "verified_at": "2026-12-10T13:50:21.081611+00:00",
+        "fetched_at": "2026-12-10T13:50:21.081611+00:00",
+        "evidence": "Independent public HTTP GET on December 10, 2026 returned 200 with the exact article canonical. The original publication date and production commit are retained from the successful historical release."
+      }
+    },
+    {
+      "type": "article",
+      "path": "/real-estate-financing/dscr-loans/",
+      "url": "https://mymoneymarketplace.com/real-estate-financing/dscr-loans/",
+      "title": "DSCR Loans for Rental Properties: A 2027 Investor Guide",
+      "actual_publication_date": "2026-12-08",
+      "production_commit": "9cb241ead18737cbecbca46d6f5e34b02b5f83d3",
+      "deployment": {
+        "status": "success",
+        "run_id": "48110566938",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/48110566938"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/real-estate-financing/dscr-loans/",
+        "verified_at": "2026-12-10T13:50:21.041110+00:00",
+        "fetched_at": "2026-12-10T13:50:21.041110+00:00",
+        "evidence": "Independent public HTTP GET on December 10, 2026 returned 200 with the exact article canonical. The original publication date and production commit are retained from the successful historical release."
+      }
+    },
+    {
+      "type": "article",
+      "path": "/heloc/closing-costs/",
+      "url": "https://mymoneymarketplace.com/heloc/closing-costs/",
+      "title": "HELOC closing costs and fees: compare the full cost",
+      "actual_publication_date": "2026-12-10",
+      "production_commit": "fbe9a646565d1d95622791c5f4cea3a2c6485d96",
+      "deployment": {
+        "status": "success",
+        "run_id": "48559736125",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/48559736125"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/closing-costs/",
+        "verified_at": "2026-12-10T13:46:51.805986+00:00",
+        "evidence": "Independent public HTTP GET returned 200 after the successful GitHub Pages deployment; canonical, H1 and publication date matched the released page.",
+        "fetched_at": "2026-12-10T13:46:51.805986+00:00"
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/13"
+    },
+    {
+      "type": "article",
+      "path": "/heloc/documents-checklist/",
+      "url": "https://mymoneymarketplace.com/heloc/documents-checklist/",
+      "title": "HELOC documents checklist: prepare your application pack",
+      "actual_publication_date": "2026-12-10",
+      "production_commit": "fbe9a646565d1d95622791c5f4cea3a2c6485d96",
+      "deployment": {
+        "status": "success",
+        "run_id": "48559736125",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/48559736125"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/documents-checklist/",
+        "verified_at": "2026-12-10T13:46:51.759592+00:00",
+        "evidence": "Independent public HTTP GET returned 200 after the successful GitHub Pages deployment; canonical, H1 and publication date matched the released page.",
+        "fetched_at": "2026-12-10T13:46:51.759592+00:00"
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/13"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/documents-checklist/",
+      "url": "https://mymoneymarketplace.com/business-loans/documents-checklist/",
+      "title": "Business Loan Documents Checklist: Prepare for 2027",
+      "actual_publication_date": "2026-12-10",
+      "production_commit": "fbe9a646565d1d95622791c5f4cea3a2c6485d96",
+      "deployment": {
+        "status": "success",
+        "run_id": "48559736125",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/48559736125"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/documents-checklist/",
+        "verified_at": "2026-12-10T13:46:51.630286+00:00",
+        "evidence": "Independent public HTTP GET returned 200 after the successful GitHub Pages deployment; canonical, H1 and publication date matched the released page.",
+        "fetched_at": "2026-12-10T13:46:51.630286+00:00"
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/13"
+    },
+    {
+      "type": "article",
+      "path": "/real-estate-financing/rental-property-cash-flow/",
+      "url": "https://mymoneymarketplace.com/real-estate-financing/rental-property-cash-flow/",
+      "title": "How to Calculate Rental Property Cash Flow",
+      "actual_publication_date": "2026-12-10",
+      "production_commit": "fbe9a646565d1d95622791c5f4cea3a2c6485d96",
+      "deployment": {
+        "status": "success",
+        "run_id": "48559736125",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/48559736125"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/real-estate-financing/rental-property-cash-flow/",
+        "verified_at": "2026-12-10T13:46:51.586276+00:00",
+        "evidence": "Independent public HTTP GET returned 200 after the successful GitHub Pages deployment; canonical, H1 and publication date matched the released page.",
+        "fetched_at": "2026-12-10T13:46:51.586276+00:00"
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/13"
+    }
+  ]
+}
