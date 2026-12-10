@@ -8,7 +8,7 @@ module.exports = {
     dek: 'DSCR rental loans, fix-and-flip, bridge, ground-up construction and commercial loans: how each one works, how lenders underwrite it, and how to choose.',
     crumbs: [['Resources', '/resources/'], ['Real Estate Financing', null]],
     published: '2026-12-04',
-    modified: '2026-12-04',
+    modified: '2026-12-10',
     takeaways: [
         'A DSCR loan qualifies a rental mainly on whether its rent covers the housing payment, not on your personal income.',
         'Many DSCR lenders look for a ratio of 1.00 to 1.25 or higher for standard pricing.',
@@ -25,6 +25,8 @@ module.exports = {
 <li><a href="#commercial">Commercial and multifamily</a></li>
 <li><a href="#choose">Choosing the right loan</a></li>
 </ol></div>
+
+<div class="callout"><h3>Build the rental budget before choosing a loan</h3><p>Our <a href="/real-estate-financing/rental-property-cash-flow/">rental property cash flow guide</a> walks through rent collections, operating costs, loan payments and replacement reserves, with a complete example and downside scenarios.</p></div>
 
 <h2 id="landscape">How investor loans differ from home loans</h2>
 <p>Loans for investment property are <strong>business-purpose loans</strong>. Many are made to an LLC or other entity rather than to you personally, and lenders focus more on the property and the deal than on your personal income. That brings flexibility, such as qualifying on rent instead of tax returns, but it also tends to mean larger down payments, higher rates than owner-occupied mortgages, and terms such as prepayment penalties that home buyers rarely see.</p>
@@ -44,6 +46,7 @@ module.exports = {
 <li><strong>Non-owner-occupied only.</strong> You cannot live in the property.</li>
 </ul>
 <p>Check a deal in seconds with our <a href="/calculators/dscr/">DSCR calculator</a>.</p>
+<p>Keep the financing calculation separate from the money available to withdraw. Use the <a href="/real-estate-financing/rental-property-cash-flow/">worked rental cash flow budget</a> to include vacancy, repairs and reserves without counting taxes or insurance twice.</p>
 
 {{CTA:fundrock:after-dscr}}
 
@@ -82,6 +85,7 @@ module.exports = {
         { q: 'Do investment property loans have prepayment penalties?', a: 'Many DSCR and commercial loans do, often as a step-down penalty over the first few years. Short-term flip and bridge loans may have minimum-interest provisions instead. Always confirm before you sign.' },
     ],
     related: [
+        { href: '/real-estate-financing/rental-property-cash-flow/', title: 'Rental property cash flow', desc: 'Build an operating budget and test vacancy, repairs and reserve assumptions.' },
         { href: '/calculators/dscr/', title: 'DSCR calculator', desc: 'Check whether rent covers a rental&rsquo;s debt payments.' },
         { href: '/heloc/', title: 'HELOC guide', desc: 'Using primary-home equity, and the risks for investors.' },
         { href: '/calculators/', title: 'Financial calculators', desc: 'All borrowing and qualification calculators.' },

@@ -80,3 +80,9 @@ module.exports.sections.find(s => s.id === 'home-equity').items.push(...[{"href"
 
 module.exports.sections.find(s=>s.id==='home-equity').items.push({"href":"/heloc/draw-period/","title":"HELOC draw and repayment periods","desc":"Plan for payment changes before the line stops accepting new draws."});
 module.exports.sections.find(s=>s.id==='real-estate').items.push({"href":"/real-estate-financing/dscr-loans/","title":"DSCR rental property loans","desc":"Understand qualifying rent, cash flow and the investor loan file."});
+
+// December 10 recovery articles, grouped by their distinct educational intent.
+module.exports.sections.find(s => s.id === "home-equity").items.push(...[{"href":"/heloc/closing-costs/","title":"HELOC closing costs and fees","desc":"Compare upfront, ongoing and early-closure costs with a worked example."},{"href":"/heloc/documents-checklist/","title":"HELOC documents checklist","desc":"Build an organized application file and resolve common document gaps."}]);
+module.exports.sections.find(s => s.id === "business").items.push(...[{"href":"/business-loans/documents-checklist/","title":"Business loan documents checklist","desc":"Prepare financial records, a use-of-funds plan and a repayment forecast."}]);
+module.exports.sections.find(s => s.id === "real-estate").items.push(...[{"href":"/real-estate-financing/rental-property-cash-flow/","title":"Rental property cash flow","desc":"Account for vacancy, operating costs, debt payments and repair reserves."}]);
+module.exports.modified = "2026-12-10";

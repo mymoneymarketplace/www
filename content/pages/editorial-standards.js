@@ -12,8 +12,8 @@ module.exports = {
       null
     ]
   ],
-  "published": "2026-12-09",
-  "modified": "2026-12-09",
+  "published": "2026-12-10",
+  "modified": "2026-12-10",
   "image": "cc-debt-consolidation",
   "takeaways": [
     "We prioritize authoritative sources and distinguish facts from illustrative examples.",
