@@ -8,7 +8,7 @@ module.exports = {
     dek: 'A plain-English guide to borrowing against your home: how the line is sized, what lenders check, what it really costs, and when a HELOC is the wrong tool.',
     crumbs: [['Resources', '/resources/'], ['HELOC Guide', null]],
     published: '2026-12-04',
-    modified: '2026-12-04',
+    modified: '2026-12-10',
     heroActions: [{ label: 'Calculate your equity', href: '/calculators/heloc/', style: 'primary' }, { label: 'Read the guide', href: '#guide', style: 'secondary' }],
     // Category-hub presentation (layout only; title, H1, dates and the guide below are unchanged)
     category: {
@@ -22,6 +22,8 @@ module.exports = {
         ],
         lead: { href: '/heloc/requirements/', kicker: 'Eligibility', title: 'HELOC qualification requirements for 2027', desc: 'Equity, credit, debt-to-income and the documents lenders review before they approve a line.' },
         guides: [
+            { href: '/heloc/closing-costs/', title: 'HELOC closing costs and fees', desc: 'Compare opening charges, recurring fees and the cost of closing early.' },
+            { href: '/heloc/documents-checklist/', title: 'HELOC application document checklist', desc: 'Organize income, property and mortgage records before applying.' },
             { href: '/heloc/heloc-vs-cash-out-refinance/', title: 'HELOC vs. cash-out refinance', desc: 'Compare two ways to borrow against your home.' },
             { href: '/calculators/heloc/', title: 'HELOC borrowing calculator', desc: 'Estimate your maximum line and payments.' },
             { href: '#costs', title: 'What drives HELOC rates and costs', desc: 'Variable rates, margins and fees explained.' },
@@ -66,6 +68,7 @@ module.exports = {
 
 <h2 id="qualify">What lenders check</h2>
 <p>HELOC underwriting looks at the property and the borrower. Exact thresholds vary by lender and change over time, so treat these as the factors to prepare rather than fixed cut-offs. We cover each one in more depth in <a href="/heloc/requirements/">HELOC qualification requirements</a>.</p>
+<p>When you are ready to assemble the records, use the <a href="/heloc/documents-checklist/">HELOC application document checklist</a> to track requested periods, missing pages and follow-up questions.</p>
 <ul>
 <li><strong>Equity and CLTV.</strong> You need enough equity that the new line fits under the lender&rsquo;s CLTV cap.</li>
 <li><strong>Credit history.</strong> Higher scores generally unlock higher CLTV limits and lower rate margins. Recent late payments, especially on a mortgage, weigh heavily.</li>
@@ -76,6 +79,7 @@ module.exports = {
 </ul>
 
 <h2 id="costs">Rates and costs</h2>
+<p>For a comparison built around your expected balance and borrowing period, work through our <a href="/heloc/closing-costs/">HELOC closing costs and fees guide</a>.</p>
 <p>Most HELOCs carry a <strong>variable rate</strong> made up of an index plus a margin. The index is commonly the prime rate, which tends to move when the Federal Reserve changes its policy rate. The margin is set at approval, based on your credit, CLTV and the lender&rsquo;s pricing, and normally stays fixed for the life of the line. When the index moves, your rate and payment move with it.</p>
 <p>When you compare offers, look beyond the headline rate:</p>
 <div class="table-wrap"><table>

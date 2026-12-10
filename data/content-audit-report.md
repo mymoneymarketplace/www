@@ -1,26 +1,25 @@
 # Content Audit Report
 
-_Generated: 2026-12-07T17:49:15.518Z · Duration: 0.8s · Pages scanned: 139_
+_Generated: 2026-12-10T13:40:54.017Z · Duration: 0.8s · Pages scanned: 149_
 
 ## Summary
 
 | Metric | Count |
 | --- | ---: |
-| Pages scanned | 139 |
-| Pages with at least one issue | 27 |
-| Total issues | 59 |
+| Pages scanned | 149 |
+| Pages with at least one issue | 25 |
+| Total issues | 49 |
 | CRITICAL | 1 |
 | HIGH | 4 |
-| MEDIUM | 39 |
-| LOW | 15 |
+| MEDIUM | 38 |
+| LOW | 6 |
 
 ### Issues per check
 
 | Check | Issue count |
 | --- | ---: |
-| structural | 8 |
+| structural | 7 |
 | cross-page-leakage | 37 |
-| data-traceability | 9 |
 | cta-correctness | 5 |
 
 ## Check: cross-page-leakage
@@ -104,11 +103,9 @@ _Generated: 2026-12-07T17:49:15.518Z · Duration: 0.8s · Pages scanned: 139_
 
 ## Check: structural
 
-8 issues.
+7 issues.
 
-- **[MEDIUM]** `/calculators` — Low word count: 590 words (<800)
-  - _Fix:_ Expand editorial content or evaluate whether page has enough substance
-- **[MEDIUM]** `/contact` — Low word count: 723 words (<800)
+- **[MEDIUM]** `/calculators` — Low word count: 613 words (<800)
   - _Fix:_ Expand editorial content or evaluate whether page has enough substance
 - **[MEDIUM]** `/sba-loans/bad-credit` — Missing non-origination disclosure on SBA page
   - _Fix:_ Add "MMM does not originate SBA loans..." text somewhere on the page
@@ -138,29 +135,6 @@ _Generated: 2026-12-07T17:49:15.518Z · Duration: 0.8s · Pages scanned: 139_
 - **[LOW]** `/sba-loans/startups` — Lendmate URL missing utm_content: https://lendmatecapital.com/?utm_source=mmm&utm_medium=referral&utm_campaign=sba-startups-closing-ct
   - _Fix:_ Add utm_content for attribution
 
-## Check: data-traceability
-
-9 issues.
-
-- **[LOW]** `/sba-loans/accounting` — Expected data point not found on page: loan_count=1722
-  - _Fix:_ Verify page stats match data source or update copy
-- **[LOW]** `/sba-loans/auto-body` — Expected data point not found on page: loan_count=1767
-  - _Fix:_ Verify page stats match data source or update copy
-- **[LOW]** `/sba-loans/auto-repair` — Expected data point not found on page: loan_count=5413
-  - _Fix:_ Verify page stats match data source or update copy
-- **[LOW]** `/sba-loans/dentists` — Expected data point not found on page: loan_count=4070
-  - _Fix:_ Verify page stats match data source or update copy
-- **[LOW]** `/sba-loans/insurance-agencies` — Expected data point not found on page: loan_count=4249
-  - _Fix:_ Verify page stats match data source or update copy
-- **[LOW]** `/sba-loans/physicians` — Expected data point not found on page: loan_count=3986
-  - _Fix:_ Verify page stats match data source or update copy
-- **[LOW]** `/sba-loans/plumbing-hvac` — Expected data point not found on page: loan_count=6128
-  - _Fix:_ Verify page stats match data source or update copy
-- **[LOW]** `/sba-loans/restaurants` — Expected data point not found on page: loan_count=16355
-  - _Fix:_ Verify page stats match data source or update copy
-- **[LOW]** `/sba-loans/veterinarians` — Expected data point not found on page: loan_count=1636
-  - _Fix:_ Verify page stats match data source or update copy
-
 ## Prioritized action list
 
 Top 25 issues to fix first (by severity):
@@ -170,39 +144,39 @@ Top 25 issues to fix first (by severity):
 3. **[HIGH]** `/sba-loans/cpas` _(cross-page-leakage)_ — Industry term "book of business" (from /insurance-agencies/) in program-card text: "Right for: rarely used; CPA firm capital is almost entirely intangible (book of business, staff, technology subscription..."
 4. **[HIGH]** `/sba-loans/pet-care` _(cross-page-leakage)_ — Industry term "veterinary" (from /veterinarians/) in <h3>: "Distinct from veterinary medicine"
 5. **[HIGH]** `/sba-loans/pet-care` _(cross-page-leakage)_ — Industry term "daycare" (from /child-care/) in program-card text: "Right for: facility buildouts for boarding and daycare, acquisitions, multi-location expansion...."
-6. **[MEDIUM]** `/calculators` _(structural)_ — Low word count: 590 words (<800)
-7. **[MEDIUM]** `/contact` _(structural)_ — Low word count: 723 words (<800)
-8. **[MEDIUM]** `/sba-loans/accounting` _(cross-page-leakage)_ — Industry term "cpa firm" (from /cpas/) appears in body prose (outside links and headings)
-9. **[MEDIUM]** `/sba-loans/auto-body` _(cross-page-leakage)_ — Industry term "auto repair" (from /auto-repair/) appears in body prose (outside links and headings)
-10. **[MEDIUM]** `/sba-loans/auto-body` _(cross-page-leakage)_ — Industry term "mechanical repair" (from /auto-repair/) appears in body prose (outside links and headings)
-11. **[MEDIUM]** `/sba-loans/auto-repair` _(cross-page-leakage)_ — Industry term "sba franchise directory" (from /franchise/) appears in body prose (outside links and headings)
-12. **[MEDIUM]** `/sba-loans/auto-repair/texas` _(cross-page-leakage)_ — Industry term "restaurant" (from /restaurants/) appears in body prose (outside links and headings)
-13. **[MEDIUM]** `/sba-loans/bad-credit` _(structural)_ — Missing non-origination disclosure on SBA page
-14. **[MEDIUM]** `/sba-loans/beauty-salons` _(cross-page-leakage)_ — Industry term "medspa" (from /personal-care/) appears in body prose (outside links and headings)
-15. **[MEDIUM]** `/sba-loans/beauty-salons` _(cross-page-leakage)_ — Industry term "sba franchise directory" (from /franchise/) appears in body prose (outside links and headings)
-16. **[MEDIUM]** `/sba-loans/business-acquisition` _(structural)_ — Missing non-origination disclosure on SBA page
-17. **[MEDIUM]** `/sba-loans/child-care` _(cross-page-leakage)_ — Industry term "sba franchise directory" (from /franchise/) appears in body prose (outside links and headings)
-18. **[MEDIUM]** `/sba-loans/chiropractors` _(cross-page-leakage)_ — Industry term "dental" (from /dentists/) appears in body prose (outside links and headings)
-19. **[MEDIUM]** `/sba-loans/chiropractors` _(cross-page-leakage)_ — Industry term "physician" (from /physicians/) appears in body prose (outside links and headings)
-20. **[MEDIUM]** `/sba-loans/chiropractors` _(cross-page-leakage)_ — Industry term "sba franchise directory" (from /franchise/) appears in body prose (outside links and headings)
-21. **[MEDIUM]** `/sba-loans/cpas` _(cross-page-leakage)_ — Industry term "book of business" (from /insurance-agencies/) appears in body prose (outside links and headings)
-22. **[MEDIUM]** `/sba-loans/dentists` _(cross-page-leakage)_ — Industry term "restaurant" (from /restaurants/) appears in body prose (outside links and headings)
-23. **[MEDIUM]** `/sba-loans/dentists` _(cross-page-leakage)_ — Industry term "veterinary" (from /veterinarians/) appears in body prose (outside links and headings)
-24. **[MEDIUM]** `/sba-loans/franchise` _(structural)_ — Missing non-origination disclosure on SBA page
-25. **[MEDIUM]** `/sba-loans/landscaping` _(cross-page-leakage)_ — Industry term "sba franchise directory" (from /franchise/) appears in body prose (outside links and headings)
+6. **[MEDIUM]** `/calculators` _(structural)_ — Low word count: 613 words (<800)
+7. **[MEDIUM]** `/sba-loans/accounting` _(cross-page-leakage)_ — Industry term "cpa firm" (from /cpas/) appears in body prose (outside links and headings)
+8. **[MEDIUM]** `/sba-loans/auto-body` _(cross-page-leakage)_ — Industry term "auto repair" (from /auto-repair/) appears in body prose (outside links and headings)
+9. **[MEDIUM]** `/sba-loans/auto-body` _(cross-page-leakage)_ — Industry term "mechanical repair" (from /auto-repair/) appears in body prose (outside links and headings)
+10. **[MEDIUM]** `/sba-loans/auto-repair` _(cross-page-leakage)_ — Industry term "sba franchise directory" (from /franchise/) appears in body prose (outside links and headings)
+11. **[MEDIUM]** `/sba-loans/auto-repair/texas` _(cross-page-leakage)_ — Industry term "restaurant" (from /restaurants/) appears in body prose (outside links and headings)
+12. **[MEDIUM]** `/sba-loans/bad-credit` _(structural)_ — Missing non-origination disclosure on SBA page
+13. **[MEDIUM]** `/sba-loans/beauty-salons` _(cross-page-leakage)_ — Industry term "medspa" (from /personal-care/) appears in body prose (outside links and headings)
+14. **[MEDIUM]** `/sba-loans/beauty-salons` _(cross-page-leakage)_ — Industry term "sba franchise directory" (from /franchise/) appears in body prose (outside links and headings)
+15. **[MEDIUM]** `/sba-loans/business-acquisition` _(structural)_ — Missing non-origination disclosure on SBA page
+16. **[MEDIUM]** `/sba-loans/child-care` _(cross-page-leakage)_ — Industry term "sba franchise directory" (from /franchise/) appears in body prose (outside links and headings)
+17. **[MEDIUM]** `/sba-loans/chiropractors` _(cross-page-leakage)_ — Industry term "dental" (from /dentists/) appears in body prose (outside links and headings)
+18. **[MEDIUM]** `/sba-loans/chiropractors` _(cross-page-leakage)_ — Industry term "physician" (from /physicians/) appears in body prose (outside links and headings)
+19. **[MEDIUM]** `/sba-loans/chiropractors` _(cross-page-leakage)_ — Industry term "sba franchise directory" (from /franchise/) appears in body prose (outside links and headings)
+20. **[MEDIUM]** `/sba-loans/cpas` _(cross-page-leakage)_ — Industry term "book of business" (from /insurance-agencies/) appears in body prose (outside links and headings)
+21. **[MEDIUM]** `/sba-loans/dentists` _(cross-page-leakage)_ — Industry term "restaurant" (from /restaurants/) appears in body prose (outside links and headings)
+22. **[MEDIUM]** `/sba-loans/dentists` _(cross-page-leakage)_ — Industry term "veterinary" (from /veterinarians/) appears in body prose (outside links and headings)
+23. **[MEDIUM]** `/sba-loans/franchise` _(structural)_ — Missing non-origination disclosure on SBA page
+24. **[MEDIUM]** `/sba-loans/landscaping` _(cross-page-leakage)_ — Industry term "sba franchise directory" (from /franchise/) appears in body prose (outside links and headings)
+25. **[MEDIUM]** `/sba-loans/no-collateral` _(structural)_ — Missing non-origination disclosure on SBA page
 
 ## Observations
 
-- Issue distribution: structural: 8, cross-page-leakage: 37, data-traceability: 9, cta-correctness: 5
-- 27 of 139 pages (19.4%) flagged at least one issue.
+- Issue distribution: structural: 7, cross-page-leakage: 37, cta-correctness: 5
+- 25 of 149 pages (16.8%) flagged at least one issue.
 - Pages with the most issues:
   - `/sba-loans/pet-care`: 6 issues
-  - `/sba-loans/auto-body`: 4 issues
-  - `/sba-loans/physicians`: 4 issues
+  - `/sba-loans/auto-body`: 3 issues
   - `/sba-loans/chiropractors`: 3 issues
-  - `/sba-loans/dentists`: 3 issues
+  - `/sba-loans/physicians`: 3 issues
   - `/sba-loans/specialty-trades`: 3 issues
   - `/sba-loans/veterinarians/california`: 3 issues
-  - `/sba-loans/accounting`: 2 issues
-  - `/sba-loans/auto-repair`: 2 issues
   - `/sba-loans/bad-credit`: 2 issues
+  - `/sba-loans/beauty-salons`: 2 issues
+  - `/sba-loans/business-acquisition`: 2 issues
+  - `/sba-loans/cpas`: 2 issues

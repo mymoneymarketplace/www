@@ -8,7 +8,7 @@ module.exports = {
     dek: 'The six things a HELOC lender evaluates, how each one affects your line size and pricing, and a checklist to prepare before you apply.',
     crumbs: [['Resources', '/resources/'], ['HELOC Guide', '/heloc/'], ['Requirements', null]],
     published: '2026-12-04',
-    modified: '2026-12-04',
+    modified: '2026-12-10',
     body: `
 <p>HELOC lenders publish different minimums, and those minimums change with market conditions, so a single list of &ldquo;the&rdquo; requirements would be wrong for most lenders. What stays constant is <strong>what</strong> lenders evaluate. This guide walks through each factor, explains why it matters, and shows what you can do before you apply. For the basics of how a HELOC works, start with our <a href="/heloc/">HELOC guide</a>.</p>
 
@@ -36,6 +36,7 @@ module.exports = {
 
 <h2>5. Property type and occupancy</h2>
 <p>Owner-occupied single-family homes are the most widely accepted. Condos may require a review of the building or association. Multi-unit homes, manufactured homes, rural properties and homes with unusual features can narrow your lender options. Investment-property HELOCs exist but are less common and more conservatively sized. Investors may find purpose-built options such as <a href="/real-estate-financing/">DSCR loans</a> a better fit.</p>
+<p>Before choosing investment financing, estimate <a href="/real-estate-financing/rental-property-cash-flow/">rental property cash flow after operating costs, debt payments and reserves</a> to see what the property can support.</p>
 
 <h2>6. Title, liens and the appraisal</h2>
 <p>The lender runs a title search to confirm ownership and identify existing liens. Unresolved judgments or tax liens must usually be cleared first. The property value comes from an appraisal, an automated valuation model or a hybrid, depending on the lender and line size. If the valuation comes in low, your available line shrinks.</p>
@@ -43,6 +44,7 @@ module.exports = {
 {{CTA:heloc:mid}}
 
 <h2>Application checklist</h2>
+<p>Turn the list below into a complete file with our <a href="/heloc/documents-checklist/">HELOC document-pack checklist</a>, including checks for statement periods, pay frequency and dated payoff figures.</p>
 <ul>
 <li>Government-issued ID and Social Security number</li>
 <li>Most recent mortgage statement(s), including any existing second lien</li>
@@ -54,6 +56,7 @@ module.exports = {
 </ul>
 
 <h2>If you are declined or approved for less</h2>
+<p>If terms are offered, review the <a href="/heloc/closing-costs/">opening, recurring and early-closure fees</a> before accepting. Qualifying for a line and choosing a cost-effective borrowing plan are separate decisions.</p>
 <p>Ask which factor limited the decision: CLTV, credit, DTI or property. Each has a different fix. Thin equity may resolve with time and principal paydown. A DTI issue may resolve by asking for a smaller line or paying down other debt. A credit issue may need several months of clean history. If a HELOC is not workable, compare a <a href="/heloc/heloc-vs-cash-out-refinance/">cash-out refinance</a> or, for business purposes, <a href="/business-loans/">business financing</a> that does not use your home as collateral.</p>
 `,
     faqs: [

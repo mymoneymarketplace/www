@@ -8,7 +8,7 @@ module.exports = {
     dek: 'See whether a rental&rsquo;s rent covers its full housing payment, the test DSCR lenders use instead of your personal income.',
     crumbs: [['Resources', '/resources/'], ['Calculators', '/calculators/'], ['DSCR Calculator', null]],
     published: '2026-12-04',
-    modified: '2026-12-04',
+    modified: '2026-12-10',
     body: `
 <form class="calc" id="dscr-calc" novalidate onsubmit="return false">
 <div class="calc__inputs"><h2>The rental</h2>
@@ -36,6 +36,8 @@ module.exports = {
 <p class="calc__disclaimer">Estimates only, not a loan offer. Lenders set rent, rate, reserve and DSCR requirements during underwriting. Cash flow shown is before vacancy, repairs and management.</p>
 </div>
 </form>
+
+<div class="callout"><p><strong>Turn the ratio into a complete budget.</strong> This calculator's rent-minus-PITIA result is before vacancy, repairs, management and replacement reserves. Follow the <a href="/real-estate-financing/rental-property-cash-flow/">rental property cash flow example</a> to estimate the amount available after those costs and reserve allocations.</p></div>
 
 <h2>The formula</h2>
 <div class="callout"><p><strong>DSCR = monthly rent &divide; monthly PITIA</strong></p>
@@ -83,6 +85,7 @@ module.exports = {
         { q: 'Is DSCR the same as cash flow?', a: 'No. DSCR is a coverage ratio for underwriting. A property can have a DSCR above 1.00 and still lose money once vacancy, repairs, capital expenses and management are counted.' },
     ],
     related: [
+        { href: '/real-estate-financing/rental-property-cash-flow/', title: 'Rental property cash flow', desc: 'See the full budget behind rent, operating expenses, debt payments and reserves.' },
         { href: '/real-estate-financing/', title: 'Real estate investor financing', desc: 'DSCR, flip, bridge and construction loans.' },
         { href: '/calculators/heloc/', title: 'HELOC calculator', desc: 'Estimate a line from your home equity.' },
         { href: '/calculators/', title: 'All calculators', desc: 'Borrowing and qualification tools.' },
