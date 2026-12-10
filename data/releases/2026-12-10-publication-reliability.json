@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-10-publication-reliability",
+  "date": "2026-12-10",
+  "repository": "mymoneymarketplace/www",
+  "pull_request": "https://github.com/mymoneymarketplace/www/pull/14",
+  "source_commit": "0d7047d2a19b5a40570281f0009c0c2fafa1f1dd",
+  "prepared_commit": "2b67b95fd30a9beffaabe4a4d692f8eab08728de",
+  "production_commit": "e11cdc141eef22effe63331b9164abbc3453d075",
+  "preparation": {
+    "status": "success",
+    "run_id": 48562915800,
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/48562915800",
+    "single_job_elapsed_seconds": 11
+  },
+  "deployment": {
+    "status": "completed",
+    "conclusion": "success",
+    "run_id": 48563178442,
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/48563178442"
+  },
+  "article_count": 0,
+  "calculator_count": 1,
+  "calculator_url": "https://mymoneymarketplace.com/calculators/home-equity-loan/",
+  "sitemap_count": 150,
+  "validation": {
+    "node_tests": {
+      "passed": 50,
+      "failed": 0
+    },
+    "hosted_audit_before": 58,
+    "hosted_audit_after": 58,
+    "new_critical_or_high": 0,
+    "browser_checks": [
+      {
+        "test": "Default illustrative estimate",
+        "observed": "$60,000 at 8% over 15 years, $1,500 upfront costs: $573.39 monthly principal and interest"
+      },
+      {
+        "test": "Invalid input clears stale results",
+        "observed": "Loan amount -5 shows a field error and all seven outputs become dashes"
+      },
+      {
+        "test": "Zero interest",
+        "observed": "$12,000 at 0% for 1 year and $0 fees: $1,000 monthly, $0 interest, $0 remaining after 12 payments"
+      },
+      {
+        "test": "Reset",
+        "observed": "Restored defaults and $573.39 payment in the live public browser"
+      }
+    ]
+  },
+  "automation": {
+    "id": "6b12f429d20c81919b08bb9b9884815d",
+    "enabled": true,
+    "timezone": "America/New_York",
+    "time": "11:00",
+    "timing_mode": "exact_schedule",
+    "schedule_unchanged": true,
+    "updated_at": "2026-12-10T14:03:57.143362+00:00",
+    "missed_run_investigation": "Available task history has no December 9 record; underlying scheduler cause is not exposed. Exact timing replaces the former flexible timing; no missed-invocation retry is claimed."
+  },
+  "publication_state": {
+    "branch": "publication-state",
+    "ledger_records": 8,
+    "actual_articles_today": 4,
+    "daily_target": 2,
+    "cumulative_deficit": 0
+  },
+  "public_verification": {
+    "pages": [
+      {
+        "url": "https://mymoneymarketplace.com/heloc/closing-costs/",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/closing-costs/",
+        "canonical_correct": true,
+        "h1": "HELOC closing costs and fees: compare the full cost",
+        "clarity_tag_count": 1,
+        "verified_at": "2026-12-10T14:04:31.710721+00:00"
+      },
+      {
+        "url": "https://mymoneymarketplace.com/heloc/documents-checklist/",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/documents-checklist/",
+        "canonical_correct": true,
+        "h1": "HELOC documents checklist: prepare your application pack",
+        "clarity_tag_count": 1,
+        "verified_at": "2026-12-10T14:04:31.737467+00:00"
+      },
+      {
+        "url": "https://mymoneymarketplace.com/business-loans/documents-checklist/",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/documents-checklist/",
+        "canonical_correct": true,
+        "h1": "Business Loan Documents Checklist: Prepare for 2027",
+        "clarity_tag_count": 1,
+        "verified_at": "2026-12-10T14:04:31.757614+00:00"
+      },
+      {
+        "url": "https://mymoneymarketplace.com/real-estate-financing/rental-property-cash-flow/",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/real-estate-financing/rental-property-cash-flow/",
+        "canonical_correct": true,
+        "h1": "How to Calculate Rental Property Cash Flow",
+        "clarity_tag_count": 1,
+        "verified_at": "2026-12-10T14:04:31.650405+00:00"
+      },
+      {
+        "url": "https://mymoneymarketplace.com/about/",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/about/",
+        "canonical_correct": true,
+        "h1": "About My Money Marketplace",
+        "clarity_tag_count": 1,
+        "verified_at": "2026-12-10T14:04:31.618118+00:00"
+      },
+      {
+        "url": "https://mymoneymarketplace.com/editorial-standards/",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/editorial-standards/",
+        "canonical_correct": true,
+        "h1": "Our editorial standards",
+        "clarity_tag_count": 1,
+        "verified_at": "2026-12-10T14:04:31.745284+00:00"
+      },
+      {
+        "url": "https://mymoneymarketplace.com/calculators/home-equity-loan/",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/calculators/home-equity-loan/",
+        "canonical_correct": true,
+        "h1": "Home Equity Loan Payment Calculator",
+        "clarity_tag_count": 1,
+        "verified_at": "2026-12-10T14:04:31.668388+00:00"
+      }
+    ],
+    "sitemap_count": 150,
+    "calculator_script_http_status": 200,
+    "calculator_script_matches_build": true
+  }
+}

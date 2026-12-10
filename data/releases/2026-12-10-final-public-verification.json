@@ -1,0 +1,70 @@
+{
+  "pages": [
+    {
+      "url": "https://mymoneymarketplace.com/heloc/closing-costs/",
+      "http_status": 200,
+      "canonical": "https://mymoneymarketplace.com/heloc/closing-costs/",
+      "canonical_correct": true,
+      "h1": "HELOC closing costs and fees: compare the full cost",
+      "clarity_tag_count": 1,
+      "verified_at": "2026-12-10T14:04:31.710721+00:00"
+    },
+    {
+      "url": "https://mymoneymarketplace.com/heloc/documents-checklist/",
+      "http_status": 200,
+      "canonical": "https://mymoneymarketplace.com/heloc/documents-checklist/",
+      "canonical_correct": true,
+      "h1": "HELOC documents checklist: prepare your application pack",
+      "clarity_tag_count": 1,
+      "verified_at": "2026-12-10T14:04:31.737467+00:00"
+    },
+    {
+      "url": "https://mymoneymarketplace.com/business-loans/documents-checklist/",
+      "http_status": 200,
+      "canonical": "https://mymoneymarketplace.com/business-loans/documents-checklist/",
+      "canonical_correct": true,
+      "h1": "Business Loan Documents Checklist: Prepare for 2027",
+      "clarity_tag_count": 1,
+      "verified_at": "2026-12-10T14:04:31.757614+00:00"
+    },
+    {
+      "url": "https://mymoneymarketplace.com/real-estate-financing/rental-property-cash-flow/",
+      "http_status": 200,
+      "canonical": "https://mymoneymarketplace.com/real-estate-financing/rental-property-cash-flow/",
+      "canonical_correct": true,
+      "h1": "How to Calculate Rental Property Cash Flow",
+      "clarity_tag_count": 1,
+      "verified_at": "2026-12-10T14:04:31.650405+00:00"
+    },
+    {
+      "url": "https://mymoneymarketplace.com/about/",
+      "http_status": 200,
+      "canonical": "https://mymoneymarketplace.com/about/",
+      "canonical_correct": true,
+      "h1": "About My Money Marketplace",
+      "clarity_tag_count": 1,
+      "verified_at": "2026-12-10T14:04:31.618118+00:00"
+    },
+    {
+      "url": "https://mymoneymarketplace.com/editorial-standards/",
+      "http_status": 200,
+      "canonical": "https://mymoneymarketplace.com/editorial-standards/",
+      "canonical_correct": true,
+      "h1": "Our editorial standards",
+      "clarity_tag_count": 1,
+      "verified_at": "2026-12-10T14:04:31.745284+00:00"
+    },
+    {
+      "url": "https://mymoneymarketplace.com/calculators/home-equity-loan/",
+      "http_status": 200,
+      "canonical": "https://mymoneymarketplace.com/calculators/home-equity-loan/",
+      "canonical_correct": true,
+      "h1": "Home Equity Loan Payment Calculator",
+      "clarity_tag_count": 1,
+      "verified_at": "2026-12-10T14:04:31.668388+00:00"
+    }
+  ],
+  "sitemap_count": 150,
+  "calculator_script_http_status": 200,
+  "calculator_script_matches_build": true
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "timezone": "America/New_York",
+  "start_date": "2026-12-07",
+  "report_date": "2026-12-10",
+  "daily_target": 2,
+  "actual_deployed_article_count": 4,
+  "remaining_daily_target": 0,
+  "outstanding_cumulative_deficit": 0,
+  "total_deployed_articles": 8,
+  "independently_verified_articles": 8,
+  "owner_confirmed_articles": 0,
+  "ignored_pending_or_non_article_records": 0,
+  "last_seven_days": {
+    "from": "2026-12-04",
+    "through": "2026-12-10",
+    "ledger_coverage_begins": "2026-12-07",
+    "deployed_article_count": 8,
+    "independently_verified_count": 8
+  },
+  "days": [
+    {
+      "date": "2026-12-07",
+      "daily_target": 2,
+      "deployed_article_count": 2,
+      "carried_deficit": 0,
+      "remaining_daily_target": 0,
+      "outstanding_cumulative_deficit": 0,
+      "surplus_not_carried_forward": 0,
+      "independently_verified_count": 2,
+      "owner_confirmed_count": 0,
+      "urls": [
+        "https://mymoneymarketplace.com/heloc/rates/",
+        "https://mymoneymarketplace.com/heloc/heloc-vs-home-equity-loan/"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "daily_target": 2,
+      "deployed_article_count": 2,
+      "carried_deficit": 0,
+      "remaining_daily_target": 0,
+      "outstanding_cumulative_deficit": 0,
+      "surplus_not_carried_forward": 0,
+      "independently_verified_count": 2,
+      "owner_confirmed_count": 0,
+      "urls": [
+        "https://mymoneymarketplace.com/heloc/draw-period/",
+        "https://mymoneymarketplace.com/real-estate-financing/dscr-loans/"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "daily_target": 2,
+      "deployed_article_count": 0,
+      "carried_deficit": 0,
+      "remaining_daily_target": 2,
+      "outstanding_cumulative_deficit": 2,
+      "surplus_not_carried_forward": 0,
+      "independently_verified_count": 0,
+      "owner_confirmed_count": 0,
+      "urls": []
+    },
+    {
+      "date": "2026-12-10",
+      "daily_target": 2,
+      "deployed_article_count": 4,
+      "carried_deficit": 2,
+      "remaining_daily_target": 0,
+      "outstanding_cumulative_deficit": 0,
+      "surplus_not_carried_forward": 0,
+      "independently_verified_count": 4,
+      "owner_confirmed_count": 0,
+      "urls": [
+        "https://mymoneymarketplace.com/heloc/closing-costs/",
+        "https://mymoneymarketplace.com/heloc/documents-checklist/",
+        "https://mymoneymarketplace.com/business-loans/documents-checklist/",
+        "https://mymoneymarketplace.com/real-estate-financing/rental-property-cash-flow/"
+      ]
+    }
+  ]
+}
