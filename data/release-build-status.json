@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-10-publication-reliability",
+  "request_id": "2026-12-11-business-equity-and-flip-budget",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-10",
+  "publication_date": "2026-12-11",
   "result": "passed",
-  "article_count": 0,
-  "calculator_count": 1,
+  "article_count": 2,
+  "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 150,
+  "sitemap_count": 152,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,9 +27,23 @@
   },
   "discovery": [
     {
-      "path": "/calculators/home-equity-loan/",
-      "hub": "/calculators/",
-      "contextual_inbound": []
+      "path": "/heloc/business-use/",
+      "hub": "/heloc/",
+      "contextual_inbound": [
+        "/heloc/documents-checklist/",
+        "/heloc/draw-period/",
+        "/heloc/rates/",
+        "/real-estate-financing/fix-and-flip-loans/"
+      ]
+    },
+    {
+      "path": "/real-estate-financing/fix-and-flip-loans/",
+      "hub": "/real-estate-financing/",
+      "contextual_inbound": [
+        "/heloc/business-use/",
+        "/real-estate-financing/dscr-loans/",
+        "/real-estate-financing/rental-property-cash-flow/"
+      ]
     }
   ]
 }
