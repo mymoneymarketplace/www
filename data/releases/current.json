@@ -1,12 +1,13 @@
 {
-  "id": "2026-12-10-publication-reliability",
-  "publication_date": "2026-12-10",
-  "maintenance": true,
-  "articles": [],
-  "trust_pages": [],
-  "calculator_pages": [
+  "id": "2026-12-11-business-equity-and-flip-budget",
+  "publication_date": "2026-12-11",
+  "articles": [
     {
-      "module": "content/pages/calculators-home-equity-loan.js"
+      "module": "content/pages/heloc-business-use.js"
+    },
+    {
+      "module": "content/pages/fix-and-flip-loans.js"
     }
-  ]
+  ],
+  "trust_pages": []
 }

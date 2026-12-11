@@ -156,3 +156,8 @@ module.exports.body += "<p>Explore our <a href=\"/heloc/rates/\">2027 HELOC rate
 module.exports.category.guides.push({"href":"/heloc/draw-period/","title":"HELOC draw and repayment periods","desc":"Plan for payment changes before the line stops accepting new draws."});
 module.exports.related.push({"href":"/heloc/draw-period/","title":"HELOC draw and repayment periods","desc":"Plan for payment changes before the line stops accepting new draws."});
 module.exports.body += '<p>For a worked example of payment changes, read our <a href="/heloc/draw-period/">HELOC draw and repayment periods guide</a>.</p>';
+
+module.exports.body += "\n<p>For a separate household and operating-business cash forecast, see our <a href=\"/heloc/business-use/\">HELOC business-use risk worksheet</a>.</p>\n";
+module.exports.modified = "2026-12-11";
+
+module.exports.category.guides.unshift({"href":"/heloc/business-use/","title":"Using a HELOC for a business","desc":"Test a business cash gap against the household repayment budget."});
