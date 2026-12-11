@@ -85,3 +85,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "\n<p>If the property is being acquired for renovation and resale instead of stabilized rental income, compare the <a href=\"/real-estate-financing/fix-and-flip-loans/\">fix-and-flip budget and draw schedule</a> before assuming a rental loan fits.</p>\n";
+module.exports.modified = "2026-12-11";

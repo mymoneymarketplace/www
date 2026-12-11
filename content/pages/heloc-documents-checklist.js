@@ -100,3 +100,6 @@ module.exports = {
     { href: '/calculators/heloc/', title: 'HELOC borrowing calculator', desc: 'Explore a borrowing scenario before applying.' },
   ],
 };
+
+module.exports.body += "\n<p>If borrowing for business expenses, document the permitted purpose and separate business and household projections using the <a href=\"/heloc/business-use/\">business-use risk worksheet</a>.</p>\n";
+module.exports.modified = "2026-12-11";

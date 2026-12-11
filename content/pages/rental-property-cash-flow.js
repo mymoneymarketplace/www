@@ -124,3 +124,6 @@ module.exports = {
     { href: '/resources/', title: 'Financial education resources', desc: 'Explore related guides and practical borrowing tools.' },
   ],
 };
+
+module.exports.body += "\n<p>For an investment planned for resale rather than recurring rent, our <a href=\"/real-estate-financing/fix-and-flip-loans/\">fix-and-flip loan guide</a> separates rehab, carrying and exit expenses from the loan commitment.</p>\n";
+module.exports.modified = "2026-12-11";

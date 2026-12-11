@@ -95,3 +95,6 @@ module.exports = {
 
 module.exports.related.push({"href":"/real-estate-financing/dscr-loans/","title":"DSCR rental property loans","desc":"Understand qualifying rent, cash flow and the investor loan file."});
 module.exports.body = module.exports.body.replace('Check a deal in seconds with our <a href="/calculators/dscr/">DSCR calculator</a>.','For a deeper look at underwriting and actual cash flow, read our <a href="/real-estate-financing/dscr-loans/">DSCR rental property loan guide</a>. Check the coverage with our <a href="/calculators/dscr/">DSCR calculator</a>.');
+
+module.exports.body += "\n<p>For a detailed purchase, rehab, draw-timing and sale budget, see our <a href=\"/real-estate-financing/fix-and-flip-loans/\">fix-and-flip financing guide</a>.</p>\n";
+module.exports.modified = "2026-12-11";

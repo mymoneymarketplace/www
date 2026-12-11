@@ -80,3 +80,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "\n<p>Business owners should also compare the timing of customer collections with contract draw and repayment conditions; see the <a href=\"/heloc/business-use/\">business-use worksheet</a>.</p>\n";
+module.exports.modified = "2026-12-11";

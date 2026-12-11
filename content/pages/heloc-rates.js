@@ -97,3 +97,6 @@ module.exports = {
 };
 
 module.exports.body += '<p>To isolate the effect of principal payments even when rates stay unchanged, see our <a href="/heloc/draw-period/">draw-period and repayment-period examples</a>.</p>';
+
+module.exports.body += "\n<p>If a line is intended for an operating company, our <a href=\"/heloc/business-use/\">business-use risk worksheet</a> compares payment changes with a separate household budget.</p>\n";
+module.exports.modified = "2026-12-11";
