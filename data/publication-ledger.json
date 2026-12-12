@@ -235,11 +235,11 @@
         "url": "https://github.com/mymoneymarketplace/www/actions/runs/48995520297"
       },
       "public_verification": {
-        "status": "unavailable",
-        "http_status": null,
-        "canonical": null,
-        "verified_at": null,
-        "evidence": "Pages build and deploy completed successfully for the exact merge SHA. Independent GET attempted after deployment; local curl returned DNS resolution error 6 (no HTTP response), web retrieval also unavailable. Public canonical, heading, image and sitemap not independently verified. Repository preparation validated rendered metadata, discovery and sitemap."
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/appraisal-and-home-value/",
+        "verified_at": "2026-12-12T22:05:56Z",
+        "evidence": "Evening recovery: direct public GET returned HTTP 200 with exact H1, matching self-canonical, 1143 article words, December 12 date present, Resources and category links, and inclusion in live 154-URL sitemap. Hero image /assets/img/heloc-requirements-960.webp returned HTTP 200. Full visual rendering not repeated. Timestamp is record time after direct checks."
       },
       "pull_request": "https://github.com/mymoneymarketplace/www/pull/16",
       "target_query": "HELOC appraisal and home value"
@@ -257,11 +257,11 @@
         "url": "https://github.com/mymoneymarketplace/www/actions/runs/48995520297"
       },
       "public_verification": {
-        "status": "unavailable",
-        "http_status": null,
-        "canonical": null,
-        "verified_at": null,
-        "evidence": "Pages build and deploy completed successfully for the exact merge SHA. Independent GET attempted after deployment; local curl returned DNS resolution error 6 (no HTTP response), web retrieval also unavailable. Public canonical, heading, image and sitemap not independently verified. Repository preparation validated rendered metadata, discovery and sitemap."
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/line-of-credit-vs-term-loan/",
+        "verified_at": "2026-12-12T22:05:56Z",
+        "evidence": "Evening recovery: direct public GET returned HTTP 200 with exact H1, matching self-canonical, 1209 article words, December 12 date present, Resources and category links, and inclusion in live 154-URL sitemap. Hero image /assets/img/line-of-credit-960.webp returned HTTP 200. Full visual rendering not repeated. Timestamp is record time after direct checks."
       },
       "pull_request": "https://github.com/mymoneymarketplace/www/pull/16",
       "target_query": "business line of credit vs term loan"
