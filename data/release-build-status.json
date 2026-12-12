@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-11-business-equity-and-flip-budget",
+  "request_id": "2026-12-12-valuation-and-business-credit",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-11",
+  "publication_date": "2026-12-12",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 152,
+  "sitemap_count": 154,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,22 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/heloc/business-use/",
+      "path": "/heloc/appraisal-and-home-value/",
       "hub": "/heloc/",
       "contextual_inbound": [
+        "/heloc/closing-costs/",
         "/heloc/documents-checklist/",
-        "/heloc/draw-period/",
-        "/heloc/rates/",
-        "/real-estate-financing/fix-and-flip-loans/"
+        "/heloc/requirements/"
       ]
     },
     {
-      "path": "/real-estate-financing/fix-and-flip-loans/",
-      "hub": "/real-estate-financing/",
+      "path": "/business-loans/line-of-credit-vs-term-loan/",
+      "hub": "/business-loans/",
       "contextual_inbound": [
+        "/business-loans/documents-checklist/",
         "/heloc/business-use/",
-        "/real-estate-financing/dscr-loans/",
-        "/real-estate-financing/rental-property-cash-flow/"
+        "/line-of-credit/"
       ]
     }
   ]
