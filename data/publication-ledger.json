@@ -221,6 +221,50 @@
       },
       "pull_request": "https://github.com/mymoneymarketplace/www/pull/15",
       "target_query": "fix and flip loan budget and rehab draws"
+    },
+    {
+      "type": "article",
+      "path": "/heloc/appraisal-and-home-value/",
+      "url": "https://mymoneymarketplace.com/heloc/appraisal-and-home-value/",
+      "title": "HELOC Appraisals and Home Value: What to Expect in 2027",
+      "actual_publication_date": "2026-12-12",
+      "production_commit": "f2e598ad1e0b48a7e3e235274e7ff26b0fd072da",
+      "deployment": {
+        "status": "success",
+        "run_id": "48995520297",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/48995520297"
+      },
+      "public_verification": {
+        "status": "unavailable",
+        "http_status": null,
+        "canonical": null,
+        "verified_at": null,
+        "evidence": "Pages build and deploy completed successfully for the exact merge SHA. Independent GET attempted after deployment; local curl returned DNS resolution error 6 (no HTTP response), web retrieval also unavailable. Public canonical, heading, image and sitemap not independently verified. Repository preparation validated rendered metadata, discovery and sitemap."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/16",
+      "target_query": "HELOC appraisal and home value"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/line-of-credit-vs-term-loan/",
+      "url": "https://mymoneymarketplace.com/business-loans/line-of-credit-vs-term-loan/",
+      "title": "Business Line of Credit vs. Term Loan: A 2027 Cash-Flow Comparison",
+      "actual_publication_date": "2026-12-12",
+      "production_commit": "f2e598ad1e0b48a7e3e235274e7ff26b0fd072da",
+      "deployment": {
+        "status": "success",
+        "run_id": "48995520297",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/48995520297"
+      },
+      "public_verification": {
+        "status": "unavailable",
+        "http_status": null,
+        "canonical": null,
+        "verified_at": null,
+        "evidence": "Pages build and deploy completed successfully for the exact merge SHA. Independent GET attempted after deployment; local curl returned DNS resolution error 6 (no HTTP response), web retrieval also unavailable. Public canonical, heading, image and sitemap not independently verified. Repository preparation validated rendered metadata, discovery and sitemap."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/16",
+      "target_query": "business line of credit vs term loan"
     }
   ]
 }

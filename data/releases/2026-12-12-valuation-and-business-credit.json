@@ -1,0 +1,72 @@
+{
+  "release_id": "2026-12-12-valuation-and-business-credit",
+  "date": "2026-12-12",
+  "daily_target": 2,
+  "actual_deployed": 2,
+  "actual_live_verified": 0,
+  "ledger_total": 12,
+  "qa": {
+    "initial_run": "48995369184",
+    "initial_failure": "Two historical ledger tests assumed the evolving publication snapshot stopped on December 10",
+    "corrected_run": "48995465231",
+    "result": "passed",
+    "new_critical_or_high_findings": 0,
+    "sitemap_count": 154,
+    "scope": "Two article modules, image licensing records, category/resources links, three contextual inbound links each, metadata, calculator and ledger tests; protected design unchanged"
+  },
+  "production_commit": "f2e598ad1e0b48a7e3e235274e7ff26b0fd072da",
+  "deployment": {
+    "status": "success",
+    "run_id": "48995520297",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/48995520297"
+  },
+  "articles": [
+    {
+      "type": "article",
+      "path": "/heloc/appraisal-and-home-value/",
+      "url": "https://mymoneymarketplace.com/heloc/appraisal-and-home-value/",
+      "title": "HELOC Appraisals and Home Value: What to Expect in 2027",
+      "actual_publication_date": "2026-12-12",
+      "production_commit": "f2e598ad1e0b48a7e3e235274e7ff26b0fd072da",
+      "deployment": {
+        "status": "success",
+        "run_id": "48995520297",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/48995520297"
+      },
+      "public_verification": {
+        "status": "unavailable",
+        "http_status": null,
+        "canonical": null,
+        "verified_at": null,
+        "evidence": "Pages build and deploy completed successfully for the exact merge SHA. Independent GET attempted after deployment; local curl returned DNS resolution error 6 (no HTTP response), web retrieval also unavailable. Public canonical, heading, image and sitemap not independently verified. Repository preparation validated rendered metadata, discovery and sitemap."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/16",
+      "target_query": "HELOC appraisal and home value"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/line-of-credit-vs-term-loan/",
+      "url": "https://mymoneymarketplace.com/business-loans/line-of-credit-vs-term-loan/",
+      "title": "Business Line of Credit vs. Term Loan: A 2027 Cash-Flow Comparison",
+      "actual_publication_date": "2026-12-12",
+      "production_commit": "f2e598ad1e0b48a7e3e235274e7ff26b0fd072da",
+      "deployment": {
+        "status": "success",
+        "run_id": "48995520297",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/48995520297"
+      },
+      "public_verification": {
+        "status": "unavailable",
+        "http_status": null,
+        "canonical": null,
+        "verified_at": null,
+        "evidence": "Pages build and deploy completed successfully for the exact merge SHA. Independent GET attempted after deployment; local curl returned DNS resolution error 6 (no HTTP response), web retrieval also unavailable. Public canonical, heading, image and sitemap not independently verified. Repository preparation validated rendered metadata, discovery and sitemap."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/16",
+      "target_query": "business line of credit vs term loan"
+    }
+  ],
+  "blocker": "Independent public HTTP verification unavailable: DNS resolution failure in local runtime and web retrieval inaccessible. Successful Pages deployment is recorded separately.",
+  "notes": "December 11 successful release reconciled before authoring. Historical test fixture pinned to December 10 with a separate validation of the full current snapshot. No new services or billing changes.",
+  "next_step": "Retry independent GET, canonical, heading, image and public sitemap verification of these exact two routes; do not recreate these deployed articles."
+}
