@@ -181,3 +181,6 @@ module.exports = {
   }
 ],
 };
+
+module.exports.body += "<p>Match the repayment forecast to the requested structure using our <a href=\"/business-loans/line-of-credit-vs-term-loan/\">business line of credit versus term loan comparison</a>.</p>";
+module.exports.modified = "2026-12-12";

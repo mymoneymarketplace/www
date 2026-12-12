@@ -103,3 +103,6 @@ module.exports = {
 
 module.exports.body += "\n<p>If borrowing for business expenses, document the permitted purpose and separate business and household projections using the <a href=\"/heloc/business-use/\">business-use risk worksheet</a>.</p>\n";
 module.exports.modified = "2026-12-11";
+
+module.exports.body += "<p>Before arranging an inspection or gathering property records, review the <a href=\"/heloc/appraisal-and-home-value/\">HELOC valuation process and low-appraisal examples</a>.</p>";
+module.exports.modified = "2026-12-12";

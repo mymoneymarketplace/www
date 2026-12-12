@@ -91,3 +91,7 @@ module.exports.modified = "2026-12-10";
 module.exports.sections.find(s => s.id === 'home-equity').items.unshift({"href":"/heloc/business-use/","title":"HELOC for Business Funding: 2027 Risk Worksheet","desc":"Model late receipts and household repayment separately.","image":"heloc-documents-checklist"});
 module.exports.sections.find(s => s.id === 'real-estate').items.unshift({"href":"/real-estate-financing/fix-and-flip-loans/","title":"2027 Fix-and-Flip Financing Budget","desc":"Compare acquisition, rehab draw timing and exit costs.","image":"cc-contractors"});
 module.exports.modified = "2026-12-11";
+
+module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/appraisal-and-home-value/","title":"HELOC appraisals and home value","desc":"See how a change in valuation affects the line limit.","image":"heloc-requirements"});
+module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/line-of-credit-vs-term-loan/","title":"Business line of credit vs. term loan","desc":"Compare seasonal borrowing and amortizing financing with examples.","image":"line-of-credit"});
+module.exports.modified = "2026-12-12";

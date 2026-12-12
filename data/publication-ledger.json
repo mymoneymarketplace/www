@@ -175,6 +175,52 @@
         "fetched_at": "2026-12-10T13:46:51.586276+00:00"
       },
       "pull_request": "https://github.com/mymoneymarketplace/www/pull/13"
+    },
+    {
+      "type": "article",
+      "path": "/heloc/business-use/",
+      "url": "https://mymoneymarketplace.com/heloc/business-use/",
+      "title": "Using a HELOC for a Business in 2027: A Cash-Flow Risk Worksheet",
+      "actual_publication_date": "2026-12-11",
+      "production_commit": "51b6a3d9b176b5b2b67f64142f45d3dc63cdf8ce",
+      "deployment": {
+        "status": "success",
+        "run_id": "48888951360",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/48888951360"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/business-use/",
+        "verified_at": "2026-12-11T22:28:26.185218+00:00",
+        "fetched_at": "2026-12-11T22:28:26.185218+00:00",
+        "evidence": "Independent public GET returned 200, exact H1 and canonical, 1124 words in main/article container, linked from Resources and category hub, present in 152-URL sitemap; image https://mymoneymarketplace.com/assets/img/resources-hero-960.webp returned 200 image/webp. Full visual browser QA not repeated."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/15",
+      "target_query": "HELOC for business use"
+    },
+    {
+      "type": "article",
+      "path": "/real-estate-financing/fix-and-flip-loans/",
+      "url": "https://mymoneymarketplace.com/real-estate-financing/fix-and-flip-loans/",
+      "title": "Fix-and-Flip Loans in 2027: Budget, Rehab Draws and Exit Risk",
+      "actual_publication_date": "2026-12-11",
+      "production_commit": "51b6a3d9b176b5b2b67f64142f45d3dc63cdf8ce",
+      "deployment": {
+        "status": "success",
+        "run_id": "48888951360",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/48888951360"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/real-estate-financing/fix-and-flip-loans/",
+        "verified_at": "2026-12-11T22:28:26.666045+00:00",
+        "fetched_at": "2026-12-11T22:28:26.666045+00:00",
+        "evidence": "Independent public GET returned 200, exact H1 and canonical, 1098 words in main/article container, linked from Resources and category hub, present in 152-URL sitemap; image https://mymoneymarketplace.com/assets/img/cc-contractors-960.webp returned 200 image/webp. Full visual browser QA not repeated."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/15",
+      "target_query": "fix and flip loan budget and rehab draws"
     }
   ]
 }
