@@ -9,7 +9,16 @@ const { execFileSync, spawnSync } = require('node:child_process');
 const {
   ORIGIN, easternDate, validateLedger, computeStatus, recordEntry,
 } = require('../scripts/publication-ledger');
-const productionLedger = require('../data/publication-ledger.json');
+const currentLedger = require('../data/publication-ledger.json');
+// Pin historical recovery assertions to their December 10 checkpoint; daily snapshots continue to grow.
+const productionLedger = { ...currentLedger, articles: currentLedger.articles.filter(a => a.actual_publication_date && a.actual_publication_date <= '2026-12-10') };
+test('the complete current production snapshot remains valid as new releases accumulate', () => {
+  assert.doesNotThrow(() => validateLedger(currentLedger));
+  const newestDate = currentLedger.articles.reduce((latest, a) => a.actual_publication_date && a.actual_publication_date > latest ? a.actual_publication_date : latest, currentLedger.start_date);
+  const status = computeStatus(currentLedger, { date: newestDate });
+  const expected = currentLedger.articles.filter(a => a.type === 'article' && a.deployment.status === 'success' && a.actual_publication_date >= currentLedger.start_date && a.actual_publication_date <= newestDate).length;
+  assert.equal(status.total_deployed_articles, expected);
+});
 
 const clone = value => JSON.parse(JSON.stringify(value));
 function entry(slug, date = '2026-12-07', changes = {}) {

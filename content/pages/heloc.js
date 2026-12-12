@@ -161,3 +161,6 @@ module.exports.body += "\n<p>For a separate household and operating-business cas
 module.exports.modified = "2026-12-11";
 
 module.exports.category.guides.unshift({"href":"/heloc/business-use/","title":"Using a HELOC for a business","desc":"Test a business cash gap against the household repayment budget."});
+
+module.exports.category.guides.unshift({"href":"/heloc/appraisal-and-home-value/","title":"HELOC appraisals and home value","desc":"See how a change in valuation affects the line limit."});
+module.exports.modified = "2026-12-12";

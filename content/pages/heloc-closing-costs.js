@@ -98,3 +98,6 @@ module.exports = {
     { href: '/calculators/heloc/', title: 'HELOC borrowing calculator', desc: 'Build a borrowing and payment scenario.' },
   ],
 };
+
+module.exports.body += "<p>Before paying a valuation fee, ask which method applies; see the <a href=\"/heloc/appraisal-and-home-value/\">HELOC appraisal guide</a> for questions to bring to the lender.</p>";
+module.exports.modified = "2026-12-12";

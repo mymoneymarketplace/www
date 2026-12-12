@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-11-business-equity-and-flip-budget",
-  "publication_date": "2026-12-11",
+  "id": "2026-12-12-valuation-and-business-credit",
+  "publication_date": "2026-12-12",
   "articles": [
     {
-      "module": "content/pages/heloc-business-use.js"
+      "module": "content/pages/heloc-appraisal-and-home-value.js"
     },
     {
-      "module": "content/pages/fix-and-flip-loans.js"
+      "module": "content/pages/business-line-of-credit-vs-term-loan.js"
     }
   ],
   "trust_pages": []

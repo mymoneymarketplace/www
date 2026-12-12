@@ -96,3 +96,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>For a separate business financing comparison, see our <a href=\"/business-loans/line-of-credit-vs-term-loan/\">revolving credit versus term loan cash-flow examples</a>.</p>";
+module.exports.modified = "2026-12-12";

@@ -77,3 +77,6 @@ module.exports = {
 module.exports.body += "<p>After reviewing eligibility, compare <a href=\"/heloc/rates/\">HELOC rates and costs</a> and the differences between a <a href=\"/heloc/heloc-vs-home-equity-loan/\">HELOC and a home equity loan</a>.</p>";
 
 module.exports.body += '<p>Before accepting a line, plan for <a href="/heloc/draw-period/">the transition from draw to repayment</a> as well as the initial approval requirements.</p>';
+
+module.exports.body += "<p>To see how the accepted property value changes your possible line, read our <a href=\"/heloc/appraisal-and-home-value/\">HELOC appraisal and valuation guide</a>.</p>";
+module.exports.modified = "2026-12-12";
