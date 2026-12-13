@@ -88,3 +88,6 @@ module.exports = {
 
 module.exports.body += "\n<p>If the property is being acquired for renovation and resale instead of stabilized rental income, compare the <a href=\"/real-estate-financing/fix-and-flip-loans/\">fix-and-flip budget and draw schedule</a> before assuming a rental loan fits.</p>\n";
 module.exports.modified = "2026-12-11";
+
+module.exports.body += "<p>When permanent rental financing is not yet feasible, compare a <a href=\"/real-estate-financing/bridge-loans/\">temporary bridge loan and its refinance exit risk</a> rather than assuming a replacement loan will be approved.</p>";
+module.exports.modified = '2026-12-13';

@@ -80,3 +80,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>If a valuation changes after the line has opened, review the <a href=\"/heloc/credit-line-freeze/\">guide to HELOC credit line restrictions</a> before relying on undrawn borrowing capacity.</p>";
+module.exports.modified = '2026-12-13';

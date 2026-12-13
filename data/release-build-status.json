@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-12-valuation-and-business-credit",
+  "request_id": "2026-12-13-heloc-freeze-bridge",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-12",
+  "publication_date": "2026-12-13",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 154,
+  "sitemap_count": 156,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,21 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/heloc/appraisal-and-home-value/",
+      "path": "/heloc/credit-line-freeze/",
       "hub": "/heloc/",
       "contextual_inbound": [
-        "/heloc/closing-costs/",
-        "/heloc/documents-checklist/",
+        "/heloc/appraisal-and-home-value/",
+        "/heloc/draw-period/",
         "/heloc/requirements/"
       ]
     },
     {
-      "path": "/business-loans/line-of-credit-vs-term-loan/",
-      "hub": "/business-loans/",
+      "path": "/real-estate-financing/bridge-loans/",
+      "hub": "/real-estate-financing/",
       "contextual_inbound": [
-        "/business-loans/documents-checklist/",
-        "/heloc/business-use/",
-        "/line-of-credit/"
+        "/real-estate-financing/dscr-loans/",
+        "/real-estate-financing/fix-and-flip-loans/",
+        "/real-estate-financing/rental-property-cash-flow/"
       ]
     }
   ]

@@ -95,3 +95,7 @@ module.exports.modified = "2026-12-11";
 module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/appraisal-and-home-value/","title":"HELOC appraisals and home value","desc":"See how a change in valuation affects the line limit.","image":"heloc-requirements"});
 module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/line-of-credit-vs-term-loan/","title":"Business line of credit vs. term loan","desc":"Compare seasonal borrowing and amortizing financing with examples.","image":"line-of-credit"});
 module.exports.modified = "2026-12-12";
+
+module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/credit-line-freeze/","title":"HELOC freeze or limit reduction","desc":"Prepare for restricted draws and understand notice rules.","image":"heloc-draw-period"});
+module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/real-estate-financing/bridge-loans/","title":"Real estate bridge loan exit planning","desc":"Budget temporary financing and stress-test repayment.","image":"real-estate-financing"});
+module.exports.modified = '2026-12-13';
