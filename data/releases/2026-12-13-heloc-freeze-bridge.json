@@ -1,0 +1,73 @@
+{
+  "release_id": "2026-12-13-heloc-freeze-bridge",
+  "date": "2026-12-13",
+  "daily_target": 2,
+  "actual_deployed": 2,
+  "actual_live_verified": 2,
+  "ledger_total": 14,
+  "qa": {
+    "run": "49130977520",
+    "result": "passed",
+    "tests_passed": 51,
+    "tests_failed": 0,
+    "new_critical_or_high_findings": 0,
+    "sitemap_count": 156,
+    "scope": "Two editorial articles, licensed existing image records, hub and Resources links, three contextual inbound links each; protected design unchanged"
+  },
+  "production_commit": "705716b06a9d857d57b1822d94b269a1d0ff514a",
+  "deployment": {
+    "status": "success",
+    "run_id": "49131031022",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/49131031022"
+  },
+  "articles": [
+    {
+      "type": "article",
+      "path": "/heloc/credit-line-freeze/",
+      "url": "https://mymoneymarketplace.com/heloc/credit-line-freeze/",
+      "title": "HELOC Freeze or Credit Limit Reduction: What to Do in 2027",
+      "actual_publication_date": "2026-12-13",
+      "production_commit": "705716b06a9d857d57b1822d94b269a1d0ff514a",
+      "deployment": {
+        "status": "success",
+        "run_id": "49131031022",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/49131031022"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/credit-line-freeze/",
+        "verified_at": "2026-12-13T15:59:26.220247+00:00",
+        "fetched_at": "2026-12-13T15:59:26.220247+00:00",
+        "evidence": "Independent public GET in existing remote HTTP environment returned 200, exact canonical and expected H1, actual publication date present; heloc-draw-period-960.webp returned HTTP 200 image/webp; public sitemap returned 200, contained both new URLs and 156 total URLs. Full visual rendering not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/17",
+      "target_query": "HELOC freeze or credit limit reduction"
+    },
+    {
+      "type": "article",
+      "path": "/real-estate-financing/bridge-loans/",
+      "url": "https://mymoneymarketplace.com/real-estate-financing/bridge-loans/",
+      "title": "Real Estate Bridge Loans in 2027: Costs, Maturity and Exit Plans",
+      "actual_publication_date": "2026-12-13",
+      "production_commit": "705716b06a9d857d57b1822d94b269a1d0ff514a",
+      "deployment": {
+        "status": "success",
+        "run_id": "49131031022",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/49131031022"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/real-estate-financing/bridge-loans/",
+        "verified_at": "2026-12-13T15:59:26.476490+00:00",
+        "fetched_at": "2026-12-13T15:59:26.476490+00:00",
+        "evidence": "Independent public GET in existing remote HTTP environment returned 200, exact canonical and expected H1, actual publication date present; real-estate-financing-960.webp returned HTTP 200 image/webp; public sitemap returned 200, contained both new URLs and 156 total URLs. Full visual rendering not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/17",
+      "target_query": "real estate bridge loan exit planning"
+    }
+  ],
+  "blocker": null,
+  "notes": "December 12 public verification already reconciled in authoritative ledger. Local DNS and web retrieval failed; independent GET succeeded in existing remote HTTP environment. One preparation run and one normal Pages deployment; no new billing changes."
+}
