@@ -83,3 +83,6 @@ module.exports = {
 
 module.exports.body += "\n<p>Business owners should also compare the timing of customer collections with contract draw and repayment conditions; see the <a href=\"/heloc/business-use/\">business-use worksheet</a>.</p>\n";
 module.exports.modified = "2026-12-11";
+
+module.exports.body += "<p>Even before a scheduled draw-period end, a lender may restrict further advances under applicable conditions. Read the <a href=\"/heloc/credit-line-freeze/\">HELOC freeze and limit reduction guide</a> for a separate liquidity worksheet.</p>";
+module.exports.modified = '2026-12-13';

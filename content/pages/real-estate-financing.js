@@ -98,3 +98,7 @@ module.exports.body = module.exports.body.replace('Check a deal in seconds with 
 
 module.exports.body += "\n<p>For a detailed purchase, rehab, draw-timing and sale budget, see our <a href=\"/real-estate-financing/fix-and-flip-loans/\">fix-and-flip financing guide</a>.</p>\n";
 module.exports.modified = "2026-12-11";
+
+module.exports.related.unshift({"href":"/real-estate-financing/bridge-loans/","title":"Real estate bridge loans","desc":"Compare costs, maturity and exit funding."});
+module.exports.body += "<p>For a worked temporary financing budget, see the <a href=\"/real-estate-financing/bridge-loans/\">real estate bridge loan exit guide</a>.</p>";
+module.exports.modified = '2026-12-13';

@@ -164,3 +164,6 @@ module.exports.category.guides.unshift({"href":"/heloc/business-use/","title":"U
 
 module.exports.category.guides.unshift({"href":"/heloc/appraisal-and-home-value/","title":"HELOC appraisals and home value","desc":"See how a change in valuation affects the line limit."});
 module.exports.modified = "2026-12-12";
+
+module.exports.category.guides.unshift({"href":"/heloc/credit-line-freeze/","title":"HELOC freeze or limit reduction","desc":"Understand restricted draws and make a liquidity backup plan."});
+module.exports.modified = '2026-12-13';

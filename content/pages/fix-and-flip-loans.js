@@ -84,3 +84,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>For projects whose main risk is a short-term maturity rather than rehab draws, the <a href=\"/real-estate-financing/bridge-loans/\">bridge loan cost and exit guide</a> includes separate sale and refinance scenarios.</p>";
+module.exports.modified = '2026-12-13';

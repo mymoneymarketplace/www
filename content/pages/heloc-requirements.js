@@ -80,3 +80,6 @@ module.exports.body += '<p>Before accepting a line, plan for <a href="/heloc/dra
 
 module.exports.body += "<p>To see how the accepted property value changes your possible line, read our <a href=\"/heloc/appraisal-and-home-value/\">HELOC appraisal and valuation guide</a>.</p>";
 module.exports.modified = "2026-12-12";
+
+module.exports.body += "<p>Qualification at opening does not assure indefinite access to unused credit. Learn how a <a href=\"/heloc/credit-line-freeze/\">HELOC freeze or reduction</a> differs from the scheduled repayment transition.</p>";
+module.exports.modified = '2026-12-13';

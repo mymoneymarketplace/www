@@ -127,3 +127,6 @@ module.exports = {
 
 module.exports.body += "\n<p>For an investment planned for resale rather than recurring rent, our <a href=\"/real-estate-financing/fix-and-flip-loans/\">fix-and-flip loan guide</a> separates rehab, carrying and exit expenses from the loan commitment.</p>\n";
 module.exports.modified = "2026-12-11";
+
+module.exports.body += "<p>If the rental currently has temporary financing, include its payoff date in the budget. The <a href=\"/real-estate-financing/bridge-loans/\">bridge financing guide</a> shows how a lower accepted valuation can create a refinance shortfall.</p>";
+module.exports.modified = '2026-12-13';
