@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-14-business-cash-flow-guarantees",
+  "publication_date": "2026-12-14",
+  "production_commit": "8e6301f9950669952f2e09eb580e87064396c3f3",
+  "pull_request": "https://github.com/mymoneymarketplace/www/pull/18",
+  "preparation": {
+    "status": "success",
+    "run_id": "49329072820",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/49329072820",
+    "tests_passed": 51,
+    "new_blocking_findings": 0
+  },
+  "deployment": {
+    "status": "success",
+    "run_id": "49329232266",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/49329232266"
+  },
+  "public_sitemap": {
+    "http_status": 200,
+    "url": "https://mymoneymarketplace.com/sitemap.xml",
+    "count": 158
+  },
+  "articles": [
+    {
+      "type": "article",
+      "path": "/business-loans/cash-flow-forecast/",
+      "url": "https://mymoneymarketplace.com/business-loans/cash-flow-forecast/",
+      "title": "Business Loan Cash Flow Forecast: A 2027 Borrowing Worksheet",
+      "actual_publication_date": "2026-12-14",
+      "production_commit": "8e6301f9950669952f2e09eb580e87064396c3f3",
+      "deployment": {
+        "status": "success",
+        "run_id": "49329232266",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/49329232266"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/cash-flow-forecast/",
+        "verified_at": "2026-12-14T16:02:23.020217+00:00",
+        "fetched_at": "2026-12-14T16:02:23.020217+00:00",
+        "evidence": "Independent public GET returned HTTP 200, exact canonical and expected H1, 1282 main text words, December 14 date present, image /assets/img/resources-960.webp HTTP 200 image/webp, present in 158-URL public sitemap (HTTP 200). Full visual browser QA not repeated."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/18",
+      "target_query": "business loan cash flow forecast"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/personal-guarantee/",
+      "url": "https://mymoneymarketplace.com/business-loans/personal-guarantee/",
+      "title": "Business Loan Personal Guarantees: What to Check Before Signing",
+      "actual_publication_date": "2026-12-14",
+      "production_commit": "8e6301f9950669952f2e09eb580e87064396c3f3",
+      "deployment": {
+        "status": "success",
+        "run_id": "49329232266",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/49329232266"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/personal-guarantee/",
+        "verified_at": "2026-12-14T16:02:23.316504+00:00",
+        "fetched_at": "2026-12-14T16:02:23.316504+00:00",
+        "evidence": "Independent public GET returned HTTP 200, exact canonical and expected H1, 1333 main text words, December 14 date present, image /assets/img/sba-business-acquisition-960.webp HTTP 200 image/webp, present in 158-URL public sitemap (HTTP 200). Full visual browser QA not repeated."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/18",
+      "target_query": "business loan personal guarantee"
+    }
+  ],
+  "notes": [
+    "Initial preparation failed image license allowlist; replaced Pexels image with existing registered CC0 photograph, then preparation passed.",
+    "Local DNS failed; public verification performed by existing remote HTTP environment."
+  ]
+}
