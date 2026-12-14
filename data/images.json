@@ -2348,7 +2348,8 @@
     "height": 640,
     "alt": "Man in a blue shirt taking handwritten notes in a notebook beside his laptop",
     "pages": [
-      "/resources/"
+      "/resources/",
+      "/business-loans/cash-flow-forecast/"
     ],
     "source": "openverse",
     "source_id": "f57581bd-d04a-4ada-b4df-937a637c4dd1",
@@ -2450,8 +2451,7 @@
     "height": 1066,
     "alt": "Desktop computer showing a financial line graph on a modern office desk with plants",
     "pages": [
-      "/sba-loans/accounting/",
-      "/business-loans/cash-flow-forecast/"
+      "/sba-loans/accounting/"
     ],
     "source": "pexels",
     "source_id": "572056",

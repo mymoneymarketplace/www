@@ -18,7 +18,7 @@ module.exports = {
   ],
   "published": "2026-12-14",
   "modified": "2026-12-14",
-  "image": "sba-accounting",
+  "image": "resources",
   "takeaways": [
     "Forecast collections rather than invoiced sales.",
     "Include existing and proposed debt payments, taxes and owner withdrawals.",

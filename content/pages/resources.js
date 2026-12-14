@@ -100,5 +100,5 @@ module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/he
 module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/real-estate-financing/bridge-loans/","title":"Real estate bridge loan exit planning","desc":"Budget temporary financing and stress-test repayment.","image":"real-estate-financing"});
 module.exports.modified = '2026-12-13';
 
-module.exports.sections.find(s=>s.id==='business').items.unshift(...[{"href":"/business-loans/cash-flow-forecast/","title":"Business loan cash flow forecast","desc":"Model receipts, debt payments and cash reserves before borrowing.","image":"sba-accounting"},{"href":"/business-loans/personal-guarantee/","title":"Business loan personal guarantees","desc":"Understand the scope of a guarantee, collateral and possible release.","image":"sba-business-acquisition"}]);
+module.exports.sections.find(s=>s.id==='business').items.unshift(...[{"href":"/business-loans/cash-flow-forecast/","title":"Business loan cash flow forecast","desc":"Model receipts, debt payments and cash reserves before borrowing.","image":"resources"},{"href":"/business-loans/personal-guarantee/","title":"Business loan personal guarantees","desc":"Understand the scope of a guarantee, collateral and possible release.","image":"sba-business-acquisition"}]);
 module.exports.modified = '2026-12-14';
