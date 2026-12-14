@@ -184,3 +184,6 @@ module.exports = {
 
 module.exports.body += "<p>Match the repayment forecast to the requested structure using our <a href=\"/business-loans/line-of-credit-vs-term-loan/\">business line of credit versus term loan comparison</a>.</p>";
 module.exports.modified = "2026-12-12";
+
+module.exports.body += "<p>Before committing to financing, build a <a href=\"/business-loans/cash-flow-forecast/\">business loan cash flow forecast</a> to test payment timing and review the <a href=\"/business-loans/personal-guarantee/\">personal guarantee guide</a> to understand which obligations may extend beyond the business.</p>";
+module.exports.modified = "2026-12-14";

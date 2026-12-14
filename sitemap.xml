@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://mymoneymarketplace.com/resources/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -331,14 +331,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://mymoneymarketplace.com/business-loans/cash-flow-forecast/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mymoneymarketplace.com/business-loans/documents-checklist/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://mymoneymarketplace.com/business-loans/line-of-credit-vs-term-loan/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mymoneymarketplace.com/business-loans/personal-guarantee/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -824,7 +836,7 @@
   </url>
   <url>
     <loc>https://mymoneymarketplace.com/heloc/business-use/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
