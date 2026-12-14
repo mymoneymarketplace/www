@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-13-heloc-freeze-bridge",
-  "publication_date": "2026-12-13",
+  "id": "2026-12-14-business-cash-flow-guarantees",
+  "publication_date": "2026-12-14",
   "articles": [
     {
-      "module": "content/pages/heloc-credit-line-freeze.js"
+      "module": "content/pages/business-cash-flow-forecast.js"
     },
     {
-      "module": "content/pages/real-estate-bridge-loans.js"
+      "module": "content/pages/business-personal-guarantee.js"
     }
   ],
   "trust_pages": []

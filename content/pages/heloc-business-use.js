@@ -99,3 +99,6 @@ module.exports = {
 
 module.exports.body += "<p>For a separate business financing comparison, see our <a href=\"/business-loans/line-of-credit-vs-term-loan/\">revolving credit versus term loan cash-flow examples</a>.</p>";
 module.exports.modified = "2026-12-12";
+
+module.exports.body += "<p>Before committing to financing, build a <a href=\"/business-loans/cash-flow-forecast/\">business loan cash flow forecast</a> to test payment timing and review the <a href=\"/business-loans/personal-guarantee/\">personal guarantee guide</a> to understand which obligations may extend beyond the business.</p>";
+module.exports.modified = "2026-12-14";
