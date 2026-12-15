@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-15-resubordination-construction",
+  "publication_date": "2026-12-15",
+  "production_commit": "d38fcddab1efd72e9f3ab95ec2e1ce4dc4efc096",
+  "pull_request": "https://github.com/mymoneymarketplace/www/pull/19",
+  "preparation": {
+    "status": "success",
+    "run_id": "49584360610",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/49584360610",
+    "tests_passed": 51,
+    "new_blocking_findings": 0
+  },
+  "deployment": {
+    "status": "success",
+    "run_id": "49584525596",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/49584525596"
+  },
+  "articles": [
+    {
+      "type": "article",
+      "path": "/heloc/refinance-subordination/",
+      "url": "https://mymoneymarketplace.com/heloc/refinance-subordination/",
+      "title": "Refinancing Your Mortgage With an Existing HELOC: A 2027 Guide",
+      "actual_publication_date": "2026-12-15",
+      "production_commit": "d38fcddab1efd72e9f3ab95ec2e1ce4dc4efc096",
+      "deployment": {
+        "status": "success",
+        "run_id": "49584525596",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/49584525596"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/refinance-subordination/",
+        "verified_at": "2026-12-15T16:06:13.355073+00:00",
+        "fetched_at": "2026-12-15T16:06:13.355073+00:00",
+        "evidence": "Independent public GET after successful Pages deployment returned HTTP 200, exact canonical and expected H1 and body section, actual publication date present, Open Graph WebP image /assets/img/heloc-heloc-vs-cash-out-refinance-960.webp returned HTTP 200 image/webp; live sitemap contained both URLs and 160 total URLs. Full visual browser QA not repeated."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/19",
+      "target_query": "HELOC refinance subordination"
+    },
+    {
+      "type": "article",
+      "path": "/real-estate-financing/construction-loans/",
+      "url": "https://mymoneymarketplace.com/real-estate-financing/construction-loans/",
+      "title": "Ground-Up Construction Loans in 2027: Draws, Budget and Exit Planning",
+      "actual_publication_date": "2026-12-15",
+      "production_commit": "d38fcddab1efd72e9f3ab95ec2e1ce4dc4efc096",
+      "deployment": {
+        "status": "success",
+        "run_id": "49584525596",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/49584525596"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/real-estate-financing/construction-loans/",
+        "verified_at": "2026-12-15T16:06:13.639024+00:00",
+        "fetched_at": "2026-12-15T16:06:13.639024+00:00",
+        "evidence": "Independent public GET after successful Pages deployment returned HTTP 200, exact canonical and expected H1 and body section, actual publication date present, Open Graph WebP image /assets/img/cc-construction-workers-960.webp returned HTTP 200 image/webp; live sitemap contained both URLs and 160 total URLs. Full visual browser QA not repeated."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/19",
+      "target_query": "ground-up construction loan draw planning"
+    }
+  ],
+  "public_sitemap": {
+    "status": 200,
+    "count": 160,
+    "verified_at": "2026-12-15T16:06:13.992962+00:00",
+    "url": "https://mymoneymarketplace.com/sitemap.xml",
+    "contains_all_new_urls": true
+  },
+  "trust_pages": [],
+  "notes": [
+    "Initial preparation failed because an affiliated source link lacked required rel attributes; removed redundant source link, preserved disclosed CTA, then rebuilt successfully.",
+    "Full visual browser QA not repeated; reused licensed CC0 assets."
+  ]
+}
