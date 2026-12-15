@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-14-business-cash-flow-guarantees",
+  "request_id": "2026-12-15-resubordination-construction",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-14",
+  "publication_date": "2026-12-15",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 158,
+  "sitemap_count": 160,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,22 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/business-loans/cash-flow-forecast/",
-      "hub": "/business-loans/",
+      "path": "/heloc/refinance-subordination/",
+      "hub": "/heloc/",
       "contextual_inbound": [
-        "/business-loans/documents-checklist/",
-        "/business-loans/line-of-credit-vs-term-loan/",
-        "/business-loans/personal-guarantee/",
-        "/heloc/business-use/"
+        "/heloc/closing-costs/",
+        "/heloc/heloc-vs-cash-out-refinance/",
+        "/heloc/heloc-vs-home-equity-loan/"
       ]
     },
     {
-      "path": "/business-loans/personal-guarantee/",
-      "hub": "/business-loans/",
+      "path": "/real-estate-financing/construction-loans/",
+      "hub": "/real-estate-financing/",
       "contextual_inbound": [
-        "/business-loans/documents-checklist/",
-        "/business-loans/line-of-credit-vs-term-loan/",
-        "/heloc/business-use/"
+        "/real-estate-financing/bridge-loans/",
+        "/real-estate-financing/fix-and-flip-loans/",
+        "/real-estate-financing/rental-property-cash-flow/"
       ]
     }
   ]
