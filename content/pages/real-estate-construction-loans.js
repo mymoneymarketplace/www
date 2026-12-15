@@ -54,12 +54,6 @@ module.exports = {
       "publisher": "Office of the Comptroller of the Currency",
       "url": "https://www.occ.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/index-commercial-real-estate-lending.html",
       "accessed": "2026-12-15"
-    },
-    {
-      "title": "New Construction Loans",
-      "publisher": "FundRock Capital (affiliated financing resource)",
-      "url": "https://fundrockcapital.com/programs/new-construction",
-      "accessed": "2026-12-15"
     }
   ],
   "related": [
