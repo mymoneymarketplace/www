@@ -102,3 +102,6 @@ module.exports.modified = '2026-12-13';
 
 module.exports.sections.find(s=>s.id==='business').items.unshift(...[{"href":"/business-loans/cash-flow-forecast/","title":"Business loan cash flow forecast","desc":"Model receipts, debt payments and cash reserves before borrowing.","image":"resources"},{"href":"/business-loans/personal-guarantee/","title":"Business loan personal guarantees","desc":"Understand the scope of a guarantee, collateral and possible release.","image":"sba-business-acquisition"}]);
 module.exports.modified = '2026-12-14';
+
+module.exports.sections.find(s => s.id === 'home-equity').items.unshift({"href":"/heloc/refinance-subordination/","title":"Refinancing with an existing HELOC","desc":"Compare keeping, closing or paying off a second lien and prepare for subordination."});
+module.exports.sections.find(s => s.id === 'real-estate').items.unshift({"href":"/real-estate-financing/construction-loans/","title":"Ground-up construction loan draw planning","desc":"Build a cost-to-complete budget and model delayed draws and exit funding."});

@@ -167,3 +167,7 @@ module.exports.modified = "2026-12-12";
 
 module.exports.category.guides.unshift({"href":"/heloc/credit-line-freeze/","title":"HELOC freeze or limit reduction","desc":"Understand restricted draws and make a liquidity backup plan."});
 module.exports.modified = '2026-12-13';
+
+module.exports.body += "<p>When replacing your first mortgage while keeping a home equity line, read our guide to <a href=\"/heloc/refinance-subordination/\">refinancing with an existing HELOC</a>.</p>";
+module.exports.modified = '2026-12-15';
+module.exports.category.guides.unshift({"href":"/heloc/refinance-subordination/","title":"Refinancing with an existing HELOC","desc":"Compare keeping, closing or paying off a second lien and prepare for subordination."});

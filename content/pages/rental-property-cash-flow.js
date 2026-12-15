@@ -130,3 +130,6 @@ module.exports.modified = "2026-12-11";
 
 module.exports.body += "<p>If the rental currently has temporary financing, include its payoff date in the budget. The <a href=\"/real-estate-financing/bridge-loans/\">bridge financing guide</a> shows how a lower accepted valuation can create a refinance shortfall.</p>";
 module.exports.modified = '2026-12-13';
+
+module.exports.body += "<p>When rental income depends on a property still being built, the <a href=\"/real-estate-financing/construction-loans/\">ground-up construction draw and budget guide</a> covers the pre-occupancy funding gap.</p>";
+module.exports.modified = '2026-12-15';

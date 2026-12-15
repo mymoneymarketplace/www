@@ -68,3 +68,6 @@ module.exports = {
 
 // December 2026 HELOC editorial integration
 module.exports.body += "<p>Keeping your first mortgage may also be possible with a lump-sum equity loan. Read our <a href=\"/heloc/heloc-vs-home-equity-loan/\">HELOC versus home equity loan comparison</a> and <a href=\"/heloc/rates/\">guide to HELOC pricing</a>.</p>";
+
+module.exports.body += "<p>If you already have a line and want to refinance the first mortgage, the lien priority creates a separate decision. See <a href=\"/heloc/refinance-subordination/\">refinancing with an existing HELOC</a>.</p>";
+module.exports.modified = '2026-12-15';
