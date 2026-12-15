@@ -101,3 +101,6 @@ module.exports = {
 
 module.exports.body += "<p>Before paying a valuation fee, ask which method applies; see the <a href=\"/heloc/appraisal-and-home-value/\">HELOC appraisal guide</a> for questions to bring to the lender.</p>";
 module.exports.modified = "2026-12-12";
+
+module.exports.body += "<p>When a line stays open through a first-mortgage refinance, ask whether a separate subordination charge applies; see <a href=\"/heloc/refinance-subordination/\">refinancing with an existing HELOC</a>.</p>";
+module.exports.modified = '2026-12-15';

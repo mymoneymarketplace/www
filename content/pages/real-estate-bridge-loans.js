@@ -83,3 +83,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>For financing the actual build rather than bridging a completed property, see the <a href=\"/real-estate-financing/construction-loans/\">ground-up construction draw and budget guide</a>.</p>";
+module.exports.modified = '2026-12-15';

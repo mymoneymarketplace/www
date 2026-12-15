@@ -87,3 +87,6 @@ module.exports = {
 
 module.exports.body += "<p>For projects whose main risk is a short-term maturity rather than rehab draws, the <a href=\"/real-estate-financing/bridge-loans/\">bridge loan cost and exit guide</a> includes separate sale and refinance scenarios.</p>";
 module.exports.modified = '2026-12-13';
+
+module.exports.body += "<p>A new build has different permit, site and completion risks from a renovation. Compare the <a href=\"/real-estate-financing/construction-loans/\">ground-up construction draw and budget guide</a>.</p>";
+module.exports.modified = '2026-12-15';

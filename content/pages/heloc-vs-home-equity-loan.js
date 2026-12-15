@@ -111,3 +111,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>An existing second lien can complicate replacing the first mortgage. Learn about <a href=\"/heloc/refinance-subordination/\">refinancing with an existing HELOC</a>.</p>";
+module.exports.modified = '2026-12-15';
