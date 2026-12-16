@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-15-resubordination-construction",
+  "request_id": "2026-12-16-fixed-rate-equipment",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-15",
+  "publication_date": "2026-12-16",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 160,
+  "sitemap_count": 162,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,21 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/heloc/refinance-subordination/",
+      "path": "/heloc/fixed-rate-conversion/",
       "hub": "/heloc/",
       "contextual_inbound": [
-        "/heloc/closing-costs/",
-        "/heloc/heloc-vs-cash-out-refinance/",
-        "/heloc/heloc-vs-home-equity-loan/"
+        "/heloc/draw-period/",
+        "/heloc/heloc-vs-home-equity-loan/",
+        "/heloc/rates/"
       ]
     },
     {
-      "path": "/real-estate-financing/construction-loans/",
-      "hub": "/real-estate-financing/",
+      "path": "/business-loans/equipment-loan-vs-lease/",
+      "hub": "/business-loans/",
       "contextual_inbound": [
-        "/real-estate-financing/bridge-loans/",
-        "/real-estate-financing/fix-and-flip-loans/",
-        "/real-estate-financing/rental-property-cash-flow/"
+        "/business-loans/cash-flow-forecast/",
+        "/business-loans/documents-checklist/",
+        "/business-loans/line-of-credit-vs-term-loan/"
       ]
     }
   ]
