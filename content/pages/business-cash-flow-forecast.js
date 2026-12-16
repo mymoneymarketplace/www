@@ -86,3 +86,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>For equipment purchases, use the <a href=\"/business-loans/equipment-loan-vs-lease/\">equipment loan versus lease worksheet</a> to incorporate deposits, buyouts and asset resale into the forecast.</p>";
+module.exports.modified = '2026-12-16';

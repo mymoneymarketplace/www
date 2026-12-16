@@ -105,3 +105,7 @@ module.exports.modified = '2026-12-14';
 
 module.exports.sections.find(s => s.id === 'home-equity').items.unshift({"href":"/heloc/refinance-subordination/","title":"Refinancing with an existing HELOC","desc":"Compare keeping, closing or paying off a second lien and prepare for subordination."});
 module.exports.sections.find(s => s.id === 'real-estate').items.unshift({"href":"/real-estate-financing/construction-loans/","title":"Ground-up construction loan draw planning","desc":"Build a cost-to-complete budget and model delayed draws and exit funding."});
+
+module.exports.sections.find(s => s.id === 'home-equity').items.unshift({"href":"/heloc/fixed-rate-conversion/","title":"HELOC fixed-rate conversion","desc":"Compare fixed segments, variable balances and the total payment.","image":"heloc-draw-period"});
+module.exports.sections.find(s => s.id === 'business').items.unshift({"href":"/business-loans/equipment-loan-vs-lease/","title":"Equipment loan vs. lease","desc":"Compare cash outlay, end-of-term buyouts and residual value.","image":"equipment-financing"});
+module.exports.modified = '2026-12-16';

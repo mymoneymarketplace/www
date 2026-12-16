@@ -187,3 +187,6 @@ module.exports.modified = "2026-12-12";
 
 module.exports.body += "<p>Before committing to financing, build a <a href=\"/business-loans/cash-flow-forecast/\">business loan cash flow forecast</a> to test payment timing and review the <a href=\"/business-loans/personal-guarantee/\">personal guarantee guide</a> to understand which obligations may extend beyond the business.</p>";
 module.exports.modified = "2026-12-14";
+
+module.exports.body += "<p>When obtaining a vendor quote, use the <a href=\"/business-loans/equipment-loan-vs-lease/\">equipment loan versus lease comparison</a> to identify contract and end-of-term documents.</p>";
+module.exports.modified = '2026-12-16';

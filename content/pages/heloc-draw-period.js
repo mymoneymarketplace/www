@@ -86,3 +86,6 @@ module.exports.modified = "2026-12-11";
 
 module.exports.body += "<p>Even before a scheduled draw-period end, a lender may restrict further advances under applicable conditions. Read the <a href=\"/heloc/credit-line-freeze/\">HELOC freeze and limit reduction guide</a> for a separate liquidity worksheet.</p>";
 module.exports.modified = '2026-12-13';
+
+module.exports.body += "<p>If your contract permits a fixed segment during the draw period, our <a href=\"/heloc/fixed-rate-conversion/\">fixed-rate conversion worksheet</a> models principal repayment alongside the remaining variable balance.</p>";
+module.exports.modified = '2026-12-16';

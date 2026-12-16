@@ -100,3 +100,6 @@ module.exports.body += '<p>To isolate the effect of principal payments even when
 
 module.exports.body += "\n<p>If a line is intended for an operating company, our <a href=\"/heloc/business-use/\">business-use risk worksheet</a> compares payment changes with a separate household budget.</p>\n";
 module.exports.modified = "2026-12-11";
+
+module.exports.body += "<p>For a separate payment schedule on a portion of your existing line, compare <a href=\"/heloc/fixed-rate-conversion/\">HELOC fixed-rate conversion options</a>.</p>";
+module.exports.modified = '2026-12-16';
