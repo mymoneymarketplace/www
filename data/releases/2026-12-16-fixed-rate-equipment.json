@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-16-fixed-rate-equipment",
+  "publication_date": "2026-12-16",
+  "production_commit": "aebb9b1a2c5cf385a936414723a46ea0c4b89466",
+  "pull_request": "https://github.com/mymoneymarketplace/www/pull/20",
+  "preparation": {
+    "status": "success",
+    "run_id": "49840001562",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/49840001562",
+    "tests_passed": 51,
+    "tests_failed": 0,
+    "new_critical_high_findings": 0
+  },
+  "deployment": {
+    "status": "success",
+    "run_id": "49840158892",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/49840158892"
+  },
+  "public_sitemap": {
+    "http_status": 200,
+    "count": 162,
+    "contains_all_new_articles": true
+  },
+  "articles": [
+    {
+      "type": "article",
+      "path": "/heloc/fixed-rate-conversion/",
+      "url": "https://mymoneymarketplace.com/heloc/fixed-rate-conversion/",
+      "title": "HELOC Fixed-Rate Conversion: How to Compare Payment Options in 2027",
+      "actual_publication_date": "2026-12-16",
+      "production_commit": "aebb9b1a2c5cf385a936414723a46ea0c4b89466",
+      "deployment": {
+        "status": "success",
+        "run_id": "49840158892",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/49840158892"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/fixed-rate-conversion/",
+        "verified_at": "2026-12-16T16:01:20.232795+00:00",
+        "fetched_at": "2026-12-16T16:01:20.232795+00:00",
+        "evidence": "Independent public HTTPS GET in existing remote environment returned HTTP 200, exact canonical and H1, actual date, Clarity and tracked CTA. Hero image /assets/img/heloc-draw-period-960.webp returned 200 image/webp. Public sitemap returned 200, 162 URLs with both additions. Subsequent GET verified expected body, category and Resources links, three contextual inbound links per article, and no-compensation/affiliation disclosure. Full visual QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/20",
+      "target_query": "HELOC fixed-rate conversion"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/equipment-loan-vs-lease/",
+      "url": "https://mymoneymarketplace.com/business-loans/equipment-loan-vs-lease/",
+      "title": "Equipment Loan vs. Lease in 2027: A Total-Cost Worksheet",
+      "actual_publication_date": "2026-12-16",
+      "production_commit": "aebb9b1a2c5cf385a936414723a46ea0c4b89466",
+      "deployment": {
+        "status": "success",
+        "run_id": "49840158892",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/49840158892"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/equipment-loan-vs-lease/",
+        "verified_at": "2026-12-16T16:01:20.582726+00:00",
+        "fetched_at": "2026-12-16T16:01:20.582726+00:00",
+        "evidence": "Independent public HTTPS GET in existing remote environment returned HTTP 200, exact canonical and H1, actual date, Clarity and tracked CTA. Hero image /assets/img/equipment-financing-960.webp returned 200 image/webp. Public sitemap returned 200, 162 URLs with both additions. Subsequent GET verified expected body, category and Resources links, three contextual inbound links per article, and no-compensation/affiliation disclosure. Full visual QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/20",
+      "target_query": "equipment loan versus lease comparison"
+    }
+  ],
+  "notes": [
+    "Existing relevant CC0 photography reused with route registration.",
+    "Local DNS and web retrieval failed; remote independent HTTPS checks succeeded.",
+    "Six contextual inbound links plus category and Resources cards verified live.",
+    "No new calculator or visual browser QA in this release."
+  ]
+}
