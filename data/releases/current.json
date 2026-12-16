@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-15-resubordination-construction",
-  "publication_date": "2026-12-15",
+  "id": "2026-12-16-fixed-rate-equipment",
+  "publication_date": "2026-12-16",
   "articles": [
     {
-      "module": "content/pages/heloc-refinance-subordination.js"
+      "module": "content/pages/heloc-fixed-rate-conversion.js"
     },
     {
-      "module": "content/pages/real-estate-construction-loans.js"
+      "module": "content/pages/business-equipment-loan-vs-lease.js"
     }
   ],
   "trust_pages": []

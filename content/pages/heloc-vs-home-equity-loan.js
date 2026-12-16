@@ -114,3 +114,6 @@ module.exports = {
 
 module.exports.body += "<p>An existing second lien can complicate replacing the first mortgage. Learn about <a href=\"/heloc/refinance-subordination/\">refinancing with an existing HELOC</a>.</p>";
 module.exports.modified = '2026-12-15';
+
+module.exports.body += "<p>An internal <a href=\"/heloc/fixed-rate-conversion/\">HELOC fixed-rate conversion</a> is another structure to compare with opening a separate home equity loan.</p>";
+module.exports.modified = '2026-12-16';
