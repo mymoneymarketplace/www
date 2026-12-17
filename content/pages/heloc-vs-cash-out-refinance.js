@@ -71,3 +71,6 @@ module.exports.body += "<p>Keeping your first mortgage may also be possible with
 
 module.exports.body += "<p>If you already have a line and want to refinance the first mortgage, the lien priority creates a separate decision. See <a href=\"/heloc/refinance-subordination/\">refinancing with an existing HELOC</a>.</p>";
 module.exports.modified = '2026-12-15';
+
+module.exports.body += "<p>For a planned home sale rather than a refinance, the <a href=\"/heloc/selling-home-with-heloc/\">HELOC payoff and closing guide</a> explains how to estimate proceeds.</p>";
+module.exports.modified = '2026-12-17';

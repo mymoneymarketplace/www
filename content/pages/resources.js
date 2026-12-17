@@ -109,3 +109,7 @@ module.exports.sections.find(s => s.id === 'real-estate').items.unshift({"href":
 module.exports.sections.find(s => s.id === 'home-equity').items.unshift({"href":"/heloc/fixed-rate-conversion/","title":"HELOC fixed-rate conversion","desc":"Compare fixed segments, variable balances and the total payment.","image":"heloc-draw-period"});
 module.exports.sections.find(s => s.id === 'business').items.unshift({"href":"/business-loans/equipment-loan-vs-lease/","title":"Equipment loan vs. lease","desc":"Compare cash outlay, end-of-term buyouts and residual value.","image":"equipment-financing"});
 module.exports.modified = '2026-12-16';
+
+module.exports.sections.find(s => s.id === 'home-equity').items.unshift({"href":"/heloc/selling-home-with-heloc/","title":"Selling a home with a HELOC","desc":"Estimate sale proceeds, arrange payoff and confirm closure.","image":"heloc-heloc-vs-cash-out-refinance"});
+module.exports.sections.find(s => s.id === 'business').items.unshift({"href":"/business-loans/refinancing-existing-debt/","title":"Refinancing existing business debt","desc":"Compare dated payoffs, monthly cash flow and remaining costs.","image":"resources"});
+module.exports.modified = '2026-12-17';

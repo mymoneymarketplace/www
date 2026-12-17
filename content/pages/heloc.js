@@ -174,3 +174,6 @@ module.exports.category.guides.unshift({"href":"/heloc/refinance-subordination/"
 
 module.exports.category.guides.unshift({"href":"/heloc/fixed-rate-conversion/","title":"HELOC fixed-rate conversion","desc":"Compare fixed segments, variable balances and the total payment.","image":"heloc-draw-period"});
 module.exports.modified = '2026-12-16';
+
+module.exports.category.guides.unshift({"href":"/heloc/selling-home-with-heloc/","title":"Selling a home with a HELOC","desc":"Estimate sale proceeds, arrange payoff and confirm closure.","image":"heloc-heloc-vs-cash-out-refinance"});
+module.exports.modified = '2026-12-17';

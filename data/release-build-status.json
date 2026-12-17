@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-16-fixed-rate-equipment",
+  "request_id": "2026-12-17-payoff-refinance",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-16",
+  "publication_date": "2026-12-17",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 162,
+  "sitemap_count": 164,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,16 +27,16 @@
   },
   "discovery": [
     {
-      "path": "/heloc/fixed-rate-conversion/",
+      "path": "/heloc/selling-home-with-heloc/",
       "hub": "/heloc/",
       "contextual_inbound": [
-        "/heloc/draw-period/",
-        "/heloc/heloc-vs-home-equity-loan/",
-        "/heloc/rates/"
+        "/heloc/closing-costs/",
+        "/heloc/heloc-vs-cash-out-refinance/",
+        "/heloc/refinance-subordination/"
       ]
     },
     {
-      "path": "/business-loans/equipment-loan-vs-lease/",
+      "path": "/business-loans/refinancing-existing-debt/",
       "hub": "/business-loans/",
       "contextual_inbound": [
         "/business-loans/cash-flow-forecast/",

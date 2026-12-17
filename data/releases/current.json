@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-16-fixed-rate-equipment",
-  "publication_date": "2026-12-16",
+  "id": "2026-12-17-payoff-refinance",
+  "publication_date": "2026-12-17",
   "articles": [
     {
-      "module": "content/pages/heloc-fixed-rate-conversion.js"
+      "module": "content/pages/heloc-selling-home-with-heloc.js"
     },
     {
-      "module": "content/pages/business-equipment-loan-vs-lease.js"
+      "module": "content/pages/business-refinancing-existing-debt.js"
     }
   ],
   "trust_pages": []

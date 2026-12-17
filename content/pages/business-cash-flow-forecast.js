@@ -89,3 +89,6 @@ module.exports = {
 
 module.exports.body += "<p>For equipment purchases, use the <a href=\"/business-loans/equipment-loan-vs-lease/\">equipment loan versus lease worksheet</a> to incorporate deposits, buyouts and asset resale into the forecast.</p>";
 module.exports.modified = '2026-12-16';
+
+module.exports.body += "<p>When changing existing payments, use the <a href=\"/business-loans/refinancing-existing-debt/\">business debt refinancing worksheet</a> to model the replacement schedule and the original obligations' remaining term.</p>";
+module.exports.modified = '2026-12-17';
