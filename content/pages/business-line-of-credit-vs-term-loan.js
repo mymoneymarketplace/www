@@ -86,3 +86,6 @@ module.exports.modified = "2026-12-14";
 
 module.exports.body += "<p>If the term financing is for a machine or vehicle, compare the <a href=\"/business-loans/equipment-loan-vs-lease/\">equipment loan and lease costs</a> over the same useful period.</p>";
 module.exports.modified = '2026-12-16';
+
+module.exports.body += "<p>If the purpose is to replace current debt, compare payoff quotes and total remaining costs using our <a href=\"/business-loans/refinancing-existing-debt/\">business debt refinancing guide</a>.</p>";
+module.exports.modified = '2026-12-17';

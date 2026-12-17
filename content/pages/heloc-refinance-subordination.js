@@ -86,3 +86,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>If you are transferring ownership rather than replacing the first mortgage, see <a href=\"/heloc/selling-home-with-heloc/\">selling a home with a HELOC</a> for a separate settlement checklist.</p>";
+module.exports.modified = '2026-12-17';

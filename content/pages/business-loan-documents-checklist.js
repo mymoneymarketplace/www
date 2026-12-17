@@ -190,3 +190,6 @@ module.exports.modified = "2026-12-14";
 
 module.exports.body += "<p>When obtaining a vendor quote, use the <a href=\"/business-loans/equipment-loan-vs-lease/\">equipment loan versus lease comparison</a> to identify contract and end-of-term documents.</p>";
 module.exports.modified = '2026-12-16';
+
+module.exports.body += "<p>For a refinancing application, use our <a href=\"/business-loans/refinancing-existing-debt/\">business debt payoff comparison worksheet</a> to collect dated quotes and remaining scheduled payments.</p>";
+module.exports.modified = '2026-12-17';
