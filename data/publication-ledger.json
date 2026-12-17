@@ -449,6 +449,52 @@
       },
       "pull_request": "https://github.com/mymoneymarketplace/www/pull/20",
       "target_query": "equipment loan versus lease comparison"
+    },
+    {
+      "type": "article",
+      "path": "/heloc/selling-home-with-heloc/",
+      "url": "https://mymoneymarketplace.com/heloc/selling-home-with-heloc/",
+      "title": "Selling a Home With a HELOC: A 2027 Payoff and Closing Guide",
+      "actual_publication_date": "2026-12-17",
+      "production_commit": "5644a07dab46bc06e11e740ff3214a50aada1382",
+      "deployment": {
+        "status": "success",
+        "run_id": "50097030542",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/50097030542"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/selling-home-with-heloc/",
+        "verified_at": "2026-12-17T16:10:16.478823+00:00",
+        "fetched_at": "2026-12-17T16:10:16.478823+00:00",
+        "evidence": "Independent public HTTPS GET returned 200, exact self-canonical, expected H1, actual publication date, expected body (seller proceeds example $140,700), index/follow robots and tracked CTA. Hero image /assets/img/heloc-heloc-vs-cash-out-refinance-960.webp returned 200 image/webp. Public sitemap returned 200 with 164 URLs including both new paths; Resources and relevant category hub and three contextual inbound article links per page verified live. Full visual rendering not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/21",
+      "target_query": "selling a home with a HELOC"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/refinancing-existing-debt/",
+      "url": "https://mymoneymarketplace.com/business-loans/refinancing-existing-debt/",
+      "title": "Refinancing Existing Business Debt: A 2027 Cost and Cash-Flow Worksheet",
+      "actual_publication_date": "2026-12-17",
+      "production_commit": "5644a07dab46bc06e11e740ff3214a50aada1382",
+      "deployment": {
+        "status": "success",
+        "run_id": "50097030542",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/50097030542"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/refinancing-existing-debt/",
+        "verified_at": "2026-12-17T16:10:16.478823+00:00",
+        "fetched_at": "2026-12-17T16:10:16.478823+00:00",
+        "evidence": "Independent public HTTPS GET returned 200, exact self-canonical, expected H1, actual publication date, expected body (corrected total payment example $98,049), index/follow robots and tracked CTA. Hero image /assets/img/resources-960.webp returned 200 image/webp. Public sitemap returned 200 with 164 URLs including both new paths; Resources and relevant category hub and three contextual inbound article links per page verified live. Full visual rendering not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/21",
+      "target_query": "refinancing existing business debt"
     }
   ]
 }
