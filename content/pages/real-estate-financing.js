@@ -106,3 +106,8 @@ module.exports.modified = '2026-12-13';
 module.exports.body += "<p>For an investor building from a vacant lot, the <a href=\"/real-estate-financing/construction-loans/\">ground-up construction draw and budget guide</a> shows how to model staged funding and completion risk.</p>";
 module.exports.modified = '2026-12-15';
 module.exports.related.unshift({"href":"/real-estate-financing/construction-loans/","title":"Ground-up construction loan draw planning","desc":"Build a cost-to-complete budget and model delayed draws and exit funding."});
+
+module.exports.related.unshift({"href":"/real-estate-financing/rental-purchase-reserves/","title":"Rental purchase cash and reserves","desc":"Estimate closing cash, initial repairs and liquidity.","image":"dscr-rental-loans"});
+
+module.exports.body += "<p>Before acquiring a stabilized rental, separate closing funds from ongoing liquidity using the <a href=\"/real-estate-financing/rental-purchase-reserves/\">purchase cash and reserves worksheet</a>.</p>";
+module.exports.modified = '2026-12-18';

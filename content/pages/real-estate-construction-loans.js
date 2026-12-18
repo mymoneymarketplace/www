@@ -74,3 +74,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>When comparing construction with acquisition of a completed rental, estimate purchase liquidity using our <a href=\"/real-estate-financing/rental-purchase-reserves/\">rental purchase cash and reserves worksheet</a>.</p>";
+module.exports.modified = '2026-12-18';

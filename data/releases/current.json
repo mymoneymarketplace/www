@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-17-payoff-refinance",
-  "publication_date": "2026-12-17",
+  "id": "2026-12-18-consolidation-rental-reserves",
+  "publication_date": "2026-12-18",
   "articles": [
     {
-      "module": "content/pages/heloc-selling-home-with-heloc.js"
+      "module": "content/pages/heloc-debt-consolidation.js"
     },
     {
-      "module": "content/pages/business-refinancing-existing-debt.js"
+      "module": "content/pages/real-estate-rental-purchase-reserves.js"
     }
   ],
   "trust_pages": []

@@ -91,3 +91,6 @@ module.exports.modified = "2026-12-11";
 
 module.exports.body += "<p>When permanent rental financing is not yet feasible, compare a <a href=\"/real-estate-financing/bridge-loans/\">temporary bridge loan and its refinance exit risk</a> rather than assuming a replacement loan will be approved.</p>";
 module.exports.modified = '2026-12-13';
+
+module.exports.body += "<p>For a purchase, estimate closing funds and separately retained liquidity using our <a href=\"/real-estate-financing/rental-purchase-reserves/\">rental purchase cash and reserves worksheet</a>.</p>";
+module.exports.modified = '2026-12-18';
