@@ -103,3 +103,6 @@ module.exports.modified = "2026-12-11";
 
 module.exports.body += "<p>For a separate payment schedule on a portion of your existing line, compare <a href=\"/heloc/fixed-rate-conversion/\">HELOC fixed-rate conversion options</a>.</p>";
 module.exports.modified = '2026-12-16';
+
+module.exports.body += "<p>A lower rate alone does not establish savings when paying off other debts; compare the payoff horizon in our <a href=\"/heloc/debt-consolidation/\">HELOC debt consolidation worksheet</a>.</p>";
+module.exports.modified = '2026-12-18';

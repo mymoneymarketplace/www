@@ -117,3 +117,6 @@ module.exports.modified = '2026-12-15';
 
 module.exports.body += "<p>An internal <a href=\"/heloc/fixed-rate-conversion/\">HELOC fixed-rate conversion</a> is another structure to compare with opening a separate home equity loan.</p>";
 module.exports.modified = '2026-12-16';
+
+module.exports.body += "<p>For the specific decision of moving unsecured debt to your property, review our <a href=\"/heloc/debt-consolidation/\">HELOC debt consolidation worksheet</a>.</p>";
+module.exports.modified = '2026-12-18';

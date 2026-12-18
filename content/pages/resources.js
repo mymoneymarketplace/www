@@ -113,3 +113,7 @@ module.exports.modified = '2026-12-16';
 module.exports.sections.find(s => s.id === 'home-equity').items.unshift({"href":"/heloc/selling-home-with-heloc/","title":"Selling a home with a HELOC","desc":"Estimate sale proceeds, arrange payoff and confirm closure.","image":"heloc-heloc-vs-cash-out-refinance"});
 module.exports.sections.find(s => s.id === 'business').items.unshift({"href":"/business-loans/refinancing-existing-debt/","title":"Refinancing existing business debt","desc":"Compare dated payoffs, monthly cash flow and remaining costs.","image":"resources"});
 module.exports.modified = '2026-12-17';
+
+module.exports.sections.find(s => s.id === 'home-equity').items.unshift({"href":"/heloc/debt-consolidation/","title":"HELOC debt consolidation costs and risks","desc":"Compare total interest, payoff terms and secured-debt risk.","image":"heloc-draw-period"});
+module.exports.sections.find(s => s.id === 'real-estate').items.unshift({"href":"/real-estate-financing/rental-purchase-reserves/","title":"Rental purchase cash and reserves","desc":"Estimate closing cash, initial repairs and liquidity.","image":"dscr-rental-loans"});
+module.exports.modified = '2026-12-18';

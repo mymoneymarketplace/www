@@ -86,3 +86,6 @@ module.exports = {
 
 module.exports.body += "<p>For financing the actual build rather than bridging a completed property, see the <a href=\"/real-estate-financing/construction-loans/\">ground-up construction draw and budget guide</a>.</p>";
 module.exports.modified = '2026-12-15';
+
+module.exports.body += "<p>When evaluating a stabilized rental as an alternative to a bridge-funded project, compare required equity and remaining cash in our <a href=\"/real-estate-financing/rental-purchase-reserves/\">rental purchase cash and reserves worksheet</a>.</p>";
+module.exports.modified = '2026-12-18';

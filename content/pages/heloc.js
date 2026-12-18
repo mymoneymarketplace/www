@@ -177,3 +177,6 @@ module.exports.modified = '2026-12-16';
 
 module.exports.category.guides.unshift({"href":"/heloc/selling-home-with-heloc/","title":"Selling a home with a HELOC","desc":"Estimate sale proceeds, arrange payoff and confirm closure.","image":"heloc-heloc-vs-cash-out-refinance"});
 module.exports.modified = '2026-12-17';
+
+module.exports.category.guides.unshift({"href":"/heloc/debt-consolidation/","title":"HELOC debt consolidation costs and risks","desc":"Compare total interest, payoff terms and secured-debt risk.","image":"heloc-draw-period"});
+module.exports.modified = '2026-12-18';
