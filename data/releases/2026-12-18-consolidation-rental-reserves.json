@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-18-consolidation-rental-reserves",
+  "publication_date": "2026-12-18",
+  "production_commit": "a75068da0d42c5afedb759df898e9c5b50c6ab5c",
+  "pull_request": "https://github.com/mymoneymarketplace/www/pull/22",
+  "preparation": {
+    "status": "success",
+    "run_id": "50334266148",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/50334266148",
+    "generated_head": "169bc5e2092b62f178c746ea0a40ec18b39e1c42"
+  },
+  "deployment": {
+    "status": "success",
+    "run_id": "50334525765",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/50334525765"
+  },
+  "articles": [
+    {
+      "type": "article",
+      "path": "/heloc/debt-consolidation/",
+      "url": "https://mymoneymarketplace.com/heloc/debt-consolidation/",
+      "title": "Using a HELOC for Debt Consolidation: A 2027 Cost and Risk Worksheet",
+      "actual_publication_date": "2026-12-18",
+      "production_commit": "a75068da0d42c5afedb759df898e9c5b50c6ab5c",
+      "deployment": {
+        "status": "success",
+        "run_id": "50334525765",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/50334525765"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/debt-consolidation/",
+        "verified_at": "2026-12-18T16:10:18.642049+00:00",
+        "fetched_at": "2026-12-18T16:10:18.642049+00:00",
+        "evidence": "Independent public HTTP GET returned 200 with exact canonical and expected H1 and worked example; actual publication date present. Featured image https://mymoneymarketplace.com/assets/img/heloc-draw-period-960.webp returned 200 image/webp; sitemap returned 200, contains URL and 166 total URLs. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/22",
+      "target_query": "HELOC debt consolidation costs and risk"
+    },
+    {
+      "type": "article",
+      "path": "/real-estate-financing/rental-purchase-reserves/",
+      "url": "https://mymoneymarketplace.com/real-estate-financing/rental-purchase-reserves/",
+      "title": "How Much Cash Do You Need to Buy a Rental Property in 2027?",
+      "actual_publication_date": "2026-12-18",
+      "production_commit": "a75068da0d42c5afedb759df898e9c5b50c6ab5c",
+      "deployment": {
+        "status": "success",
+        "run_id": "50334525765",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/50334525765"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/real-estate-financing/rental-purchase-reserves/",
+        "verified_at": "2026-12-18T16:10:18.937483+00:00",
+        "fetched_at": "2026-12-18T16:10:18.937483+00:00",
+        "evidence": "Independent public HTTP GET returned 200 with exact canonical and expected H1 and worked example; actual publication date present. Featured image https://mymoneymarketplace.com/assets/img/dscr-rental-loans-960.webp returned 200 image/webp; sitemap returned 200, contains URL and 166 total URLs. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/22",
+      "target_query": "cash needed to buy a rental property and reserves"
+    }
+  ],
+  "public_verification": {
+    "sitemap_status": 200,
+    "sitemap_count": 166,
+    "checks": [
+      {
+        "path": "/heloc/debt-consolidation/",
+        "status": 200,
+        "final_url": "https://mymoneymarketplace.com/heloc/debt-consolidation/",
+        "canonical": "https://mymoneymarketplace.com/heloc/debt-consolidation/",
+        "heading": "Using a HELOC for Debt Consolidation: A 2027 Cost and Risk Worksheet",
+        "heading_match": true,
+        "image": "https://mymoneymarketplace.com/assets/img/heloc-draw-period-960.webp",
+        "image_status": 200,
+        "image_type": "image/webp",
+        "in_sitemap": true,
+        "actual_date_present": true,
+        "expected_content": true,
+        "verified_at": "2026-12-18T16:10:18.642049+00:00"
+      },
+      {
+        "path": "/real-estate-financing/rental-purchase-reserves/",
+        "status": 200,
+        "final_url": "https://mymoneymarketplace.com/real-estate-financing/rental-purchase-reserves/",
+        "canonical": "https://mymoneymarketplace.com/real-estate-financing/rental-purchase-reserves/",
+        "heading": "How Much Cash Do You Need to Buy a Rental Property in 2027?",
+        "heading_match": true,
+        "image": "https://mymoneymarketplace.com/assets/img/dscr-rental-loans-960.webp",
+        "image_status": 200,
+        "image_type": "image/webp",
+        "in_sitemap": true,
+        "actual_date_present": true,
+        "expected_content": true,
+        "verified_at": "2026-12-18T16:10:18.937483+00:00"
+      }
+    ]
+  },
+  "sitemap_count": 166,
+  "notes": "One preparation and one Pages deployment; no new critical/high audit findings. Existing licensed CC0 photos reused; no full visual browser QA. Existing-page pilot maintenance not included."
+}
