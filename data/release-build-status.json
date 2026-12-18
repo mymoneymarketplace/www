@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-17-payoff-refinance",
+  "request_id": "2026-12-18-consolidation-rental-reserves",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-17",
+  "publication_date": "2026-12-18",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 164,
+  "sitemap_count": 166,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,21 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/heloc/selling-home-with-heloc/",
+      "path": "/heloc/debt-consolidation/",
       "hub": "/heloc/",
       "contextual_inbound": [
-        "/heloc/closing-costs/",
-        "/heloc/heloc-vs-cash-out-refinance/",
-        "/heloc/refinance-subordination/"
+        "/heloc/draw-period/",
+        "/heloc/heloc-vs-home-equity-loan/",
+        "/heloc/rates/"
       ]
     },
     {
-      "path": "/business-loans/refinancing-existing-debt/",
-      "hub": "/business-loans/",
+      "path": "/real-estate-financing/rental-purchase-reserves/",
+      "hub": "/real-estate-financing/",
       "contextual_inbound": [
-        "/business-loans/cash-flow-forecast/",
-        "/business-loans/documents-checklist/",
-        "/business-loans/line-of-credit-vs-term-loan/"
+        "/real-estate-financing/bridge-loans/",
+        "/real-estate-financing/construction-loans/",
+        "/real-estate-financing/dscr-loans/"
       ]
     }
   ]
