@@ -541,6 +541,52 @@
       },
       "pull_request": "https://github.com/mymoneymarketplace/www/pull/22",
       "target_query": "cash needed to buy a rental property and reserves"
+    },
+    {
+      "type": "article",
+      "path": "/heloc/home-renovation/",
+      "url": "https://mymoneymarketplace.com/heloc/home-renovation/",
+      "title": "Using a HELOC for Home Renovations: A 2027 Project Budget Guide",
+      "actual_publication_date": "2026-12-19",
+      "production_commit": "a70d9e6063f6e35ed7fc58c196a79186d53d0d38",
+      "deployment": {
+        "status": "success",
+        "run_id": "50508914127",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/50508914127"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/home-renovation/",
+        "verified_at": "2026-12-19T16:31:03.004586+00:00",
+        "fetched_at": "2026-12-19T16:31:03.004586+00:00",
+        "evidence": "Independent HTTPS GET returned 200, exact canonical, H1, actual publication date, body example (The total interest is $540), no-compensation disclosure and Clarity. Image https://mymoneymarketplace.com/assets/img/heloc-heloc-vs-cash-out-refinance-960.webp returned 200 image/webp. Sitemap returned 200, 168 URLs including both articles. Verified inbound links from /heloc/, /resources/, /heloc/closing-costs/, /heloc/credit-line-freeze/, /heloc/draw-period/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/23",
+      "target_query": "HELOC home renovation project budgeting"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/collateral/",
+      "url": "https://mymoneymarketplace.com/business-loans/collateral/",
+      "title": "Business Loan Collateral: A 2027 Asset and Valuation Worksheet",
+      "actual_publication_date": "2026-12-19",
+      "production_commit": "a70d9e6063f6e35ed7fc58c196a79186d53d0d38",
+      "deployment": {
+        "status": "success",
+        "run_id": "50508914127",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/50508914127"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/collateral/",
+        "verified_at": "2026-12-19T16:31:03.996338+00:00",
+        "fetched_at": "2026-12-19T16:31:03.996338+00:00",
+        "evidence": "Independent HTTPS GET returned 200, exact canonical, H1, actual publication date, body example (just $35,000 of coverage), no-compensation disclosure and Clarity. Image https://mymoneymarketplace.com/assets/img/equipment-financing-960.webp returned 200 image/webp. Sitemap returned 200, 168 URLs including both articles. Verified inbound links from /business-loans/, /resources/, /business-loans/cash-flow-forecast/, /business-loans/documents-checklist/, /business-loans/personal-guarantee/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/23",
+      "target_query": "business loan collateral asset valuation"
     }
   ]
 }

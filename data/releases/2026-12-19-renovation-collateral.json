@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-19-renovation-collateral",
+  "publication_date": "2026-12-19",
+  "production_commit": "a70d9e6063f6e35ed7fc58c196a79186d53d0d38",
+  "pull_request": "https://github.com/mymoneymarketplace/www/pull/23",
+  "preparation": {
+    "status": "success",
+    "run_id": "50508826476",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/50508826476",
+    "generated_head": "39874a1c3e7ce6f8cbe3e9b5adaacb97b8c00ba2"
+  },
+  "deployment": {
+    "status": "success",
+    "run_id": "50508914127",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/50508914127"
+  },
+  "articles": [
+    {
+      "type": "article",
+      "path": "/heloc/home-renovation/",
+      "url": "https://mymoneymarketplace.com/heloc/home-renovation/",
+      "title": "Using a HELOC for Home Renovations: A 2027 Project Budget Guide",
+      "actual_publication_date": "2026-12-19",
+      "production_commit": "a70d9e6063f6e35ed7fc58c196a79186d53d0d38",
+      "deployment": {
+        "status": "success",
+        "run_id": "50508914127",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/50508914127"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/home-renovation/",
+        "verified_at": "2026-12-19T16:31:03.004586+00:00",
+        "fetched_at": "2026-12-19T16:31:03.004586+00:00",
+        "evidence": "Independent HTTPS GET returned 200, exact canonical, H1, actual publication date, body example (The total interest is $540), no-compensation disclosure and Clarity. Image https://mymoneymarketplace.com/assets/img/heloc-heloc-vs-cash-out-refinance-960.webp returned 200 image/webp. Sitemap returned 200, 168 URLs including both articles. Verified inbound links from /heloc/, /resources/, /heloc/closing-costs/, /heloc/credit-line-freeze/, /heloc/draw-period/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/23",
+      "target_query": "HELOC home renovation project budgeting"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/collateral/",
+      "url": "https://mymoneymarketplace.com/business-loans/collateral/",
+      "title": "Business Loan Collateral: A 2027 Asset and Valuation Worksheet",
+      "actual_publication_date": "2026-12-19",
+      "production_commit": "a70d9e6063f6e35ed7fc58c196a79186d53d0d38",
+      "deployment": {
+        "status": "success",
+        "run_id": "50508914127",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/50508914127"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/collateral/",
+        "verified_at": "2026-12-19T16:31:03.996338+00:00",
+        "fetched_at": "2026-12-19T16:31:03.996338+00:00",
+        "evidence": "Independent HTTPS GET returned 200, exact canonical, H1, actual publication date, body example (just $35,000 of coverage), no-compensation disclosure and Clarity. Image https://mymoneymarketplace.com/assets/img/equipment-financing-960.webp returned 200 image/webp. Sitemap returned 200, 168 URLs including both articles. Verified inbound links from /business-loans/, /resources/, /business-loans/cash-flow-forecast/, /business-loans/documents-checklist/, /business-loans/personal-guarantee/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/23",
+      "target_query": "business loan collateral asset valuation"
+    }
+  ],
+  "public_verification": {
+    "sitemap_status": 200,
+    "sitemap_count": 168,
+    "checks": [
+      {
+        "path": "/heloc/home-renovation/",
+        "status": 200,
+        "final_url": "https://mymoneymarketplace.com/heloc/home-renovation/",
+        "canonical": "https://mymoneymarketplace.com/heloc/home-renovation/",
+        "heading": "Using a HELOC for Home Renovations: A 2027 Project Budget Guide",
+        "heading_match": true,
+        "image": "https://mymoneymarketplace.com/assets/img/heloc-heloc-vs-cash-out-refinance-960.webp",
+        "image_status": 200,
+        "image_type": "image/webp",
+        "in_sitemap": true,
+        "actual_date_present": true,
+        "expected_content": true,
+        "verified_at": "2026-12-19T16:31:03.004586+00:00",
+        "inbound": [
+          "/heloc/",
+          "/resources/",
+          "/heloc/closing-costs/",
+          "/heloc/credit-line-freeze/",
+          "/heloc/draw-period/"
+        ],
+        "disclosure": true,
+        "clarity": true
+      },
+      {
+        "path": "/business-loans/collateral/",
+        "status": 200,
+        "final_url": "https://mymoneymarketplace.com/business-loans/collateral/",
+        "canonical": "https://mymoneymarketplace.com/business-loans/collateral/",
+        "heading": "Business Loan Collateral: A 2027 Asset and Valuation Worksheet",
+        "heading_match": true,
+        "image": "https://mymoneymarketplace.com/assets/img/equipment-financing-960.webp",
+        "image_status": 200,
+        "image_type": "image/webp",
+        "in_sitemap": true,
+        "actual_date_present": true,
+        "expected_content": true,
+        "verified_at": "2026-12-19T16:31:03.996338+00:00",
+        "inbound": [
+          "/business-loans/",
+          "/resources/",
+          "/business-loans/cash-flow-forecast/",
+          "/business-loans/documents-checklist/",
+          "/business-loans/personal-guarantee/"
+        ],
+        "disclosure": true,
+        "clarity": true
+      }
+    ]
+  },
+  "sitemap_count": 168,
+  "notes": "Recovered already merged and successfully deployed PR #23 before authoring duplicates. Main build status passed all checks with no new critical/high findings. Full visual QA not performed."
+}
