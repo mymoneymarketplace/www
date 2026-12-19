@@ -91,3 +91,5 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "\n<p>Households financing a renovation can use the <a href=\"/heloc/home-renovation/\">project budget and contingency worksheet</a> to prepare for restricted draws.</p>";

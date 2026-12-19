@@ -107,3 +107,5 @@ module.exports.modified = '2026-12-15';
 
 module.exports.body += "<p>If the property will be sold, use our <a href=\"/heloc/selling-home-with-heloc/\">HELOC sale and payoff worksheet</a> to estimate remaining proceeds and coordinate closure.</p>";
 module.exports.modified = '2026-12-17';
+
+module.exports.body += "\n<p>For a renovation, include financing fees in the <a href=\"/heloc/home-renovation/\">home improvement project budget</a> before signing a contractor agreement.</p>";
