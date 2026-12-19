@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-18-consolidation-rental-reserves",
+  "request_id": "2026-12-19-renovation-collateral",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-18",
+  "publication_date": "2026-12-19",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 166,
+  "sitemap_count": 168,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,21 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/heloc/debt-consolidation/",
+      "path": "/heloc/home-renovation/",
       "hub": "/heloc/",
       "contextual_inbound": [
-        "/heloc/draw-period/",
-        "/heloc/heloc-vs-home-equity-loan/",
-        "/heloc/rates/"
+        "/heloc/closing-costs/",
+        "/heloc/credit-line-freeze/",
+        "/heloc/draw-period/"
       ]
     },
     {
-      "path": "/real-estate-financing/rental-purchase-reserves/",
-      "hub": "/real-estate-financing/",
+      "path": "/business-loans/collateral/",
+      "hub": "/business-loans/",
       "contextual_inbound": [
-        "/real-estate-financing/bridge-loans/",
-        "/real-estate-financing/construction-loans/",
-        "/real-estate-financing/dscr-loans/"
+        "/business-loans/cash-flow-forecast/",
+        "/business-loans/documents-checklist/",
+        "/business-loans/personal-guarantee/"
       ]
     }
   ]
