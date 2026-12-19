@@ -180,3 +180,5 @@ module.exports.modified = '2026-12-17';
 
 module.exports.category.guides.unshift({"href":"/heloc/debt-consolidation/","title":"HELOC debt consolidation costs and risks","desc":"Compare total interest, payoff terms and secured-debt risk.","image":"heloc-draw-period"});
 module.exports.modified = '2026-12-18';
+
+module.exports.category.guides.unshift({"href":"/heloc/home-renovation/","title":"HELOC for home renovations","desc":"Budget staged draws, project contingency and repayment.","image":"heloc-heloc-vs-cash-out-refinance"});

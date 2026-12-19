@@ -92,3 +92,5 @@ module.exports.modified = '2026-12-16';
 
 module.exports.body += "<p>When changing existing payments, use the <a href=\"/business-loans/refinancing-existing-debt/\">business debt refinancing worksheet</a> to model the replacement schedule and the original obligations' remaining term.</p>";
 module.exports.modified = '2026-12-17';
+
+module.exports.body += "\n<p>Keep asset coverage separate from repayment capacity with our <a href=\"/business-loans/collateral/\">business loan collateral worksheet</a>.</p>";

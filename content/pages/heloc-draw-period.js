@@ -92,3 +92,5 @@ module.exports.modified = '2026-12-16';
 
 module.exports.body += "<p>If transferring consumer balances to a line, compare both principal and interest costs using our <a href=\"/heloc/debt-consolidation/\">HELOC debt consolidation worksheet</a>.</p>";
 module.exports.modified = '2026-12-18';
+
+module.exports.body += "\n<p>For a project with progress invoices, our <a href=\"/heloc/home-renovation/\">HELOC home renovation budget guide</a> compares staged draws and project reserves.</p>";

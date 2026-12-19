@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-18-consolidation-rental-reserves",
-  "publication_date": "2026-12-18",
+  "id": "2026-12-19-renovation-collateral",
+  "publication_date": "2026-12-19",
   "articles": [
     {
-      "module": "content/pages/heloc-debt-consolidation.js"
+      "module": "content/pages/heloc-home-renovation.js"
     },
     {
-      "module": "content/pages/real-estate-rental-purchase-reserves.js"
+      "module": "content/pages/business-collateral.js"
     }
   ],
   "trust_pages": []

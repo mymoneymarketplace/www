@@ -92,3 +92,5 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "\n<p>For the separate asset-related terms, see the <a href=\"/business-loans/collateral/\">business collateral and valuation worksheet</a>.</p>";
