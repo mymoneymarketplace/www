@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-19-renovation-collateral",
+  "request_id": "2026-12-20-rescission-rental-returns",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-19",
+  "publication_date": "2026-12-20",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 168,
+  "sitemap_count": 170,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,21 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/heloc/home-renovation/",
+      "path": "/heloc/right-of-rescission/",
       "hub": "/heloc/",
       "contextual_inbound": [
         "/heloc/closing-costs/",
-        "/heloc/credit-line-freeze/",
-        "/heloc/draw-period/"
+        "/heloc/documents-checklist/",
+        "/heloc/home-renovation/"
       ]
     },
     {
-      "path": "/business-loans/collateral/",
-      "hub": "/business-loans/",
+      "path": "/real-estate-financing/cap-rate-vs-cash-on-cash/",
+      "hub": "/real-estate-financing/",
       "contextual_inbound": [
-        "/business-loans/cash-flow-forecast/",
-        "/business-loans/documents-checklist/",
-        "/business-loans/personal-guarantee/"
+        "/real-estate-financing/dscr-loans/",
+        "/real-estate-financing/rental-property-cash-flow/",
+        "/real-estate-financing/rental-purchase-reserves/"
       ]
     }
   ]

@@ -80,3 +80,5 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>Confirm the expected funding date after the applicable <a href=\"/heloc/right-of-rescission/\">HELOC cancellation period</a>.</p>";

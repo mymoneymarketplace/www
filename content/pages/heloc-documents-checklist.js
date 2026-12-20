@@ -106,3 +106,5 @@ module.exports.modified = "2026-12-11";
 
 module.exports.body += "<p>Before arranging an inspection or gathering property records, review the <a href=\"/heloc/appraisal-and-home-value/\">HELOC valuation process and low-appraisal examples</a>.</p>";
 module.exports.modified = "2026-12-12";
+
+module.exports.body += "<p>Keep the opening disclosures and notice together, and review the <a href=\"/heloc/right-of-rescission/\">HELOC cancellation-period guide</a>.</p>";

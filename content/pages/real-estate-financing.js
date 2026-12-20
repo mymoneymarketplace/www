@@ -111,3 +111,6 @@ module.exports.related.unshift({"href":"/real-estate-financing/rental-purchase-r
 
 module.exports.body += "<p>Before acquiring a stabilized rental, separate closing funds from ongoing liquidity using the <a href=\"/real-estate-financing/rental-purchase-reserves/\">purchase cash and reserves worksheet</a>.</p>";
 module.exports.modified = '2026-12-18';
+
+module.exports.related.unshift({"href":"/real-estate-financing/cap-rate-vs-cash-on-cash/","title":"Cap rate vs. cash-on-cash return","desc":"Separate property income from financed investor cash flow.","image":"dscr-rental-loans"});
+module.exports.body += "<p>Compare property yield and the effect of borrowing in our <a href=\"/real-estate-financing/cap-rate-vs-cash-on-cash/\">cap rate versus cash-on-cash worksheet</a>.</p>";
