@@ -80,3 +80,5 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>After estimating initial cash, use the <a href=\"/real-estate-financing/cap-rate-vs-cash-on-cash/\">cap rate versus cash-on-cash return worksheet</a>.</p>";

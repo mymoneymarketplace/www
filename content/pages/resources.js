@@ -120,3 +120,6 @@ module.exports.modified = '2026-12-18';
 
 module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/home-renovation/","title":"HELOC for home renovations","desc":"Budget staged draws, project contingency and repayment.","image":"heloc-heloc-vs-cash-out-refinance"});
 module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/collateral/","title":"Business loan collateral","desc":"Prepare an asset schedule and compare collateral scope.","image":"equipment-financing"});
+
+module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/right-of-rescission/","title":"HELOC right of rescission","desc":"Count the cancellation days and prepare a documented funding timeline.","image":"heloc-documents-checklist"});
+module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/real-estate-financing/cap-rate-vs-cash-on-cash/","title":"Cap rate vs. cash-on-cash return","desc":"Separate property income from financed investor cash flow.","image":"dscr-rental-loans"});

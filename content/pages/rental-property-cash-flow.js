@@ -133,3 +133,5 @@ module.exports.modified = '2026-12-13';
 
 module.exports.body += "<p>When rental income depends on a property still being built, the <a href=\"/real-estate-financing/construction-loans/\">ground-up construction draw and budget guide</a> covers the pre-occupancy funding gap.</p>";
 module.exports.modified = '2026-12-15';
+
+module.exports.body += "<p>To compare property-level income with cash actually invested, use the <a href=\"/real-estate-financing/cap-rate-vs-cash-on-cash/\">cap rate and cash-on-cash worksheet</a>.</p>";

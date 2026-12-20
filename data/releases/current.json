@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-19-renovation-collateral",
-  "publication_date": "2026-12-19",
+  "id": "2026-12-20-rescission-rental-returns",
+  "publication_date": "2026-12-20",
   "articles": [
     {
-      "module": "content/pages/heloc-home-renovation.js"
+      "module": "content/pages/heloc-right-of-rescission.js"
     },
     {
-      "module": "content/pages/business-collateral.js"
+      "module": "content/pages/real-estate-cap-rate-vs-cash-on-cash.js"
     }
   ],
   "trust_pages": []

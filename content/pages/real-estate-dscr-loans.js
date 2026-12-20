@@ -94,3 +94,5 @@ module.exports.modified = '2026-12-13';
 
 module.exports.body += "<p>For a purchase, estimate closing funds and separately retained liquidity using our <a href=\"/real-estate-financing/rental-purchase-reserves/\">rental purchase cash and reserves worksheet</a>.</p>";
 module.exports.modified = '2026-12-18';
+
+module.exports.body += "<p>Coverage is not an investor return measure; compare the <a href=\"/real-estate-financing/cap-rate-vs-cash-on-cash/\">cap rate and cash-on-cash return calculations</a>.</p>";
