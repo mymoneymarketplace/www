@@ -931,6 +931,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://mymoneymarketplace.com/heloc/right-of-rescission/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://mymoneymarketplace.com/heloc/selling-home-with-heloc/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -939,6 +945,12 @@
   <url>
     <loc>https://mymoneymarketplace.com/real-estate-financing/bridge-loans/</loc>
     <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mymoneymarketplace.com/real-estate-financing/cap-rate-vs-cash-on-cash/</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
