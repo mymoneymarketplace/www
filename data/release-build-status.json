@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-20-rescission-rental-returns",
+  "request_id": "2026-12-21-rental-equity-financing-cost",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-20",
+  "publication_date": "2026-12-21",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 170,
+  "sitemap_count": 172,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,21 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/heloc/right-of-rescission/",
+      "path": "/heloc/investment-property/",
       "hub": "/heloc/",
       "contextual_inbound": [
-        "/heloc/closing-costs/",
-        "/heloc/documents-checklist/",
-        "/heloc/home-renovation/"
+        "/heloc/appraisal-and-home-value/",
+        "/heloc/business-use/",
+        "/heloc/requirements/"
       ]
     },
     {
-      "path": "/real-estate-financing/cap-rate-vs-cash-on-cash/",
-      "hub": "/real-estate-financing/",
+      "path": "/business-loans/factor-rate-vs-apr/",
+      "hub": "/business-loans/",
       "contextual_inbound": [
-        "/real-estate-financing/dscr-loans/",
-        "/real-estate-financing/rental-property-cash-flow/",
-        "/real-estate-financing/rental-purchase-reserves/"
+        "/business-loans/cash-flow-forecast/",
+        "/business-loans/line-of-credit-vs-term-loan/",
+        "/business-loans/refinancing-existing-debt/"
       ]
     }
   ]
