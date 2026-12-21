@@ -102,3 +102,6 @@ module.exports.modified = "2026-12-12";
 
 module.exports.body += "<p>Before committing to financing, build a <a href=\"/business-loans/cash-flow-forecast/\">business loan cash flow forecast</a> to test payment timing and review the <a href=\"/business-loans/personal-guarantee/\">personal guarantee guide</a> to understand which obligations may extend beyond the business.</p>";
 module.exports.modified = "2026-12-14";
+
+module.exports.body += "<p>If the rental itself would secure borrowing, use our <a href=\"/heloc/investment-property/\">rental property HELOC worksheet</a>.</p>";
+module.exports.modified = '2026-12-21';

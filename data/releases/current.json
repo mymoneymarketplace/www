@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-20-rescission-rental-returns",
-  "publication_date": "2026-12-20",
+  "id": "2026-12-21-rental-equity-financing-cost",
+  "publication_date": "2026-12-21",
   "articles": [
     {
-      "module": "content/pages/heloc-right-of-rescission.js"
+      "module": "content/pages/heloc-investment-property.js"
     },
     {
-      "module": "content/pages/real-estate-cap-rate-vs-cash-on-cash.js"
+      "module": "content/pages/business-factor-rate-vs-apr.js"
     }
   ],
   "trust_pages": []

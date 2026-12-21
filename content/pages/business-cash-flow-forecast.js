@@ -94,3 +94,6 @@ module.exports.body += "<p>When changing existing payments, use the <a href=\"/b
 module.exports.modified = '2026-12-17';
 
 module.exports.body += "\n<p>Keep asset coverage separate from repayment capacity with our <a href=\"/business-loans/collateral/\">business loan collateral worksheet</a>.</p>";
+
+module.exports.body += "<p>Convert short-term financing quotations to dated cash flows using the <a href=\"/business-loans/factor-rate-vs-apr/\">factor rate versus APR worksheet</a>.</p>";
+module.exports.modified = '2026-12-21';

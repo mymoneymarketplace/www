@@ -1936,7 +1936,8 @@
     "pages": [
       "/real-estate-financing/dscr-loans/",
       "/real-estate-financing/rental-purchase-reserves/",
-      "/real-estate-financing/cap-rate-vs-cash-on-cash/"
+      "/real-estate-financing/cap-rate-vs-cash-on-cash/",
+      "/heloc/investment-property/"
     ],
     "source": "openverse",
     "source_id": "cab5df90-832d-46d2-ae31-880fd7b0f963",
@@ -2360,7 +2361,8 @@
     "pages": [
       "/resources/",
       "/business-loans/cash-flow-forecast/",
-      "/business-loans/refinancing-existing-debt/"
+      "/business-loans/refinancing-existing-debt/",
+      "/business-loans/factor-rate-vs-apr/"
     ],
     "source": "openverse",
     "source_id": "f57581bd-d04a-4ada-b4df-937a637c4dd1",

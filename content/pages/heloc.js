@@ -184,3 +184,5 @@ module.exports.modified = '2026-12-18';
 module.exports.category.guides.unshift({"href":"/heloc/home-renovation/","title":"HELOC for home renovations","desc":"Budget staged draws, project contingency and repayment.","image":"heloc-heloc-vs-cash-out-refinance"});
 
 module.exports.category.guides.unshift({"href":"/heloc/right-of-rescission/","title":"HELOC right of rescission","desc":"Count the cancellation days and prepare a documented funding timeline.","image":"heloc-documents-checklist"});
+
+module.exports.category.guides.unshift({"href":"/heloc/investment-property/","title":"Investment property HELOC","desc":"Compare collateral, rental equity and cash-flow risk.","image":"dscr-rental-loans"});

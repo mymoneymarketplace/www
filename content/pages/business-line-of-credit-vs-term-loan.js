@@ -89,3 +89,6 @@ module.exports.modified = '2026-12-16';
 
 module.exports.body += "<p>If the purpose is to replace current debt, compare payoff quotes and total remaining costs using our <a href=\"/business-loans/refinancing-existing-debt/\">business debt refinancing guide</a>.</p>";
 module.exports.modified = '2026-12-17';
+
+module.exports.body += "<p>If a quote uses a fixed multiplier rather than an interest rate, compare cash flows in the <a href=\"/business-loans/factor-rate-vs-apr/\">factor rate versus APR worksheet</a>.</p>";
+module.exports.modified = '2026-12-21';

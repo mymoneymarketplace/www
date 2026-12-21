@@ -83,3 +83,6 @@ module.exports.modified = "2026-12-12";
 
 module.exports.body += "<p>Qualification at opening does not assure indefinite access to unused credit. Learn how a <a href=\"/heloc/credit-line-freeze/\">HELOC freeze or reduction</a> differs from the scheduled repayment transition.</p>";
 module.exports.modified = '2026-12-13';
+
+module.exports.body += "<p>For non-owner-occupied collateral, distinguish gross equity from product eligibility in our <a href=\"/heloc/investment-property/\">investment property HELOC worksheet</a>.</p>";
+module.exports.modified = '2026-12-21';
