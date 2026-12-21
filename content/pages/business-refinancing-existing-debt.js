@@ -80,3 +80,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>Compare replacement financing quoted as a multiplier using the <a href=\"/business-loans/factor-rate-vs-apr/\">factor rate versus APR worksheet</a>.</p>";
+module.exports.modified = '2026-12-21';

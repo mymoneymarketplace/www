@@ -332,7 +332,7 @@
   </url>
   <url>
     <loc>https://mymoneymarketplace.com/business-loans/cash-flow-forecast/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -355,8 +355,14 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mymoneymarketplace.com/business-loans/factor-rate-vs-apr/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mymoneymarketplace.com/business-loans/line-of-credit-vs-term-loan/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -368,7 +374,7 @@
   </url>
   <url>
     <loc>https://mymoneymarketplace.com/business-loans/refinancing-existing-debt/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -848,13 +854,13 @@
   </url>
   <url>
     <loc>https://mymoneymarketplace.com/heloc/appraisal-and-home-value/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://mymoneymarketplace.com/heloc/business-use/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -913,6 +919,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://mymoneymarketplace.com/heloc/investment-property/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://mymoneymarketplace.com/heloc/rates/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -926,7 +938,7 @@
   </url>
   <url>
     <loc>https://mymoneymarketplace.com/heloc/requirements/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

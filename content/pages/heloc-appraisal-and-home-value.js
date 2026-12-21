@@ -83,3 +83,6 @@ module.exports = {
 
 module.exports.body += "<p>If a valuation changes after the line has opened, review the <a href=\"/heloc/credit-line-freeze/\">guide to HELOC credit line restrictions</a> before relying on undrawn borrowing capacity.</p>";
 module.exports.modified = '2026-12-13';
+
+module.exports.body += "<p>Test changes in accepted rental value and occupancy restrictions in the <a href=\"/heloc/investment-property/\">investment property equity worksheet</a>.</p>";
+module.exports.modified = '2026-12-21';
