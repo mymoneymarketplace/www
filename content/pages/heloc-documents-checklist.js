@@ -108,3 +108,6 @@ module.exports.body += "<p>Before arranging an inspection or gathering property 
 module.exports.modified = "2026-12-12";
 
 module.exports.body += "<p>Keep the opening disclosures and notice together, and review the <a href=\"/heloc/right-of-rescission/\">HELOC cancellation-period guide</a>.</p>";
+
+module.exports.body += "<p>After closing, keep the draw-by-draw records described in our <a href=\"/heloc/interest-tax-deduction/\">HELOC interest and tax deduction guide</a> for your tax adviser.</p>";
+module.exports.modified = '2026-12-22';

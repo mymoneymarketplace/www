@@ -186,3 +186,6 @@ module.exports.category.guides.unshift({"href":"/heloc/home-renovation/","title"
 module.exports.category.guides.unshift({"href":"/heloc/right-of-rescission/","title":"HELOC right of rescission","desc":"Count the cancellation days and prepare a documented funding timeline.","image":"heloc-documents-checklist"});
 
 module.exports.category.guides.unshift({"href":"/heloc/investment-property/","title":"Investment property HELOC","desc":"Compare collateral, rental equity and cash-flow risk.","image":"dscr-rental-loans"});
+
+module.exports.category.guides.unshift({"href":"/heloc/interest-tax-deduction/","title":"HELOC interest and tax deductions","desc":"Trace the use of each draw and organize records before tax filing.","image":"heloc-documents-checklist"});
+module.exports.modified = '2026-12-22';

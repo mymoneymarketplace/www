@@ -3674,7 +3674,8 @@
     "pages": [
       "/heloc/documents-checklist/",
       "/heloc/business-use/",
-      "/heloc/right-of-rescission/"
+      "/heloc/right-of-rescission/",
+      "/heloc/interest-tax-deduction/"
     ],
     "source": "openverse",
     "source_id": "14f839fa-c214-4c33-9aa3-eef1f7e20eb0",
@@ -3700,7 +3701,8 @@
     "height": 640,
     "alt": "Man in a corduroy jacket reviewing and signing paperwork at an office desk",
     "pages": [
-      "/business-loans/documents-checklist/"
+      "/business-loans/documents-checklist/",
+      "/business-loans/prepayment-penalties/"
     ],
     "source": "openverse",
     "source_id": "1c027f30-cb9a-4c97-a4a9-32aaaacb7dd4",

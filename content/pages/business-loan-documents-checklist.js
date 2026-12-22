@@ -195,3 +195,6 @@ module.exports.body += "<p>For a refinancing application, use our <a href=\"/bus
 module.exports.modified = '2026-12-17';
 
 module.exports.body += "\n<p>When assets secure financing, use our <a href=\"/business-loans/collateral/\">collateral schedule worksheet</a> to organize ownership, valuation and existing claims.</p>";
+
+module.exports.body += "<p>If the requested financing replaces existing debt, collect the dated payoff records described in our <a href=\"/business-loans/prepayment-penalties/\">prepayment cost worksheet</a>.</p>";
+module.exports.modified = '2026-12-22';

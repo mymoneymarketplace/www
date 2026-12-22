@@ -86,3 +86,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>For personal debt repayment, review the <a href=\"/heloc/interest-tax-deduction/\">home equity interest tax guide</a> rather than assuming secured debt creates a deduction.</p>";
+module.exports.modified = '2026-12-22';

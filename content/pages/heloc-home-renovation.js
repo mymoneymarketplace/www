@@ -82,3 +82,6 @@ module.exports = {
 };
 
 module.exports.body += "<p>Confirm the expected funding date after the applicable <a href=\"/heloc/right-of-rescission/\">HELOC cancellation period</a>.</p>";
+
+module.exports.body += "<p>Keep invoices and trace each draw; our <a href=\"/heloc/interest-tax-deduction/\">HELOC interest and tax records guide</a> explains why project use matters for potential deductions.</p>";
+module.exports.modified = '2026-12-22';
