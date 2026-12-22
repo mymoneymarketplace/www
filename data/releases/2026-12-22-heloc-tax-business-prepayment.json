@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-22-heloc-tax-business-prepayment",
+  "publication_date": "2026-12-22",
+  "production_commit": "1796e95c9f50c6efcfb6bc8f2f29faebe6c00d71",
+  "pull_request": "https://github.com/mymoneymarketplace/www/pull/27",
+  "preparation": {
+    "status": "success",
+    "run_id": "51103399492",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/51103399492",
+    "prepared_head": "3d27544b7cfe14060b26da8a934fafeedd74be69",
+    "new_blocking_findings": 0
+  },
+  "deployment": {
+    "status": "success",
+    "run_id": "51103636220",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/51103636220"
+  },
+  "sitemap_count": 174,
+  "articles": [
+    {
+      "type": "article",
+      "path": "/heloc/interest-tax-deduction/",
+      "url": "https://mymoneymarketplace.com/heloc/interest-tax-deduction/",
+      "title": "Is HELOC Interest Tax Deductible? A 2027 Planning Guide",
+      "actual_publication_date": "2026-12-22",
+      "production_commit": "1796e95c9f50c6efcfb6bc8f2f29faebe6c00d71",
+      "deployment": {
+        "status": "success",
+        "run_id": "51103636220",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/51103636220"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/interest-tax-deduction/",
+        "verified_at": "2026-12-22T16:03:20.793280+00:00",
+        "fetched_at": "2026-12-22T16:03:20.793280+00:00",
+        "evidence": "Independent HTTPS GET HTTP 200, Age 0 and exact Git blob match to production commit. Correct canonical, H1, actual publication date, indexable robots, Clarity and worked example ($34,000). Image https://mymoneymarketplace.com/assets/img/resources-hero-960.webp HTTP 200 image/webp. Public sitemap exact blob match HTTP 200, 174 URLs including both new articles. Verified inbound links from /heloc/, /resources/, /heloc/debt-consolidation/, /heloc/documents-checklist/, /heloc/home-renovation/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/27",
+      "target_query": "HELOC interest tax deduction"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/prepayment-penalties/",
+      "url": "https://mymoneymarketplace.com/business-loans/prepayment-penalties/",
+      "title": "Business Loan Prepayment Penalties: A 2027 Payoff Worksheet",
+      "actual_publication_date": "2026-12-22",
+      "production_commit": "1796e95c9f50c6efcfb6bc8f2f29faebe6c00d71",
+      "deployment": {
+        "status": "success",
+        "run_id": "51103636220",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/51103636220"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/prepayment-penalties/",
+        "verified_at": "2026-12-22T16:03:20.793280+00:00",
+        "fetched_at": "2026-12-22T16:03:20.793280+00:00",
+        "evidence": "Independent HTTPS GET HTTP 200, Age 0 and exact Git blob match to production commit. Correct canonical, H1, actual publication date, indexable robots, Clarity and worked example ($49,360). Image https://mymoneymarketplace.com/assets/img/sba-requirements-960.webp HTTP 200 image/webp. Public sitemap exact blob match HTTP 200, 174 URLs including both new articles. Verified inbound links from /business-loans/, /resources/, /business-loans/factor-rate-vs-apr/, /business-loans/documents-checklist/, /business-loans/refinancing-existing-debt/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/27",
+      "target_query": "business loan prepayment penalties"
+    }
+  ],
+  "maintenance": [
+    {
+      "path": "/business-loans/",
+      "url": "https://mymoneymarketplace.com/business-loans/",
+      "type": "one-time legacy accuracy correction",
+      "publication_credit": 0,
+      "verification": {
+        "status": "verified",
+        "http_status": 200,
+        "verified_at": "2026-12-22T16:03:20.793280+00:00",
+        "canonical": "https://mymoneymarketplace.com/business-loans/",
+        "evidence": "Exact production blob matched on public HTTP GET, Age 0; HTML and OG titles, H1 and badge match owner instructions. New visible FAQ and matching schema answer confirmed, old rates FAQ absent; linked worksheet /business-loans/factor-rate-vs-apr/ HTTP 200 exact production blob, canonical verified; external Lendmate anchor tags byte-for-byte unchanged compared with prior main; both routes in exact public sitemap."
+      }
+    }
+  ],
+  "notes": "One successful preparation and one Pages deployment; ordinary expected-head PR merge; no new critical/high findings. Six contextual inbound links and category/Resources links verified. Reused relevant registered CC0 photos. No first-party analytics stored. No indexing request or performance-lift claim."
+}
