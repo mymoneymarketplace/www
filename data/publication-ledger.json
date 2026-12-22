@@ -633,6 +633,52 @@
       },
       "pull_request": "https://github.com/mymoneymarketplace/www/pull/24",
       "target_query": "cap rate vs cash on cash return rental property"
+    },
+    {
+      "type": "article",
+      "path": "/heloc/investment-property/",
+      "url": "https://mymoneymarketplace.com/heloc/investment-property/",
+      "title": "Investment Property HELOC: A 2027 Equity and Cash-Flow Worksheet",
+      "actual_publication_date": "2026-12-21",
+      "production_commit": "5d84a0f72e701dc4ee8bc553014e4c3df2b3ef06",
+      "deployment": {
+        "status": "success",
+        "run_id": "50841850630",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/50841850630"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/investment-property/",
+        "verified_at": "2026-12-21T16:08:01.335744+00:00",
+        "fetched_at": "2026-12-21T16:08:01.335744+00:00",
+        "evidence": "Independent HTTPS GET returned HTTP 200 with exact canonical, expected H1, publication date, indexable robots and worked example ($2,775). Image https://mymoneymarketplace.com/assets/img/dscr-rental-loans-960.webp returned HTTP 200 image content. Public sitemap returned 200 with 172 URLs including both new articles. Verified inbound links from /heloc/, /resources/, /heloc/requirements/, /heloc/business-use/, /heloc/appraisal-and-home-value/. No-compensation disclosure, Clarity and CTA link attributes separately verified. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/25",
+      "target_query": "investment property HELOC rental equity"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/factor-rate-vs-apr/",
+      "url": "https://mymoneymarketplace.com/business-loans/factor-rate-vs-apr/",
+      "title": "Factor Rate vs. APR: A 2027 Business Financing Cost Worksheet",
+      "actual_publication_date": "2026-12-21",
+      "production_commit": "5d84a0f72e701dc4ee8bc553014e4c3df2b3ef06",
+      "deployment": {
+        "status": "success",
+        "run_id": "50841850630",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/50841850630"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/factor-rate-vs-apr/",
+        "verified_at": "2026-12-21T16:08:02.095058+00:00",
+        "fetched_at": "2026-12-21T16:08:02.095058+00:00",
+        "evidence": "Independent HTTPS GET returned HTTP 200 with exact canonical, expected H1, publication date, indexable robots and worked example (65.7%). Image https://mymoneymarketplace.com/assets/img/resources-960.webp returned HTTP 200 image content. Public sitemap returned 200 with 172 URLs including both new articles. Verified inbound links from /business-loans/, /resources/, /business-loans/cash-flow-forecast/, /business-loans/line-of-credit-vs-term-loan/, /business-loans/refinancing-existing-debt/. No-compensation disclosure, Clarity and CTA link attributes separately verified. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/25",
+      "target_query": "factor rate vs APR business financing"
     }
   ]
 }

@@ -80,3 +80,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>When comparing early settlement options, use our <a href=\"/business-loans/prepayment-penalties/\">business prepayment cost worksheet</a> to evaluate a dated payoff against remaining payments.</p>";
+module.exports.modified = '2026-12-22';

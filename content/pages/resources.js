@@ -126,3 +126,7 @@ module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/re
 
 module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/investment-property/","title":"Investment property HELOC","desc":"Compare collateral, rental equity and cash-flow risk.","image":"dscr-rental-loans"});
 module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/factor-rate-vs-apr/","title":"Factor rate vs. APR","desc":"Compare net proceeds, total payments and annualized costs.","image":"resources"});
+
+module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/interest-tax-deduction/","title":"HELOC interest and tax deductions","desc":"Trace the use of each draw and organize records before tax filing.","image":"heloc-documents-checklist"});
+module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/prepayment-penalties/","title":"Business financing prepayment costs","desc":"Compare dated payoff quotes, early-payment fees and remaining cash reserves.","image":"business-loan-documents-checklist"});
+module.exports.modified = '2026-12-22';

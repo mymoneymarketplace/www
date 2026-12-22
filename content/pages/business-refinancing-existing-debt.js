@@ -83,3 +83,6 @@ module.exports = {
 
 module.exports.body += "<p>Compare replacement financing quoted as a multiplier using the <a href=\"/business-loans/factor-rate-vs-apr/\">factor rate versus APR worksheet</a>.</p>";
 module.exports.modified = '2026-12-21';
+
+module.exports.body += "<p>Before replacing an existing loan, review the <a href=\"/business-loans/prepayment-penalties/\">business loan prepayment worksheet</a> for potential charges and liquidity effects.</p>";
+module.exports.modified = '2026-12-22';
