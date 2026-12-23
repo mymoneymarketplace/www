@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-23-borrowing-base-balloon",
+  "publication_date": "2026-12-23",
+  "production_commit": "ddcfe9d2d90975178d34876ce388082cf7a3e5e6",
+  "pull_request": "https://github.com/mymoneymarketplace/www/pull/28",
+  "preparation": {
+    "status": "success",
+    "run_id": "51378613468",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/51378613468",
+    "prepared_head": "f8e947aea6c942382befb9d3ada50c218552180e",
+    "new_blocking_findings": 0
+  },
+  "deployment": {
+    "status": "success",
+    "run_id": "51378839546",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/51378839546"
+  },
+  "sitemap_count": 176,
+  "articles": [
+    {
+      "type": "article",
+      "path": "/business-loans/borrowing-base/",
+      "url": "https://mymoneymarketplace.com/business-loans/borrowing-base/",
+      "title": "Business Borrowing Base: A Receivables and Inventory Worksheet",
+      "actual_publication_date": "2026-12-23",
+      "production_commit": "ddcfe9d2d90975178d34876ce388082cf7a3e5e6",
+      "deployment": {
+        "status": "success",
+        "run_id": "51378839546",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/51378839546"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/borrowing-base/",
+        "verified_at": "2026-12-23T16:15:39.006355+00:00",
+        "fetched_at": "2026-12-23T16:15:39.006355+00:00",
+        "evidence": "Independent HTTPS GET HTTP 200 Age 0; exact production Git blob b1236b832828b9f1ee54f727d4491edf1a462f71; correct canonical, heading, indexable robots, Clarity and CTA markup, worked example ($27,000). Publication date 2026-12-23 independently confirmed in Article JSON-LD in a follow-up GET. Image https://mymoneymarketplace.com/assets/img/working-capital-960.webp HTTP 200 image/webp. Public sitemap HTTP 200 Age 0 exact production blob 4e7f2062ba6c1adba8d5cc5a59c98a3cc59beb21, 176 URLs including both new pages. Verified exact revision and inbound links from /business-loans/, /resources/, /business-loans/collateral/, /business-loans/cash-flow-forecast/, /business-loans/line-of-credit-vs-term-loan/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/28",
+      "target_query": "business borrowing base receivables inventory"
+    },
+    {
+      "type": "article",
+      "path": "/real-estate-financing/balloon-payment/",
+      "url": "https://mymoneymarketplace.com/real-estate-financing/balloon-payment/",
+      "title": "Commercial Mortgage Balloon Payments: A Maturity Planning Worksheet",
+      "actual_publication_date": "2026-12-23",
+      "production_commit": "ddcfe9d2d90975178d34876ce388082cf7a3e5e6",
+      "deployment": {
+        "status": "success",
+        "run_id": "51378839546",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/51378839546"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/real-estate-financing/balloon-payment/",
+        "verified_at": "2026-12-23T16:15:39.006355+00:00",
+        "fetched_at": "2026-12-23T16:15:39.006355+00:00",
+        "evidence": "Independent HTTPS GET HTTP 200 Age 0; exact production Git blob 3633c7a0483c7c486d361e05c4112a941e03057f; correct canonical, heading, indexable robots, Clarity and CTA markup, worked example ($269,796 and $30,796). Publication date 2026-12-23 independently confirmed in Article JSON-LD in a follow-up GET. Image https://mymoneymarketplace.com/assets/img/dscr-rental-loans-960.webp HTTP 200 image/webp. Public sitemap HTTP 200 Age 0 exact production blob 4e7f2062ba6c1adba8d5cc5a59c98a3cc59beb21, 176 URLs including both new pages. Verified exact revision and inbound links from /real-estate-financing/, /resources/, /real-estate-financing/bridge-loans/, /real-estate-financing/dscr-loans/, /real-estate-financing/rental-property-cash-flow/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/28",
+      "target_query": "commercial mortgage balloon payment maturity"
+    }
+  ],
+  "maintenance": [
+    {
+      "path": "/business-loans/",
+      "url": "https://mymoneymarketplace.com/business-loans/",
+      "type": "one-time legacy disclosure consistency",
+      "publication_credit": 0,
+      "verification": {
+        "status": "verified",
+        "http_status": 200,
+        "verified_at": "2026-12-23T16:15:39.006355+00:00",
+        "canonical": "https://mymoneymarketplace.com/business-loans/",
+        "evidence": "Independent public HTTP GET Age 0 exact production blob bc628974451e872bc68ee8b49c275239e3edac3f. .featured-disclaimer matches approved affiliation-and-not-an-independent-recommendation text and Disclosures link; old caption absent after generation. Four Lendmate external anchor tags unchanged compared with prior main and pre-release live page. Canonical, sitemap and recently corrected H1 verified. No CTR or causal lift claim."
+      }
+    }
+  ],
+  "notes": "One successful preparation and one Pages deployment, expected-head normal merge. Tests passed, zero new critical/high findings, six contextual inbound links plus hubs verified. Registered CC0 photographs reused. Calculator deferred; no separate deploy. No first-party analytics stored."
+}
