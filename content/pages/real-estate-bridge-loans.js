@@ -89,3 +89,6 @@ module.exports.modified = '2026-12-15';
 
 module.exports.body += "<p>When evaluating a stabilized rental as an alternative to a bridge-funded project, compare required equity and remaining cash in our <a href=\"/real-estate-financing/rental-purchase-reserves/\">rental purchase cash and reserves worksheet</a>.</p>";
 module.exports.modified = '2026-12-18';
+
+module.exports.body += "<p>For stabilized commercial mortgages with amortizing installments, see the <a href=\"/real-estate-financing/balloon-payment/\">balloon payment worksheet</a> for a distinct remaining-principal example.</p>";
+module.exports.modified = '2026-12-23';

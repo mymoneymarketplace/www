@@ -96,3 +96,6 @@ module.exports.body += "<p>For a purchase, estimate closing funds and separately
 module.exports.modified = '2026-12-18';
 
 module.exports.body += "<p>Coverage is not an investor return measure; compare the <a href=\"/real-estate-financing/cap-rate-vs-cash-on-cash/\">cap rate and cash-on-cash return calculations</a>.</p>";
+
+module.exports.body += "<p>A rental mortgage may also have principal due at maturity; use the <a href=\"/real-estate-financing/balloon-payment/\">balloon payment worksheet</a> to plan for the refinance gap.</p>";
+module.exports.modified = '2026-12-23';

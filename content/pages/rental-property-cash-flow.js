@@ -135,3 +135,6 @@ module.exports.body += "<p>When rental income depends on a property still being 
 module.exports.modified = '2026-12-15';
 
 module.exports.body += "<p>To compare property-level income with cash actually invested, use the <a href=\"/real-estate-financing/cap-rate-vs-cash-on-cash/\">cap rate and cash-on-cash worksheet</a>.</p>";
+
+module.exports.body += "<p>Include future loan maturity in the property budget; the <a href=\"/real-estate-financing/balloon-payment/\">balloon payment worksheet</a> models a possible refinance funding gap.</p>";
+module.exports.modified = '2026-12-23';

@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-22-heloc-tax-business-prepayment",
+  "request_id": "2026-12-23-borrowing-base-balloon",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-22",
+  "publication_date": "2026-12-23",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 174,
+  "sitemap_count": 176,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,21 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/heloc/interest-tax-deduction/",
-      "hub": "/heloc/",
+      "path": "/business-loans/borrowing-base/",
+      "hub": "/business-loans/",
       "contextual_inbound": [
-        "/heloc/debt-consolidation/",
-        "/heloc/documents-checklist/",
-        "/heloc/home-renovation/"
+        "/business-loans/cash-flow-forecast/",
+        "/business-loans/collateral/",
+        "/business-loans/line-of-credit-vs-term-loan/"
       ]
     },
     {
-      "path": "/business-loans/prepayment-penalties/",
-      "hub": "/business-loans/",
+      "path": "/real-estate-financing/balloon-payment/",
+      "hub": "/real-estate-financing/",
       "contextual_inbound": [
-        "/business-loans/documents-checklist/",
-        "/business-loans/factor-rate-vs-apr/",
-        "/business-loans/refinancing-existing-debt/"
+        "/real-estate-financing/bridge-loans/",
+        "/real-estate-financing/dscr-loans/",
+        "/real-estate-financing/rental-property-cash-flow/"
       ]
     }
   ]

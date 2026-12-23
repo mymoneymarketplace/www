@@ -114,3 +114,7 @@ module.exports.modified = '2026-12-18';
 
 module.exports.related.unshift({"href":"/real-estate-financing/cap-rate-vs-cash-on-cash/","title":"Cap rate vs. cash-on-cash return","desc":"Separate property income from financed investor cash flow.","image":"dscr-rental-loans"});
 module.exports.body += "<p>Compare property yield and the effect of borrowing in our <a href=\"/real-estate-financing/cap-rate-vs-cash-on-cash/\">cap rate versus cash-on-cash worksheet</a>.</p>";
+
+module.exports.related.unshift({"href":"/real-estate-financing/balloon-payment/","title":"Commercial mortgage balloon payments","desc":"Estimate maturity balances and refinancing gaps.","image":"dscr-rental-loans"});
+module.exports.body += "<p>When the loan term ends before amortization, estimate the remaining principal using our <a href=\"/real-estate-financing/balloon-payment/\">commercial mortgage balloon payment worksheet</a>.</p>";
+module.exports.modified = '2026-12-23';
