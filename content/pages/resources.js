@@ -130,3 +130,7 @@ module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/busin
 module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/interest-tax-deduction/","title":"HELOC interest and tax deductions","desc":"Trace the use of each draw and organize records before tax filing.","image":"heloc-documents-checklist"});
 module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/prepayment-penalties/","title":"Business financing prepayment costs","desc":"Compare dated payoff quotes, early-payment fees and remaining cash reserves.","image":"business-loan-documents-checklist"});
 module.exports.modified = '2026-12-22';
+
+module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/borrowing-base/","title":"Business borrowing base","desc":"Calculate eligible collateral, reserves and available credit.","image":"working-capital"});
+module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/real-estate-financing/balloon-payment/","title":"Commercial mortgage balloon payments","desc":"Estimate maturity balances and refinancing gaps.","image":"dscr-rental-loans"});
+module.exports.modified = '2026-12-23';

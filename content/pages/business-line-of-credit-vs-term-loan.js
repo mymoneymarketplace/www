@@ -92,3 +92,6 @@ module.exports.modified = '2026-12-17';
 
 module.exports.body += "<p>If a quote uses a fixed multiplier rather than an interest rate, compare cash flows in the <a href=\"/business-loans/factor-rate-vs-apr/\">factor rate versus APR worksheet</a>.</p>";
 module.exports.modified = '2026-12-21';
+
+module.exports.body += "<p>For a line secured by receivables and inventory, use the <a href=\"/business-loans/borrowing-base/\">borrowing base worksheet</a> to calculate collateral-based availability.</p>";
+module.exports.modified = '2026-12-23';

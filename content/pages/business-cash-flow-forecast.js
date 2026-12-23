@@ -97,3 +97,6 @@ module.exports.body += "\n<p>Keep asset coverage separate from repayment capacit
 
 module.exports.body += "<p>Convert short-term financing quotations to dated cash flows using the <a href=\"/business-loans/factor-rate-vs-apr/\">factor rate versus APR worksheet</a>.</p>";
 module.exports.modified = '2026-12-21';
+
+module.exports.body += "<p>When planned receipts are late, check the <a href=\"/business-loans/borrowing-base/\">borrowing base worksheet</a> for potential reductions in available revolving credit.</p>";
+module.exports.modified = '2026-12-23';

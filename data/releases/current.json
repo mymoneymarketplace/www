@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-22-heloc-tax-business-prepayment",
-  "publication_date": "2026-12-22",
+  "id": "2026-12-23-borrowing-base-balloon",
+  "publication_date": "2026-12-23",
   "articles": [
     {
-      "module": "content/pages/heloc-interest-tax-deduction.js"
+      "module": "content/pages/business-borrowing-base.js"
     },
     {
-      "module": "content/pages/business-prepayment-penalties.js"
+      "module": "content/pages/real-estate-balloon-payment.js"
     }
   ],
   "trust_pages": []

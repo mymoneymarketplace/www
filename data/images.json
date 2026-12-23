@@ -1937,7 +1937,8 @@
       "/real-estate-financing/dscr-loans/",
       "/real-estate-financing/rental-purchase-reserves/",
       "/real-estate-financing/cap-rate-vs-cash-on-cash/",
-      "/heloc/investment-property/"
+      "/heloc/investment-property/",
+      "/real-estate-financing/balloon-payment/"
     ],
     "source": "openverse",
     "source_id": "cab5df90-832d-46d2-ae31-880fd7b0f963",
@@ -3621,7 +3622,8 @@
     "height": 866,
     "alt": "Overhead view of workers packing boxed inventory along a conveyor line in a warehouse",
     "pages": [
-      "/working-capital/"
+      "/working-capital/",
+      "/business-loans/borrowing-base/"
     ],
     "source": "openverse",
     "source_id": "e0a538cd-fb82-4f82-943c-b9f718638c6f",
