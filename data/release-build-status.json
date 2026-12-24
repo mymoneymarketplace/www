@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-23-borrowing-base-balloon",
+  "request_id": "2026-12-24-statement-covenants",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-23",
+  "publication_date": "2026-12-24",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 176,
+  "sitemap_count": 178,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,21 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/business-loans/borrowing-base/",
-      "hub": "/business-loans/",
+      "path": "/heloc/statement-errors/",
+      "hub": "/heloc/",
       "contextual_inbound": [
-        "/business-loans/cash-flow-forecast/",
-        "/business-loans/collateral/",
-        "/business-loans/line-of-credit-vs-term-loan/"
+        "/heloc/credit-line-freeze/",
+        "/heloc/draw-period/",
+        "/heloc/rates/"
       ]
     },
     {
-      "path": "/real-estate-financing/balloon-payment/",
-      "hub": "/real-estate-financing/",
+      "path": "/business-loans/loan-covenants/",
+      "hub": "/business-loans/",
       "contextual_inbound": [
-        "/real-estate-financing/bridge-loans/",
-        "/real-estate-financing/dscr-loans/",
-        "/real-estate-financing/rental-property-cash-flow/"
+        "/business-loans/borrowing-base/",
+        "/business-loans/cash-flow-forecast/",
+        "/business-loans/collateral/"
       ]
     }
   ]
