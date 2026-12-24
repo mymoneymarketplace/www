@@ -2022,7 +2022,8 @@
       "/heloc/draw-period/",
       "/heloc/credit-line-freeze/",
       "/heloc/fixed-rate-conversion/",
-      "/heloc/debt-consolidation/"
+      "/heloc/debt-consolidation/",
+      "/heloc/statement-errors/"
     ],
     "source": "openverse",
     "source_id": "cb251e7e-6a2c-4217-bc06-8afbaa5a1f7a",
@@ -2363,7 +2364,8 @@
       "/resources/",
       "/business-loans/cash-flow-forecast/",
       "/business-loans/refinancing-existing-debt/",
-      "/business-loans/factor-rate-vs-apr/"
+      "/business-loans/factor-rate-vs-apr/",
+      "/business-loans/loan-covenants/"
     ],
     "source": "openverse",
     "source_id": "f57581bd-d04a-4ada-b4df-937a637c4dd1",

@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-23-borrowing-base-balloon",
-  "publication_date": "2026-12-23",
+  "id": "2026-12-24-statement-covenants",
+  "publication_date": "2026-12-24",
   "articles": [
     {
-      "module": "content/pages/business-borrowing-base.js"
+      "module": "content/pages/heloc-statement-errors.js"
     },
     {
-      "module": "content/pages/real-estate-balloon-payment.js"
+      "module": "content/pages/business-loan-covenants.js"
     }
   ],
   "trust_pages": []

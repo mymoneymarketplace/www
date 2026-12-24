@@ -89,3 +89,5 @@ module.exports = {
 
 module.exports.body += "<p>Eligible assets can affect revolving credit capacity; use the <a href=\"/business-loans/borrowing-base/\">borrowing base worksheet</a> to test advance rates and exclusions.</p>";
 module.exports.modified = '2026-12-23';
+
+module.exports.body += "\n<p>Check restrictions on additional liens and other agreement obligations with the <a href=\"/business-loans/loan-covenants/\">business loan covenant checklist</a>.</p>";
