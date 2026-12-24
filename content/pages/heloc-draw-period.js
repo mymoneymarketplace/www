@@ -94,3 +94,5 @@ module.exports.body += "<p>If transferring consumer balances to a line, compare 
 module.exports.modified = '2026-12-18';
 
 module.exports.body += "\n<p>For a project with progress invoices, our <a href=\"/heloc/home-renovation/\">HELOC home renovation budget guide</a> compares staged draws and project reserves.</p>";
+
+module.exports.body += "\n<p>Review how principal and interest are credited with our <a href=\"/heloc/statement-errors/\">HELOC statement review worksheet</a>.</p>";

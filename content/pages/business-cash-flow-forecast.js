@@ -100,3 +100,5 @@ module.exports.modified = '2026-12-21';
 
 module.exports.body += "<p>When planned receipts are late, check the <a href=\"/business-loans/borrowing-base/\">borrowing base worksheet</a> for potential reductions in available revolving credit.</p>";
 module.exports.modified = '2026-12-23';
+
+module.exports.body += "\n<p>Track agreement-defined tests and reporting deadlines alongside the forecast using the <a href=\"/business-loans/loan-covenants/\">business loan covenant worksheet</a>.</p>";

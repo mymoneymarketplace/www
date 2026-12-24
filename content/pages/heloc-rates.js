@@ -106,3 +106,5 @@ module.exports.modified = '2026-12-16';
 
 module.exports.body += "<p>A lower rate alone does not establish savings when paying off other debts; compare the payoff horizon in our <a href=\"/heloc/debt-consolidation/\">HELOC debt consolidation worksheet</a>.</p>";
 module.exports.modified = '2026-12-18';
+
+module.exports.body += "\n<p>For discrepancies between expected interest and the actual bill, see the <a href=\"/heloc/statement-errors/\">HELOC statement reconciliation checklist</a>.</p>";

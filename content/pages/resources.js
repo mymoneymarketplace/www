@@ -134,3 +134,7 @@ module.exports.modified = '2026-12-22';
 module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/borrowing-base/","title":"Business borrowing base","desc":"Calculate eligible collateral, reserves and available credit.","image":"working-capital"});
 module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/real-estate-financing/balloon-payment/","title":"Commercial mortgage balloon payments","desc":"Estimate maturity balances and refinancing gaps.","image":"dscr-rental-loans"});
 module.exports.modified = '2026-12-23';
+
+module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/statement-errors/","title":"HELOC statement errors","desc":"Reconcile draws and payment credits and prepare a billing inquiry.","image":"heloc-draw-period"});
+module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/loan-covenants/","title":"Business loan covenants","desc":"Build a reporting calendar and test financial headroom.","image":"resources"});
+module.exports.modified = '2026-12-24';

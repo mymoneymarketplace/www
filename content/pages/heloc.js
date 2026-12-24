@@ -189,3 +189,5 @@ module.exports.category.guides.unshift({"href":"/heloc/investment-property/","ti
 
 module.exports.category.guides.unshift({"href":"/heloc/interest-tax-deduction/","title":"HELOC interest and tax deductions","desc":"Trace the use of each draw and organize records before tax filing.","image":"heloc-documents-checklist"});
 module.exports.modified = '2026-12-22';
+
+module.exports.category.guides.unshift({"href":"/heloc/statement-errors/","title":"HELOC statement errors","desc":"Reconcile draws and payment credits and prepare a billing inquiry.","image":"heloc-draw-period"});

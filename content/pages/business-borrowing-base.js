@@ -74,3 +74,5 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "\n<p>Track separate reporting obligations and financial tests using the <a href=\"/business-loans/loan-covenants/\">loan covenant calendar</a>.</p>";
