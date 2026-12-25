@@ -99,3 +99,6 @@ module.exports.body += "<p>Coverage is not an investor return measure; compare t
 
 module.exports.body += "<p>A rental mortgage may also have principal due at maturity; use the <a href=\"/real-estate-financing/balloon-payment/\">balloon payment worksheet</a> to plan for the refinance gap.</p>";
 module.exports.modified = '2026-12-23';
+
+module.exports.body += "<p>Validate the rental inputs with the <a href=\"/real-estate-financing/rent-roll/\">rent roll review worksheet</a> before comparing coverage.</p>";
+module.exports.modified='2026-12-25';

@@ -82,3 +82,6 @@ module.exports = {
 };
 
 module.exports.body += "<p>After estimating initial cash, use the <a href=\"/real-estate-financing/cap-rate-vs-cash-on-cash/\">cap rate versus cash-on-cash return worksheet</a>.</p>";
+
+module.exports.body += "<p>Map lease rollover and possible missed collections with the <a href=\"/real-estate-financing/rent-roll/\">rent roll worksheet</a> before sizing reserves.</p>";
+module.exports.modified='2026-12-25';

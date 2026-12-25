@@ -118,3 +118,6 @@ module.exports.body += "<p>Compare property yield and the effect of borrowing in
 module.exports.related.unshift({"href":"/real-estate-financing/balloon-payment/","title":"Commercial mortgage balloon payments","desc":"Estimate maturity balances and refinancing gaps.","image":"dscr-rental-loans"});
 module.exports.body += "<p>When the loan term ends before amortization, estimate the remaining principal using our <a href=\"/real-estate-financing/balloon-payment/\">commercial mortgage balloon payment worksheet</a>.</p>";
 module.exports.modified = '2026-12-23';
+
+module.exports.body += "<p>Before relying on property income, use the <a href=\"/real-estate-financing/rent-roll/\">rent roll review worksheet</a> to reconcile signed leases, collections and expirations.</p>";
+module.exports.modified='2026-12-25';

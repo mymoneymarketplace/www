@@ -771,6 +771,52 @@
       },
       "pull_request": "https://github.com/mymoneymarketplace/www/pull/28",
       "target_query": "commercial mortgage balloon payment maturity"
+    },
+    {
+      "type": "article",
+      "path": "/heloc/statement-errors/",
+      "url": "https://mymoneymarketplace.com/heloc/statement-errors/",
+      "title": "HELOC Statement Errors: A Review and Dispute Checklist",
+      "actual_publication_date": "2026-12-24",
+      "production_commit": "1bf8a322a47c2962c5de1d8cb68223049c78aaa3",
+      "deployment": {
+        "status": "success",
+        "run_id": "51621294351",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/51621294351"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/statement-errors/",
+        "verified_at": "2026-12-24T16:08:26.428693+00:00",
+        "fetched_at": "2026-12-24T16:08:26.428693+00:00",
+        "evidence": "Independent HTTPS GET 200 Age 0 exact production Git blob ac0a93eda20cce657144e7d5b3d1614a9de546bc; exact canonical, heading, indexability, publication date string, Clarity and CTA markup, illustrative result $34,900. Image /assets/img/heloc-draw-period-960.webp returned 200 image/webp. Public sitemap 200 Age 0 exact production Git blob c9bdfb8a520a57b12cd191cb8d5e8164d85e745f, 178 URLs including both articles. Verified exact production inbound pages /heloc/, /resources/, /heloc/rates/, /heloc/draw-period/, /heloc/credit-line-freeze/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/29",
+      "target_query": "HELOC statement errors"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/loan-covenants/",
+      "url": "https://mymoneymarketplace.com/business-loans/loan-covenants/",
+      "title": "Business Loan Covenants: A Reporting and Headroom Worksheet",
+      "actual_publication_date": "2026-12-24",
+      "production_commit": "1bf8a322a47c2962c5de1d8cb68223049c78aaa3",
+      "deployment": {
+        "status": "success",
+        "run_id": "51621294351",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/51621294351"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/loan-covenants/",
+        "verified_at": "2026-12-24T16:08:26.516854+00:00",
+        "fetched_at": "2026-12-24T16:08:26.516854+00:00",
+        "evidence": "Independent HTTPS GET 200 Age 0 exact production Git blob 66d644d1db3c77ab15ddd6e3688314ab2e46e979; exact canonical, heading, indexability, publication date string, Clarity and CTA markup, illustrative result $30,000. Image /assets/img/resources-960.webp returned 200 image/webp. Public sitemap 200 Age 0 exact production Git blob c9bdfb8a520a57b12cd191cb8d5e8164d85e745f, 178 URLs including both articles. Verified exact production inbound pages /business-loans/, /resources/, /business-loans/cash-flow-forecast/, /business-loans/borrowing-base/, /business-loans/collateral/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/29",
+      "target_query": "business loan covenants"
     }
   ]
 }

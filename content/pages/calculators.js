@@ -18,3 +18,8 @@ module.exports = {
 };
 
 module.exports.sections.find(s=>s.id==='how').html += '<p>Rental investors can also use the <a href="/real-estate-financing/dscr-loans/">DSCR rental property loan guide</a> to interpret the estimate.</p>';
+
+module.exports.title='Financial Calculators: Home Equity, Business and Rental';
+module.exports.metaDesc='Estimate home equity borrowing, fixed home equity and business loan payments, and rental property debt service coverage.';
+module.exports.sections.find(s=>s.id==='tools').items.push({"href":"/calculators/business-loan-payment/","kicker":"Business financing","title":"Business Loan Payment Calculator","desc":"Estimate fixed monthly principal and interest, total payments and interest."});
+module.exports.modified='2026-12-25';

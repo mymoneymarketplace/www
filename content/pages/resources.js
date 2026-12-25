@@ -138,3 +138,8 @@ module.exports.modified = '2026-12-23';
 module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/statement-errors/","title":"HELOC statement errors","desc":"Reconcile draws and payment credits and prepare a billing inquiry.","image":"heloc-draw-period"});
 module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/loan-covenants/","title":"Business loan covenants","desc":"Build a reporting calendar and test financial headroom.","image":"resources"});
 module.exports.modified = '2026-12-24';
+
+module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/debt-schedule/","title":"Business debt schedule","desc":"Reconcile debt balances and map maturities.","image":"business-loan-documents-checklist"});
+module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/real-estate-financing/rent-roll/","title":"Rent roll review","desc":"Reconcile leases and receipts, and map expirations.","image":"dscr-rental-loans"});
+module.exports.sections.find(s=>s.id==='calculators').items.push({"href":"/calculators/business-loan-payment/","title":"Business Loan Payment Calculator","desc":"Estimate fixed monthly principal and interest and total scheduled payments."});
+module.exports.modified='2026-12-25';

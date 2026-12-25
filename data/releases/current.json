@@ -1,12 +1,17 @@
 {
-  "id": "2026-12-24-statement-covenants",
-  "publication_date": "2026-12-24",
+  "id": "2026-12-25-debt-schedule-rent-roll",
+  "publication_date": "2026-12-25",
   "articles": [
     {
-      "module": "content/pages/heloc-statement-errors.js"
+      "module": "content/pages/business-debt-schedule.js"
     },
     {
-      "module": "content/pages/business-loan-covenants.js"
+      "module": "content/pages/real-estate-rent-roll.js"
+    }
+  ],
+  "calculator_pages": [
+    {
+      "module": "content/pages/calculators-business-loan-payment.js"
     }
   ],
   "trust_pages": []

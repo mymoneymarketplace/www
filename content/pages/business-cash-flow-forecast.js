@@ -102,3 +102,6 @@ module.exports.body += "<p>When planned receipts are late, check the <a href=\"/
 module.exports.modified = '2026-12-23';
 
 module.exports.body += "\n<p>Track agreement-defined tests and reporting deadlines alongside the forecast using the <a href=\"/business-loans/loan-covenants/\">business loan covenant worksheet</a>.</p>";
+
+module.exports.body += "<p>Start with the <a href=\"/business-loans/debt-schedule/\">business debt schedule</a> to reconcile existing balances and maturities. For a proposed fixed-rate monthly term loan, estimate the payment with the <a href=\"/calculators/business-loan-payment/\">business loan payment calculator</a>.</p>";
+module.exports.modified='2026-12-25';
