@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-24-statement-covenants",
+  "request_id": "2026-12-25-debt-schedule-rent-roll",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-24",
+  "publication_date": "2026-12-25",
   "result": "passed",
   "article_count": 2,
-  "calculator_count": 0,
+  "calculator_count": 1,
   "trust_page_count": 0,
-  "sitemap_count": 178,
+  "sitemap_count": 181,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,22 +27,27 @@
   },
   "discovery": [
     {
-      "path": "/heloc/statement-errors/",
-      "hub": "/heloc/",
+      "path": "/business-loans/debt-schedule/",
+      "hub": "/business-loans/",
       "contextual_inbound": [
-        "/heloc/credit-line-freeze/",
-        "/heloc/draw-period/",
-        "/heloc/rates/"
+        "/business-loans/cash-flow-forecast/",
+        "/business-loans/documents-checklist/",
+        "/business-loans/refinancing-existing-debt/"
       ]
     },
     {
-      "path": "/business-loans/loan-covenants/",
-      "hub": "/business-loans/",
+      "path": "/real-estate-financing/rent-roll/",
+      "hub": "/real-estate-financing/",
       "contextual_inbound": [
-        "/business-loans/borrowing-base/",
-        "/business-loans/cash-flow-forecast/",
-        "/business-loans/collateral/"
+        "/real-estate-financing/dscr-loans/",
+        "/real-estate-financing/rental-property-cash-flow/",
+        "/real-estate-financing/rental-purchase-reserves/"
       ]
+    },
+    {
+      "path": "/calculators/business-loan-payment/",
+      "hub": "/calculators/",
+      "contextual_inbound": []
     }
   ]
 }
