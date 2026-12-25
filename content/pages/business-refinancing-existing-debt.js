@@ -86,3 +86,6 @@ module.exports.modified = '2026-12-21';
 
 module.exports.body += "<p>Before replacing an existing loan, review the <a href=\"/business-loans/prepayment-penalties/\">business loan prepayment worksheet</a> for potential charges and liquidity effects.</p>";
 module.exports.modified = '2026-12-22';
+
+module.exports.body += "<p>Reconcile the original obligations first with the <a href=\"/business-loans/debt-schedule/\">business debt schedule</a> before requesting payoff quotes.</p>";
+module.exports.modified='2026-12-25';

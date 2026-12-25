@@ -138,3 +138,6 @@ module.exports.body += "<p>To compare property-level income with cash actually i
 
 module.exports.body += "<p>Include future loan maturity in the property budget; the <a href=\"/real-estate-financing/balloon-payment/\">balloon payment worksheet</a> models a possible refinance funding gap.</p>";
 module.exports.modified = '2026-12-23';
+
+module.exports.body += "<p>Use the <a href=\"/real-estate-financing/rent-roll/\">rent roll review</a> to distinguish rent collected from contractual and projected income.</p>";
+module.exports.modified='2026-12-25';

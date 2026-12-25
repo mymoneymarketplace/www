@@ -198,3 +198,6 @@ module.exports.body += "\n<p>When assets secure financing, use our <a href=\"/bu
 
 module.exports.body += "<p>If the requested financing replaces existing debt, collect the dated payoff records described in our <a href=\"/business-loans/prepayment-penalties/\">prepayment cost worksheet</a>.</p>";
 module.exports.modified = '2026-12-22';
+
+module.exports.body += "<p>Use the <a href=\"/business-loans/debt-schedule/\">business debt schedule worksheet</a> to list each obligation, payment frequency and maturity.</p>";
+module.exports.modified='2026-12-25';

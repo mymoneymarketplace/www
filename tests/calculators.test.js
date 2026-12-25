@@ -91,3 +91,7 @@ test('DSCR: degenerate terms rejected (fractional amortization, 0% interest-only
     const r2 = C.dscr({ ...base, amortYears: 0, ratePct: 0 });
     assert.equal(r2.ok, false); assert.ok(r2.errors.ratePct);
 });
+
+const BusinessPayment = require('../assets/calc/business-loan-payment.js');
+test('Business payment: fixed and zero-rate fixtures',()=>{const x=BusinessPayment.calculate({amount:'60,000',rate:'12',term:'24'});assert.equal(x.ok,true);assert.equal(BusinessPayment.money(x.monthlyPayment),'$2,824.41');assert.equal(BusinessPayment.money(x.totalPayments),'$67,785.80');assert.equal(BusinessPayment.money(x.totalInterest),'$7,785.80');const y=BusinessPayment.calculate({amount:12000,rate:0,term:12});assert.equal(y.monthlyPayment,1000);assert.equal(y.totalInterest,0);const z=BusinessPayment.calculate({amount:60000,rate:0,term:24});assert.equal(z.monthlyPayment,2500);assert.equal(z.totalPayments,60000);assert.equal(z.totalInterest,0);});
+test('Business payment: invalid and fractional terms',()=>{for(const [k,v] of [['amount','abc'],['amount',0],['term',0],['term',1.5],['rate','Infinity'],['rate','-1'],['amount','12,34']]){const x=BusinessPayment.calculate({amount:60000,rate:12,term:24,[k]:v});assert.equal(x.ok,false);assert.ok(x.errors[k]);}});
