@@ -10,7 +10,7 @@ module.exports = {
     published: '2026-12-04',
     modified: '2026-12-10',
     body: `
-<form class="calc" id="dscr-calc" novalidate onsubmit="return false">
+<form class="calc" id="dscr-calc" data-clarity-mask="true" novalidate onsubmit="return false">
 <div class="calc__inputs"><h2>The rental</h2>
 <div class="field"><label for="rent">Monthly rent</label><div class="input"><span>$</span><input id="rent" name="rent" type="text" inputmode="decimal" value="2,600" aria-describedby="rent-err rent-hint" autocomplete="off"></div><input type="range" data-for="rent" min="500" max="15000" step="25" value="2600" aria-label="Monthly rent slider" tabindex="-1"><span class="hint" id="rent-hint">Use the lease or an appraiser’s market-rent estimate.</span><span class="err" id="rent-err" role="alert"></span></div>
 <div class="field"><label for="loan">Loan amount</label><div class="input"><span>$</span><input id="loan" name="loan" type="text" inputmode="decimal" value="280,000" aria-describedby="loan-err" autocomplete="off"></div><input type="range" data-for="loan" min="50000" max="2000000" step="5000" value="280000" aria-label="Loan amount slider" tabindex="-1"><span class="err" id="loan-err" role="alert"></span></div>

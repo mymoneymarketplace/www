@@ -95,3 +95,5 @@ module.exports = {
 module.exports.body += "\n<p>Households financing a renovation can use the <a href=\"/heloc/home-renovation/\">project budget and contingency worksheet</a> to prepare for restricted draws.</p>";
 
 module.exports.body += "\n<p>If a statement shows an unexpected draw or payment allocation, use the <a href=\"/heloc/statement-errors/\">billing-error review checklist</a>.</p>";
+
+module.exports.body += "<p>For a transaction-level estimate of accrued interest, use the <a href=\"/heloc/interest-calculation/\">HELOC daily-balance interest worksheet</a> and compare the result with the terms in your agreement.</p>";

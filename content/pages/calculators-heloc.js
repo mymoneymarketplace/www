@@ -10,7 +10,7 @@ module.exports = {
     published: '2026-12-04',
     modified: '2026-12-04',
     body: `
-<form class="calc" id="heloc-calc" novalidate onsubmit="return false">
+<form class="calc" id="heloc-calc" data-clarity-mask="true" novalidate onsubmit="return false">
 <div class="calc__inputs"><h2>Your numbers</h2>
 <div class="field"><label for="hv">Estimated home value</label><div class="input"><span>$</span><input id="hv" name="hv" type="text" inputmode="decimal" value="500,000" aria-describedby="hv-err" autocomplete="off"></div><input type="range" data-for="hv" min="50000" max="2000000" step="5000" value="500000" aria-label="Estimated home value slider" tabindex="-1"><span class="err" id="hv-err" role="alert"></span></div>
 <div class="field"><label for="mb">Mortgage balance(s) owed</label><div class="input"><span>$</span><input id="mb" name="mb" type="text" inputmode="decimal" value="250,000" aria-describedby="mb-err mb-hint" autocomplete="off"></div><span class="hint" id="mb-hint">Include any existing second mortgage or HELOC balance.</span><span class="err" id="mb-err" role="alert"></span></div>
