@@ -105,3 +105,5 @@ module.exports.body += "\n<p>Track agreement-defined tests and reporting deadlin
 
 module.exports.body += "<p>Start with the <a href=\"/business-loans/debt-schedule/\">business debt schedule</a> to reconcile existing balances and maturities. For a proposed fixed-rate monthly term loan, estimate the payment with the <a href=\"/calculators/business-loan-payment/\">business loan payment calculator</a>.</p>";
 module.exports.modified='2026-12-25';
+
+module.exports.body += "<p>When the need is driven by a busy selling season, use the <a href=\"/business-loans/seasonal-working-capital/\">seasonal working capital worksheet</a> to estimate the peak cash gap and test delayed receipts.</p>";

@@ -817,6 +817,52 @@
       },
       "pull_request": "https://github.com/mymoneymarketplace/www/pull/29",
       "target_query": "business loan covenants"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/debt-schedule/",
+      "url": "https://mymoneymarketplace.com/business-loans/debt-schedule/",
+      "title": "Business Debt Schedule: A Liability and Maturity Worksheet",
+      "actual_publication_date": "2026-12-25",
+      "production_commit": "eef7e76af9df50627830f85d8957d423452ee46f",
+      "deployment": {
+        "status": "success",
+        "run_id": "51811485695",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/51811485695"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/debt-schedule/",
+        "verified_at": "2026-12-25T16:04:51.901860+00:00",
+        "fetched_at": "2026-12-25T16:04:51.901860+00:00",
+        "evidence": "Independent HTTPS GET HTTP 200 Age 0 exact production Git blob a4ce075cdadb07ad4fec39cc34ab943a6eae8b5d; correct canonical, heading, date, indexability and Clarity markup. Image /assets/img/sba-requirements-960.webp returned 200 image/webp. Public sitemap HTTPS 200 Age 0 exact Git blob 560c5081e79d6518b7927c8933d293b9982e8ff8, 181 URLs including both articles and calculator. Exact production inbound pages verified: /business-loans/, /resources/, /business-loans/cash-flow-forecast/, /business-loans/documents-checklist/, /business-loans/refinancing-existing-debt/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/30",
+      "target_query": "business debt schedule"
+    },
+    {
+      "type": "article",
+      "path": "/real-estate-financing/rent-roll/",
+      "url": "https://mymoneymarketplace.com/real-estate-financing/rent-roll/",
+      "title": "Rent Roll Review: A Lease and Collections Worksheet",
+      "actual_publication_date": "2026-12-25",
+      "production_commit": "eef7e76af9df50627830f85d8957d423452ee46f",
+      "deployment": {
+        "status": "success",
+        "run_id": "51811485695",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/51811485695"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/real-estate-financing/rent-roll/",
+        "verified_at": "2026-12-25T16:04:51.888829+00:00",
+        "fetched_at": "2026-12-25T16:04:51.888829+00:00",
+        "evidence": "Independent HTTPS GET HTTP 200 Age 0 exact production Git blob 52b65e2bda3b910dff7f0d02d05741ae2a005d51; correct canonical, heading, date, indexability and Clarity markup. Image /assets/img/dscr-rental-loans-960.webp returned 200 image/webp. Public sitemap HTTPS 200 Age 0 exact Git blob 560c5081e79d6518b7927c8933d293b9982e8ff8, 181 URLs including both articles and calculator. Exact production inbound pages verified: /real-estate-financing/, /resources/, /real-estate-financing/dscr-loans/, /real-estate-financing/rental-property-cash-flow/, /real-estate-financing/rental-purchase-reserves/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/30",
+      "target_query": "rent roll review lease collections"
     }
   ]
 }

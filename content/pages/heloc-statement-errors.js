@@ -70,3 +70,5 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>For a transaction-level estimate of accrued interest, use the <a href=\"/heloc/interest-calculation/\">HELOC daily-balance interest worksheet</a> and compare the result with the terms in your agreement.</p>";

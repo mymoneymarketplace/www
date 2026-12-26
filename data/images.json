@@ -2024,7 +2024,8 @@
       "/heloc/credit-line-freeze/",
       "/heloc/fixed-rate-conversion/",
       "/heloc/debt-consolidation/",
-      "/heloc/statement-errors/"
+      "/heloc/statement-errors/",
+      "/heloc/interest-calculation/"
     ],
     "source": "openverse",
     "source_id": "cb251e7e-6a2c-4217-bc06-8afbaa5a1f7a",
@@ -3626,7 +3627,8 @@
     "alt": "Overhead view of workers packing boxed inventory along a conveyor line in a warehouse",
     "pages": [
       "/working-capital/",
-      "/business-loans/borrowing-base/"
+      "/business-loans/borrowing-base/",
+      "/business-loans/seasonal-working-capital/"
     ],
     "source": "openverse",
     "source_id": "e0a538cd-fb82-4f82-943c-b9f718638c6f",

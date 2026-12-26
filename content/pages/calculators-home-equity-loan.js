@@ -12,7 +12,7 @@ module.exports = {
   image: null,
   body: `
 <p>The starting values below are an <strong>illustrative example, not current rates or a loan offer</strong>. Replace them with the amount, fixed interest rate, term and upfront costs in a written quote. This tool estimates principal and interest; it does not determine eligibility or available home equity.</p>
-<form class="calc" id="home-equity-loan-calc" novalidate>
+<form class="calc" id="home-equity-loan-calc" data-clarity-mask="true" novalidate>
 <div class="calc__inputs"><h2>Your loan assumptions</h2>
 <div class="field"><label for="hel-amount">Loan amount</label><div class="input"><span>$</span><input id="hel-amount" name="amount" type="text" inputmode="decimal" value="60,000" aria-describedby="hel-amount-hint hel-amount-err" autocomplete="off"></div><span class="hint" id="hel-amount-hint">Amount borrowed, excluding costs paid separately.</span><span class="err" id="hel-amount-err" role="alert"></span></div>
 <div class="field"><label for="hel-rate">Annual fixed interest rate</label><div class="input"><input id="hel-rate" name="ratePct" type="text" inputmode="decimal" value="8" aria-describedby="hel-rate-hint hel-rate-err" autocomplete="off"><span>%</span></div><span class="hint" id="hel-rate-hint">Use the contractual interest rate, not an APR that includes fees.</span><span class="err" id="hel-rate-err" role="alert"></span></div>

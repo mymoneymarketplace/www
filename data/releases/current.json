@@ -1,17 +1,12 @@
 {
-  "id": "2026-12-25-debt-schedule-rent-roll",
-  "publication_date": "2026-12-25",
+  "id": "2026-12-26-interest-seasonal-capital",
+  "publication_date": "2026-12-26",
   "articles": [
     {
-      "module": "content/pages/business-debt-schedule.js"
+      "module": "content/pages/heloc-interest-calculation.js"
     },
     {
-      "module": "content/pages/real-estate-rent-roll.js"
-    }
-  ],
-  "calculator_pages": [
-    {
-      "module": "content/pages/calculators-business-loan-payment.js"
+      "module": "content/pages/business-seasonal-working-capital.js"
     }
   ],
   "trust_pages": []

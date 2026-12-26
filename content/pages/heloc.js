@@ -191,3 +191,5 @@ module.exports.category.guides.unshift({"href":"/heloc/interest-tax-deduction/",
 module.exports.modified = '2026-12-22';
 
 module.exports.category.guides.unshift({"href":"/heloc/statement-errors/","title":"HELOC statement errors","desc":"Reconcile draws and payment credits and prepare a billing inquiry.","image":"heloc-draw-period"});
+
+module.exports.category.guides.unshift({"href": "/heloc/interest-calculation/", "title": "HELOC interest calculation", "desc": "Estimate interest across changing daily balances.", "image": "heloc-draw-period"});

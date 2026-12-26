@@ -143,3 +143,6 @@ module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/busin
 module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/real-estate-financing/rent-roll/","title":"Rent roll review","desc":"Reconcile leases and receipts, and map expirations.","image":"dscr-rental-loans"});
 module.exports.sections.find(s=>s.id==='calculators').items.push({"href":"/calculators/business-loan-payment/","title":"Business Loan Payment Calculator","desc":"Estimate fixed monthly principal and interest and total scheduled payments."});
 module.exports.modified='2026-12-25';
+
+module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href": "/heloc/interest-calculation/", "title": "HELOC interest calculation", "desc": "Estimate interest across changing daily balances.", "image": "heloc-draw-period"});
+module.exports.sections.find(s=>s.id==='business').items.unshift({"href": "/business-loans/seasonal-working-capital/", "title": "Seasonal working capital", "desc": "Model peak cash gaps and the timing of repayment.", "image": "working-capital"});
