@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-25-debt-schedule-rent-roll",
+  "request_id": "2026-12-26-interest-seasonal-capital",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-25",
+  "publication_date": "2026-12-26",
   "result": "passed",
   "article_count": 2,
-  "calculator_count": 1,
+  "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 181,
+  "sitemap_count": 183,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,27 +27,22 @@
   },
   "discovery": [
     {
-      "path": "/business-loans/debt-schedule/",
+      "path": "/heloc/interest-calculation/",
+      "hub": "/heloc/",
+      "contextual_inbound": [
+        "/heloc/credit-line-freeze/",
+        "/heloc/draw-period/",
+        "/heloc/statement-errors/"
+      ]
+    },
+    {
+      "path": "/business-loans/seasonal-working-capital/",
       "hub": "/business-loans/",
       "contextual_inbound": [
+        "/business-loans/borrowing-base/",
         "/business-loans/cash-flow-forecast/",
-        "/business-loans/documents-checklist/",
-        "/business-loans/refinancing-existing-debt/"
+        "/business-loans/debt-schedule/"
       ]
-    },
-    {
-      "path": "/real-estate-financing/rent-roll/",
-      "hub": "/real-estate-financing/",
-      "contextual_inbound": [
-        "/real-estate-financing/dscr-loans/",
-        "/real-estate-financing/rental-property-cash-flow/",
-        "/real-estate-financing/rental-purchase-reserves/"
-      ]
-    },
-    {
-      "path": "/calculators/business-loan-payment/",
-      "hub": "/calculators/",
-      "contextual_inbound": []
     }
   ]
 }
