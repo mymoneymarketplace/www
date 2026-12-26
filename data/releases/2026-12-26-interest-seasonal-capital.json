@@ -152,5 +152,32 @@
     "Full visual article browser QA not performed.",
     "Savings hub accuracy still pending; no standalone deploy.",
     "Actual incremental charges unavailable."
-  ]
+  ],
+  "calculator_browser_qa": {
+    "status": "passed",
+    "scope": "Isolated offline Chromium mobile-emulated DOM fixture; no live site styles, external analytics or OS soft keyboard UI loaded. Exact deployed calculator wrapper excerpt and exact calculator JS and shared finance JS verified against Git blob hashes.",
+    "wrapper_excerpt_blob": "a74b7394e3d108c61f56c7fee9636184a3dec2a5",
+    "calculator_js_blob": "49c1c2bb6b661ef3de3df65211f3c6de928a7421",
+    "finance_js_blob": "ac115f2791d3b2dfc197fb1ae0f37b6eb034070f",
+    "viewport": "390x844 touch-enabled mobile context",
+    "synthetic_results": {
+      "default": [
+        "$2,824.41",
+        "$67,785.80",
+        "$7,785.80"
+      ],
+      "zero_rate": [
+        "$2,500.00",
+        "$60,000.00",
+        "$0.00"
+      ],
+      "fractional_term": "rejected, aria-invalid=true, outputs cleared",
+      "nonnumeric": "rejected",
+      "reset": "keyboard Enter restored defaults and cleared invalid state",
+      "labels": "all three associated labels, tap-to-focus, appropriate decimal/numeric inputmode and sequential Tab navigation passed"
+    },
+    "page_errors": 0,
+    "network_requests": 0,
+    "limitations": "Offline fixture does not verify full live responsive styling, physical mobile keyboard UI, Clarity project settings, replay or transmission. No real user data used."
+  }
 }
