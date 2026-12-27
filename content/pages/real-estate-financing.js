@@ -121,3 +121,8 @@ module.exports.modified = '2026-12-23';
 
 module.exports.body += "<p>Before relying on property income, use the <a href=\"/real-estate-financing/rent-roll/\">rent roll review worksheet</a> to reconcile signed leases, collections and expirations.</p>";
 module.exports.modified='2026-12-25';
+
+module.exports.body += "<p>For commercial loan sizing, compare debt principal with annual NOI using our <a href=\"/real-estate-financing/debt-yield/\">debt yield worksheet</a>.</p>";
+module.exports.modified = '2026-12-27';
+
+module.exports.related.unshift({"href":"/real-estate-financing/debt-yield/","title":"Commercial real estate debt yield","desc":"Size debt against annual NOI and compare other constraints.","image":"real-estate-financing"});

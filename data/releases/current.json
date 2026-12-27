@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-26-interest-seasonal-capital",
-  "publication_date": "2026-12-26",
+  "id": "2026-12-27-break-even-debt-yield",
+  "publication_date": "2026-12-27",
   "articles": [
     {
-      "module": "content/pages/heloc-interest-calculation.js"
+      "module": "content/pages/business-break-even-sales.js"
     },
     {
-      "module": "content/pages/business-seasonal-working-capital.js"
+      "module": "content/pages/real-estate-debt-yield.js"
     }
   ],
   "trust_pages": []

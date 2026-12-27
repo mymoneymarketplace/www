@@ -80,3 +80,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>To examine lender leverage separately from property and investor returns, use the <a href=\"/real-estate-financing/debt-yield/\">commercial real estate debt yield worksheet</a>.</p>";
+module.exports.modified = '2026-12-27';
