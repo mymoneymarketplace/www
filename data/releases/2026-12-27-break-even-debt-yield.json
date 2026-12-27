@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-27-break-even-debt-yield",
+  "publication_date": "2026-12-27",
+  "production_commit": "705d43bf2bb76204cf6bc836a78bb76b5b1fdcb7",
+  "pull_request": "https://github.com/mymoneymarketplace/www/pull/32",
+  "preparation": {
+    "status": "success",
+    "run_id": "52134350922",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/52134350922",
+    "prepared_head": "03a9c8ad71c75fd123f103b93475604fd1603226",
+    "new_blocking_findings": 0,
+    "initial_failed_run": "52134228018",
+    "correction": "Registered both reused CC0 photo usages in IMAGE_LICENSES.csv."
+  },
+  "deployment": {
+    "status": "success",
+    "run_id": "52134442257",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/52134442257"
+  },
+  "sitemap_count": 185,
+  "articles": [
+    {
+      "type": "article",
+      "path": "/business-loans/break-even-sales/",
+      "url": "https://mymoneymarketplace.com/business-loans/break-even-sales/",
+      "title": "Business Loan Break-Even Sales: A Payment Worksheet",
+      "actual_publication_date": "2026-12-27",
+      "production_commit": "705d43bf2bb76204cf6bc836a78bb76b5b1fdcb7",
+      "deployment": {
+        "status": "success",
+        "run_id": "52134442257",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/52134442257"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/break-even-sales/",
+        "verified_at": "2026-12-27T16:03:15.416684+00:00",
+        "fetched_at": "2026-12-27T16:03:15.416684+00:00",
+        "evidence": "Independent HTTPS GET 200 Age 0 exact production Git blob b9ef25d023f251041c19966ffb1f0b8dcb53712d; canonical, H1 and indexability. Image /assets/img/sba-requirements-960.webp HTTP 200 image/webp exact blob a8d55d4603e8af322eab3320b28559657b57c68e. Exact public sitemap blob dc3fa9b9f38c06748098da48d63c0bd902164e21, 185 URLs. Exact public inbound links from /business-loans/, /resources/, /business-loans/cash-flow-forecast/, /business-loans/debt-schedule/, /business-loans/seasonal-working-capital/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/32",
+      "target_query": "business loan break-even sales"
+    },
+    {
+      "type": "article",
+      "path": "/real-estate-financing/debt-yield/",
+      "url": "https://mymoneymarketplace.com/real-estate-financing/debt-yield/",
+      "title": "Commercial Real Estate Debt Yield: A Loan Sizing Worksheet",
+      "actual_publication_date": "2026-12-27",
+      "production_commit": "705d43bf2bb76204cf6bc836a78bb76b5b1fdcb7",
+      "deployment": {
+        "status": "success",
+        "run_id": "52134442257",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/52134442257"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/real-estate-financing/debt-yield/",
+        "verified_at": "2026-12-27T16:03:15.371472+00:00",
+        "fetched_at": "2026-12-27T16:03:15.371472+00:00",
+        "evidence": "Independent HTTPS GET 200 Age 0 exact production Git blob edf769ab6c695d37d46df03b3931e5e996b8e12e; canonical, H1 and indexability. Image /assets/img/real-estate-financing-960.webp HTTP 200 image/webp exact blob f2a665847c2cf7ff2839a5ecd320dabf9bb5eb19. Public sitemap exact blob dc3fa9b9f38c06748098da48d63c0bd902164e21, 185 URLs. Exact public inbound links from /real-estate-financing/, /resources/, /real-estate-financing/balloon-payment/, /real-estate-financing/cap-rate-vs-cash-on-cash/, /real-estate-financing/dscr-loans/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/32",
+      "target_query": "commercial real estate debt yield"
+    }
+  ],
+  "maintenance": [
+    {
+      "type": "maintenance",
+      "path": "/savings/",
+      "url": "https://mymoneymarketplace.com/savings/",
+      "title": "Compare Savings Accounts, Money Market Accounts and CDs",
+      "production_commit": "705d43bf2bb76204cf6bc836a78bb76b5b1fdcb7",
+      "verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/savings/",
+        "verified_at": "2026-12-27T16:03:15.431123+00:00",
+        "blob": "db83ad749cf08895930d925e046867468602dd96",
+        "evidence": "Exact public page; title/H1/Article headline matching; eight visible and JSON-LD FAQ pairs equal; all original hrefs, header/footer and dates identical to prior production. Conditional deposit coverage, account-specific limits, money market deposit/fund distinction and CD penalty qualifications. Sitemap still includes savings; two articles added separately."
+      },
+      "article_credit": 0
+    }
+  ],
+  "limitations": [
+    "Full visual browser QA not performed.",
+    "Actual incremental infrastructure charges unavailable."
+  ]
+}
