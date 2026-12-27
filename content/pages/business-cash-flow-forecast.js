@@ -107,3 +107,6 @@ module.exports.body += "<p>Start with the <a href=\"/business-loans/debt-schedul
 module.exports.modified='2026-12-25';
 
 module.exports.body += "<p>When the need is driven by a busy selling season, use the <a href=\"/business-loans/seasonal-working-capital/\">seasonal working capital worksheet</a> to estimate the peak cash gap and test delayed receipts.</p>";
+
+module.exports.body += "<p>To translate a proposed monthly debt payment into incremental sales before scheduling receipts, use the <a href=\"/business-loans/break-even-sales/\">business loan break-even sales worksheet</a>.</p>";
+module.exports.modified = '2026-12-27';

@@ -78,3 +78,6 @@ module.exports = {
 };
 
 module.exports.body += "<p>When the need is driven by a busy selling season, use the <a href=\"/business-loans/seasonal-working-capital/\">seasonal working capital worksheet</a> to estimate the peak cash gap and test delayed receipts.</p>";
+
+module.exports.body += "<p>Once payments are listed, the <a href=\"/business-loans/break-even-sales/\">break-even sales worksheet</a> shows how much additional contribution a proposed payment requires.</p>";
+module.exports.modified = '2026-12-27';

@@ -146,3 +146,7 @@ module.exports.modified='2026-12-25';
 
 module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href": "/heloc/interest-calculation/", "title": "HELOC interest calculation", "desc": "Estimate interest across changing daily balances.", "image": "heloc-draw-period"});
 module.exports.sections.find(s=>s.id==='business').items.unshift({"href": "/business-loans/seasonal-working-capital/", "title": "Seasonal working capital", "desc": "Model peak cash gaps and the timing of repayment.", "image": "working-capital"});
+
+module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/break-even-sales/","title":"Business loan break-even sales","desc":"Estimate incremental collected sales needed to cover a payment.","image":"business-loan-documents-checklist"});
+module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/real-estate-financing/debt-yield/","title":"Commercial real estate debt yield","desc":"Size debt against annual NOI and compare other constraints.","image":"real-estate-financing"});
+module.exports.modified='2026-12-27';

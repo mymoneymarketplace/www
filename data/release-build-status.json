@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-26-interest-seasonal-capital",
+  "request_id": "2026-12-27-break-even-debt-yield",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-26",
+  "publication_date": "2026-12-27",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 183,
+  "sitemap_count": 185,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,21 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/heloc/interest-calculation/",
-      "hub": "/heloc/",
+      "path": "/business-loans/break-even-sales/",
+      "hub": "/business-loans/",
       "contextual_inbound": [
-        "/heloc/credit-line-freeze/",
-        "/heloc/draw-period/",
-        "/heloc/statement-errors/"
+        "/business-loans/cash-flow-forecast/",
+        "/business-loans/debt-schedule/",
+        "/business-loans/seasonal-working-capital/"
       ]
     },
     {
-      "path": "/business-loans/seasonal-working-capital/",
-      "hub": "/business-loans/",
+      "path": "/real-estate-financing/debt-yield/",
+      "hub": "/real-estate-financing/",
       "contextual_inbound": [
-        "/business-loans/borrowing-base/",
-        "/business-loans/cash-flow-forecast/",
-        "/business-loans/debt-schedule/"
+        "/real-estate-financing/balloon-payment/",
+        "/real-estate-financing/cap-rate-vs-cash-on-cash/",
+        "/real-estate-financing/dscr-loans/"
       ]
     }
   ]

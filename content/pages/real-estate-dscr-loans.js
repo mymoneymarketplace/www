@@ -102,3 +102,6 @@ module.exports.modified = '2026-12-23';
 
 module.exports.body += "<p>Validate the rental inputs with the <a href=\"/real-estate-financing/rent-roll/\">rent roll review worksheet</a> before comparing coverage.</p>";
 module.exports.modified='2026-12-25';
+
+module.exports.body += "<p>For commercial income-producing property, compare the coverage ratio with the <a href=\"/real-estate-financing/debt-yield/\">debt yield loan sizing worksheet</a>, which uses debt principal rather than debt service.</p>";
+module.exports.modified = '2026-12-27';

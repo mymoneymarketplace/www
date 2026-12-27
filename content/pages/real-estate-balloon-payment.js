@@ -74,3 +74,6 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>For a separate test of principal supported by annual NOI at refinance, compare the <a href=\"/real-estate-financing/debt-yield/\">debt yield worksheet</a>.</p>";
+module.exports.modified = '2026-12-27';

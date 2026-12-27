@@ -863,6 +863,52 @@
       },
       "pull_request": "https://github.com/mymoneymarketplace/www/pull/30",
       "target_query": "rent roll review lease collections"
+    },
+    {
+      "type": "article",
+      "path": "/heloc/interest-calculation/",
+      "url": "https://mymoneymarketplace.com/heloc/interest-calculation/",
+      "title": "How to Calculate HELOC Interest: A Daily Balance Worksheet",
+      "actual_publication_date": "2026-12-26",
+      "production_commit": "65748e9d4d8036b2bda0fb9cab35a408c2bc1019",
+      "deployment": {
+        "status": "success",
+        "run_id": "51972960069",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/51972960069"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/interest-calculation/",
+        "verified_at": "2026-12-26T16:10:24.371577+00:00",
+        "fetched_at": "2026-12-26T16:10:24.371577+00:00",
+        "evidence": "Independent HTTPS GET 200 Age 0; exact production Git blob 1d2c4b175f490d6b6fe263fc50beb81e56910456; canonical, H1, indexability, date and Clarity markup confirmed; worked examples $91.23, $88.77. Image /assets/img/heloc-draw-period-960.webp HTTP 200 image/webp exact blob 1f9e64c6033cc3dd1177de8336796c97ed908b5e. Public sitemap exact blob b6ff965009394c49ff4b841564b663b90e60fa64, 183 unique URLs including both new articles, all previous routes preserved. Exact public inbound links from /heloc/, /resources/, /heloc/credit-line-freeze/, /heloc/draw-period/, /heloc/statement-errors/. Full article visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/31",
+      "target_query": "HELOC interest calculation"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/seasonal-working-capital/",
+      "url": "https://mymoneymarketplace.com/business-loans/seasonal-working-capital/",
+      "title": "Seasonal Working Capital: A Peak Funding and Repayment Worksheet",
+      "actual_publication_date": "2026-12-26",
+      "production_commit": "65748e9d4d8036b2bda0fb9cab35a408c2bc1019",
+      "deployment": {
+        "status": "success",
+        "run_id": "51972960069",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/51972960069"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/seasonal-working-capital/",
+        "verified_at": "2026-12-26T16:10:23.967034+00:00",
+        "fetched_at": "2026-12-26T16:10:23.967034+00:00",
+        "evidence": "Independent HTTPS GET 200 Age 0; exact production Git blob df4c924e2365505f41efc979bb730c6d2d3d5332; canonical, H1, indexability, date and Clarity markup confirmed; worked examples $8,000, $15,000. Image /assets/img/working-capital-960.webp HTTP 200 image/webp exact blob ca606f598df1e515705c0fde4cb974cea41bb900. Public sitemap exact blob b6ff965009394c49ff4b841564b663b90e60fa64, 183 unique URLs including both new articles, all previous routes preserved. Exact public inbound links from /business-loans/, /resources/, /business-loans/borrowing-base/, /business-loans/cash-flow-forecast/, /business-loans/debt-schedule/. Full article visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/31",
+      "target_query": "seasonal working capital"
     }
   ]
 }
