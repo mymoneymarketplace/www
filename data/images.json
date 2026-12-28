@@ -3683,7 +3683,8 @@
       "/heloc/documents-checklist/",
       "/heloc/business-use/",
       "/heloc/right-of-rescission/",
-      "/heloc/interest-tax-deduction/"
+      "/heloc/interest-tax-deduction/",
+      "/heloc/application-denied/"
     ],
     "source": "openverse",
     "source_id": "14f839fa-c214-4c33-9aa3-eef1f7e20eb0",
@@ -3712,7 +3713,8 @@
       "/business-loans/documents-checklist/",
       "/business-loans/prepayment-penalties/",
       "/business-loans/debt-schedule/",
-      "/business-loans/break-even-sales/"
+      "/business-loans/break-even-sales/",
+      "/business-loans/bank-statement-reconciliation/"
     ],
     "source": "openverse",
     "source_id": "1c027f30-cb9a-4c97-a4a9-32aaaacb7dd4",

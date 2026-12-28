@@ -110,3 +110,5 @@ module.exports.body += "<p>When the need is driven by a busy selling season, use
 
 module.exports.body += "<p>To translate a proposed monthly debt payment into incremental sales before scheduling receipts, use the <a href=\"/business-loans/break-even-sales/\">business loan break-even sales worksheet</a>.</p>";
 module.exports.modified = '2026-12-27';
+
+module.exports.body += "\n<p><a href=\"/business-loans/bank-statement-reconciliation/\">Before forecasting receipts, reconcile bank deposits to documented collections.</a></p>";

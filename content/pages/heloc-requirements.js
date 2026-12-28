@@ -86,3 +86,5 @@ module.exports.modified = '2026-12-13';
 
 module.exports.body += "<p>For non-owner-occupied collateral, distinguish gross equity from product eligibility in our <a href=\"/heloc/investment-property/\">investment property HELOC worksheet</a>.</p>";
 module.exports.modified = '2026-12-21';
+
+module.exports.body += "\n<p><a href=\"/heloc/application-denied/\">If your request was not approved, use the denial notice checklist to identify the actual reasons.</a></p>";

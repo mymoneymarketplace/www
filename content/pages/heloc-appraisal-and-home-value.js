@@ -86,3 +86,5 @@ module.exports.modified = '2026-12-13';
 
 module.exports.body += "<p>Test changes in accepted rental value and occupancy restrictions in the <a href=\"/heloc/investment-property/\">investment property equity worksheet</a>.</p>";
 module.exports.modified = '2026-12-21';
+
+module.exports.body += "\n<p><a href=\"/heloc/application-denied/\">If collateral value was cited in a denial, use the notice review worksheet to compare the underlying figures.</a></p>";

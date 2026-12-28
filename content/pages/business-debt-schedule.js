@@ -81,3 +81,5 @@ module.exports.body += "<p>When the need is driven by a busy selling season, use
 
 module.exports.body += "<p>Once payments are listed, the <a href=\"/business-loans/break-even-sales/\">break-even sales worksheet</a> shows how much additional contribution a proposed payment requires.</p>";
 module.exports.modified = '2026-12-27';
+
+module.exports.body += "\n<p><a href=\"/business-loans/bank-statement-reconciliation/\">Trace new funding credits and internal transfers using the bank statement reconciliation worksheet.</a></p>";
