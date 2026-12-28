@@ -201,3 +201,5 @@ module.exports.modified = '2026-12-22';
 
 module.exports.body += "<p>Use the <a href=\"/business-loans/debt-schedule/\">business debt schedule worksheet</a> to list each obligation, payment frequency and maturity.</p>";
 module.exports.modified='2026-12-25';
+
+module.exports.body += "\n<p><a href=\"/business-loans/bank-statement-reconciliation/\">Use the bank statement reconciliation worksheet to separate customer collections from transfers and loan proceeds.</a></p>";

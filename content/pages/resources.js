@@ -150,3 +150,7 @@ module.exports.sections.find(s=>s.id==='business').items.unshift({"href": "/busi
 module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/break-even-sales/","title":"Business loan break-even sales","desc":"Estimate incremental collected sales needed to cover a payment.","image":"business-loan-documents-checklist"});
 module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/real-estate-financing/debt-yield/","title":"Commercial real estate debt yield","desc":"Size debt against annual NOI and compare other constraints.","image":"real-estate-financing"});
 module.exports.modified='2026-12-27';
+
+module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href": "/heloc/application-denied/", "title": "HELOC application denied", "desc": "Read the notice, reconcile the stated reasons and organize next steps.", "image": "heloc-documents-checklist"});
+
+module.exports.sections.find(s=>s.id==='business').items.unshift({"href": "/business-loans/bank-statement-reconciliation/", "title": "Business loan bank statement reconciliation", "desc": "Separate operating receipts from other credits and reconcile cash balances.", "image": "business-loan-documents-checklist"});
