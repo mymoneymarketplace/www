@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-27-break-even-debt-yield",
+  "request_id": "2026-12-28-heloc-denial-bank-reconciliation",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-27",
+  "publication_date": "2026-12-28",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 185,
+  "sitemap_count": 187,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,21 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/business-loans/break-even-sales/",
+      "path": "/heloc/application-denied/",
+      "hub": "/heloc/",
+      "contextual_inbound": [
+        "/heloc/appraisal-and-home-value/",
+        "/heloc/documents-checklist/",
+        "/heloc/requirements/"
+      ]
+    },
+    {
+      "path": "/business-loans/bank-statement-reconciliation/",
       "hub": "/business-loans/",
       "contextual_inbound": [
         "/business-loans/cash-flow-forecast/",
         "/business-loans/debt-schedule/",
-        "/business-loans/seasonal-working-capital/"
-      ]
-    },
-    {
-      "path": "/real-estate-financing/debt-yield/",
-      "hub": "/real-estate-financing/",
-      "contextual_inbound": [
-        "/real-estate-financing/balloon-payment/",
-        "/real-estate-financing/cap-rate-vs-cash-on-cash/",
-        "/real-estate-financing/dscr-loans/"
+        "/business-loans/documents-checklist/"
       ]
     }
   ]
