@@ -955,6 +955,52 @@
       },
       "pull_request": "https://github.com/mymoneymarketplace/www/pull/32",
       "target_query": "commercial real estate debt yield"
+    },
+    {
+      "type": "article",
+      "path": "/heloc/application-denied/",
+      "url": "https://mymoneymarketplace.com/heloc/application-denied/",
+      "title": "HELOC Application Denied: A Notice Review Checklist",
+      "actual_publication_date": "2026-12-28",
+      "production_commit": "909fef66ef3b0c082c24b62d23c4e11b7d9c185d",
+      "deployment": {
+        "status": "success",
+        "run_id": "52333271291",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/52333271291"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/application-denied/",
+        "verified_at": "2026-12-28T16:09:44.898616+00:00",
+        "fetched_at": "2026-12-28T16:09:44.898616+00:00",
+        "evidence": "Independent HTTPS GET 200 Age 0; exact production Git blob f8e790a8dcf181b9942fac7dd4e2997c21fc6ed5; exact canonical, H1, date, indexability, worked examples $150,000, 80%, 72%, and Clarity markup verified. Hero /assets/img/resources-hero-960.webp HTTP 200 image/webp exact blob 2461d31d3d44af9cfdb3f3c55b1c958ba61b75ad. Public sitemap HTTP 200 Age 0 exact blob a58cf79440c6b910be49a80da2a9f7c6bc425295, 187 unique URLs, all 185 previous routes preserved. Public inbound links on exact production files: /heloc/, /resources/, /heloc/appraisal-and-home-value/, /heloc/documents-checklist/, /heloc/requirements/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/33",
+      "target_query": "HELOC application denied"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/bank-statement-reconciliation/",
+      "url": "https://mymoneymarketplace.com/business-loans/bank-statement-reconciliation/",
+      "title": "Business Loan Bank Statements: A Reconciliation Worksheet",
+      "actual_publication_date": "2026-12-28",
+      "production_commit": "909fef66ef3b0c082c24b62d23c4e11b7d9c185d",
+      "deployment": {
+        "status": "success",
+        "run_id": "52333271291",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/52333271291"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/bank-statement-reconciliation/",
+        "verified_at": "2026-12-28T16:09:44.676289+00:00",
+        "fetched_at": "2026-12-28T16:09:44.676289+00:00",
+        "evidence": "Independent HTTPS GET 200 Age 0; exact production Git blob 3bd10843ebb027c9233d191ec57723c527f6d666; exact canonical, H1, date, indexability, worked examples $56,000, $26,000, $8,000, and Clarity markup verified. Hero /assets/img/sba-requirements-960.webp HTTP 200 image/webp exact blob a8d55d4603e8af322eab3320b28559657b57c68e. Public sitemap HTTP 200 Age 0 exact blob a58cf79440c6b910be49a80da2a9f7c6bc425295, 187 unique URLs, all 185 previous routes preserved. Public inbound links on exact production files: /business-loans/, /resources/, /business-loans/cash-flow-forecast/, /business-loans/debt-schedule/, /business-loans/documents-checklist/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/33",
+      "target_query": "business loan bank statement reconciliation"
     }
   ]
 }
