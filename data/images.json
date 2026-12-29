@@ -2339,7 +2339,8 @@
     "pages": [
       "/real-estate-financing/",
       "/real-estate-financing/bridge-loans/",
-      "/real-estate-financing/debt-yield/"
+      "/real-estate-financing/debt-yield/",
+      "/real-estate-financing/environmental-due-diligence/"
     ],
     "source": "openverse",
     "source_id": "d9fb952d-80b9-4445-a090-97e169a7cff5",
@@ -3684,7 +3685,8 @@
       "/heloc/business-use/",
       "/heloc/right-of-rescission/",
       "/heloc/interest-tax-deduction/",
-      "/heloc/application-denied/"
+      "/heloc/application-denied/",
+      "/heloc/joint-ownership/"
     ],
     "source": "openverse",
     "source_id": "14f839fa-c214-4c33-9aa3-eef1f7e20eb0",

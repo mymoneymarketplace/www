@@ -70,3 +70,5 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>A favorable debt yield does not resolve environmental conditions; use our <a href=\"/real-estate-financing/environmental-due-diligence/\">environmental due diligence checklist</a> before relying on acquisition timing.</p>";

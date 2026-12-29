@@ -195,3 +195,5 @@ module.exports.category.guides.unshift({"href":"/heloc/statement-errors/","title
 module.exports.category.guides.unshift({"href": "/heloc/interest-calculation/", "title": "HELOC interest calculation", "desc": "Estimate interest across changing daily balances.", "image": "heloc-draw-period"});
 
 module.exports.category.guides.unshift({"href": "/heloc/application-denied/", "title": "HELOC application denied", "desc": "Read the notice, reconcile the stated reasons and organize next steps.", "image": "heloc-documents-checklist"});
+
+module.exports.category.guides.unshift({"href":"/heloc/joint-ownership/","title":"HELOC joint ownership and signatures","desc":"Separate credit applicants, property owners and collateral signatures.","image":"heloc-documents-checklist"});
