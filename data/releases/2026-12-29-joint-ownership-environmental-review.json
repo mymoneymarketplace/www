@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-29-joint-ownership-environmental-review",
+  "publication_date": "2026-12-29",
+  "production_commit": "bc89a1d6ee891a360f16123d8160e74ebad332a0",
+  "pull_request": "https://github.com/mymoneymarketplace/www/pull/34",
+  "preparation": {
+    "status": "success",
+    "run_id": "52560369760",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/52560369760",
+    "prepared_head": "e51148e344501c0065af94afff6d7f62ba2470f6",
+    "new_blocking_findings": 0,
+    "request_preflight": {
+      "trial_batch": 2,
+      "status": "not_run",
+      "seconds_wall": null,
+      "validated_pages": null,
+      "catches": null,
+      "source_tree": "1b9f6ab01535904ef3bbea655e9b7a6c33072a42",
+      "request_file": "data/releases/current.json",
+      "limitation": "No existing exact local Node checkout available; container GitHub DNS failed. Skipped rather than delaying daily release; hosted request/source validation passed. Two-batch trial concluded; no savings claim."
+    }
+  },
+  "deployment": {
+    "status": "success",
+    "run_id": "52560766597",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/52560766597"
+  },
+  "sitemap_count": 189,
+  "articles": [
+    {
+      "type": "article",
+      "path": "/heloc/joint-ownership/",
+      "url": "https://mymoneymarketplace.com/heloc/joint-ownership/",
+      "title": "HELOC Joint Ownership: A Borrower and Signature Checklist",
+      "actual_publication_date": "2026-12-29",
+      "production_commit": "bc89a1d6ee891a360f16123d8160e74ebad332a0",
+      "deployment": {
+        "status": "success",
+        "run_id": "52560766597",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/52560766597"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/joint-ownership/",
+        "verified_at": "2026-12-29T16:13:38.462892+00:00",
+        "fetched_at": "2026-12-29T16:13:38.462892+00:00",
+        "evidence": "Independent HTTPS GET 200 Age 0; exact production Git blob 3ba7c4beb46639048438b92cb6b4ae79813776e9; exact canonical, H1, date, no noindex, worked examples $420,000, $250,000, $45,000, 70.2%, and Clarity markup verified. Hero /assets/img/resources-hero-960.webp HTTP 200 image/webp exact blob 2461d31d3d44af9cfdb3f3c55b1c958ba61b75ad. Public sitemap HTTP 200 Age 0 exact blob 63b735b0c6c1cd746a032ae6ee2fde807f41cc38, 189 unique URLs, all 187 prior routes preserved. Public inbound links on exact production files: /heloc/, /resources/, /heloc/documents-checklist/, /heloc/requirements/, /heloc/right-of-rescission/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/34",
+      "target_query": "HELOC joint ownership"
+    },
+    {
+      "type": "article",
+      "path": "/real-estate-financing/environmental-due-diligence/",
+      "url": "https://mymoneymarketplace.com/real-estate-financing/environmental-due-diligence/",
+      "title": "Commercial Property Environmental Due Diligence: A Financing Checklist",
+      "actual_publication_date": "2026-12-29",
+      "production_commit": "bc89a1d6ee891a360f16123d8160e74ebad332a0",
+      "deployment": {
+        "status": "success",
+        "run_id": "52560766597",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/52560766597"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/real-estate-financing/environmental-due-diligence/",
+        "verified_at": "2026-12-29T16:13:38.462892+00:00",
+        "fetched_at": "2026-12-29T16:13:38.462892+00:00",
+        "evidence": "Independent HTTPS GET 200 Age 0; exact production Git blob 7ae357adb15c8a496ede8060f2e4673dfd7d8fb8; exact canonical, H1, date, no noindex, worked examples $180,000, $171,000, $9,000, $11,000, and Clarity markup verified. Hero /assets/img/real-estate-financing-960.webp HTTP 200 image/webp exact blob f2a665847c2cf7ff2839a5ecd320dabf9bb5eb19. Public sitemap HTTP 200 Age 0 exact blob 63b735b0c6c1cd746a032ae6ee2fde807f41cc38, 189 unique URLs, all 187 prior routes preserved. Public inbound links on exact production files: /real-estate-financing/, /resources/, /real-estate-financing/bridge-loans/, /real-estate-financing/debt-yield/, /real-estate-financing/rental-purchase-reserves/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/34",
+      "target_query": "commercial property environmental due diligence"
+    }
+  ],
+  "maintenance": [],
+  "notes": [
+    "All previously completed one-time corrections left unchanged.",
+    "One preparation run and one Pages deployment; actual infrastructure charges unknown.",
+    "Full visual browser QA not performed."
+  ]
+}
