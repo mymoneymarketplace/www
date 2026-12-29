@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-28-heloc-denial-bank-reconciliation",
+  "request_id": "2026-12-29-joint-ownership-environmental-review",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-28",
+  "publication_date": "2026-12-29",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 187,
+  "sitemap_count": 189,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,21 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/heloc/application-denied/",
+      "path": "/heloc/joint-ownership/",
       "hub": "/heloc/",
       "contextual_inbound": [
-        "/heloc/appraisal-and-home-value/",
         "/heloc/documents-checklist/",
-        "/heloc/requirements/"
+        "/heloc/requirements/",
+        "/heloc/right-of-rescission/"
       ]
     },
     {
-      "path": "/business-loans/bank-statement-reconciliation/",
-      "hub": "/business-loans/",
+      "path": "/real-estate-financing/environmental-due-diligence/",
+      "hub": "/real-estate-financing/",
       "contextual_inbound": [
-        "/business-loans/cash-flow-forecast/",
-        "/business-loans/debt-schedule/",
-        "/business-loans/documents-checklist/"
+        "/real-estate-financing/bridge-loans/",
+        "/real-estate-financing/debt-yield/",
+        "/real-estate-financing/rental-purchase-reserves/"
       ]
     }
   ]
