@@ -126,3 +126,7 @@ module.exports.body += "<p>For commercial loan sizing, compare debt principal wi
 module.exports.modified = '2026-12-27';
 
 module.exports.related.unshift({"href":"/real-estate-financing/debt-yield/","title":"Commercial real estate debt yield","desc":"Size debt against annual NOI and compare other constraints.","image":"real-estate-financing"});
+
+module.exports.related.unshift({"href":"/real-estate-financing/environmental-due-diligence/","title":"Commercial property environmental due diligence","desc":"Plan environmental review milestones, contingency and financing timing.","image":"real-estate-financing"});
+module.exports.body += "<p>Plan due diligence and closing timing with our <a href=\"/real-estate-financing/environmental-due-diligence/\">environmental review checklist</a>.</p>";
+module.exports.modified = '2026-12-29';

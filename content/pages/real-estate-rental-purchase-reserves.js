@@ -85,3 +85,5 @@ module.exports.body += "<p>After estimating initial cash, use the <a href=\"/rea
 
 module.exports.body += "<p>Map lease rollover and possible missed collections with the <a href=\"/real-estate-financing/rent-roll/\">rent roll worksheet</a> before sizing reserves.</p>";
 module.exports.modified='2026-12-25';
+
+module.exports.body += "<p>For commercial acquisitions, budget separately for environmental review and unresolved findings using our <a href=\"/real-estate-financing/environmental-due-diligence/\">environmental due diligence checklist</a>.</p>";

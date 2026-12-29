@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-28-heloc-denial-bank-reconciliation",
-  "publication_date": "2026-12-28",
+  "id": "2026-12-29-joint-ownership-environmental-review",
+  "publication_date": "2026-12-29",
   "articles": [
     {
-      "module": "content/pages/heloc-application-denied.js"
+      "module": "content/pages/heloc-joint-ownership.js"
     },
     {
-      "module": "content/pages/business-bank-statement-reconciliation.js"
+      "module": "content/pages/real-estate-environmental-due-diligence.js"
     }
   ],
   "trust_pages": []

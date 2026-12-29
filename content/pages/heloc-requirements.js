@@ -88,3 +88,5 @@ module.exports.body += "<p>For non-owner-occupied collateral, distinguish gross 
 module.exports.modified = '2026-12-21';
 
 module.exports.body += "\n<p><a href=\"/heloc/application-denied/\">If your request was not approved, use the denial notice checklist to identify the actual reasons.</a></p>";
+
+module.exports.body += "<p>Review ownership and potential signer roles separately from credit qualification using our <a href=\"/heloc/joint-ownership/\">joint ownership and signature checklist</a>.</p>";

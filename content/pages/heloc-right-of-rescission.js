@@ -86,3 +86,5 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>Before reviewing cancellation rights, identify the roles of borrowers and property owners with our <a href=\"/heloc/joint-ownership/\">joint ownership and signature checklist</a>.</p>";

@@ -113,3 +113,5 @@ module.exports.body += "<p>After closing, keep the draw-by-draw records describe
 module.exports.modified = '2026-12-22';
 
 module.exports.body += "\n<p><a href=\"/heloc/application-denied/\">If the creditor requests missing records or declines the application, review its notice and response deadlines.</a></p>";
+
+module.exports.body += "<p>When multiple people own the property, use our <a href=\"/heloc/joint-ownership/\">joint ownership and signature checklist</a> to distinguish applicants from collateral signers.</p>";
