@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-29-joint-ownership-environmental-review",
-  "publication_date": "2026-12-29",
+  "id": "2026-12-30-minimum-draw-interest-reserve",
+  "publication_date": "2026-12-30",
   "articles": [
     {
-      "module": "content/pages/heloc-joint-ownership.js"
+      "module": "content/pages/heloc-minimum-draw.js"
     },
     {
-      "module": "content/pages/real-estate-environmental-due-diligence.js"
+      "module": "content/pages/real-estate-construction-interest-reserve.js"
     }
   ],
   "trust_pages": []

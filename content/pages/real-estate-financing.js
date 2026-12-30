@@ -130,3 +130,7 @@ module.exports.related.unshift({"href":"/real-estate-financing/debt-yield/","tit
 module.exports.related.unshift({"href":"/real-estate-financing/environmental-due-diligence/","title":"Commercial property environmental due diligence","desc":"Plan environmental review milestones, contingency and financing timing.","image":"real-estate-financing"});
 module.exports.body += "<p>Plan due diligence and closing timing with our <a href=\"/real-estate-financing/environmental-due-diligence/\">environmental review checklist</a>.</p>";
 module.exports.modified = '2026-12-29';
+
+module.exports.related.unshift({"href":"/real-estate-financing/construction-interest-reserve/","title":"Construction loan interest reserve","desc":"Project reserve depletion and test delay and rate scenarios.","image":"cc-construction-workers"});
+
+module.exports.body += "<p>Model the interest budget separately with our <a href=\"/real-estate-financing/construction-interest-reserve/\">construction interest reserve worksheet</a>.</p>";

@@ -441,7 +441,8 @@
     "alt": "Construction worker in a blue hard hat and safety vest working on a building site",
     "pages": [
       "/credit-cards/construction-workers/",
-      "/real-estate-financing/construction-loans/"
+      "/real-estate-financing/construction-loans/",
+      "/real-estate-financing/construction-interest-reserve/"
     ],
     "source": "openverse",
     "source_id": "9a6347c1-097a-4e64-a48b-78843de33408",
@@ -2025,7 +2026,8 @@
       "/heloc/fixed-rate-conversion/",
       "/heloc/debt-consolidation/",
       "/heloc/statement-errors/",
-      "/heloc/interest-calculation/"
+      "/heloc/interest-calculation/",
+      "/heloc/minimum-draw/"
     ],
     "source": "openverse",
     "source_id": "cb251e7e-6a2c-4217-bc06-8afbaa5a1f7a",

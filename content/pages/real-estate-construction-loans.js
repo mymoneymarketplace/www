@@ -77,3 +77,5 @@ module.exports = {
 
 module.exports.body += "<p>When comparing construction with acquisition of a completed rental, estimate purchase liquidity using our <a href=\"/real-estate-financing/rental-purchase-reserves/\">rental purchase cash and reserves worksheet</a>.</p>";
 module.exports.modified = '2026-12-18';
+
+module.exports.body += "<p>Use the separate <a href=\"/real-estate-financing/construction-interest-reserve/\">interest reserve depletion worksheet</a> to model how long the allocated interest funds may last.</p>";

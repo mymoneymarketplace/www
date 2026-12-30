@@ -77,3 +77,5 @@ module.exports = {
 
 module.exports.body += "<p>For a separate test of principal supported by annual NOI at refinance, compare the <a href=\"/real-estate-financing/debt-yield/\">debt yield worksheet</a>.</p>";
 module.exports.modified = '2026-12-27';
+
+module.exports.body += "<p>When construction debt has an interest reserve, assess its exhaustion date separately from maturity using our <a href=\"/real-estate-financing/construction-interest-reserve/\">interest reserve worksheet</a>.</p>";
