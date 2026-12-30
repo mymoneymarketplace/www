@@ -76,3 +76,5 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>When an agreement requires an initial advance larger than the planned expense, our <a href=\"/heloc/minimum-draw/\">minimum draw worksheet</a> compares the resulting balance and interest.</p>";

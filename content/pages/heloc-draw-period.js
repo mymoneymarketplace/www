@@ -98,3 +98,5 @@ module.exports.body += "\n<p>For a project with progress invoices, our <a href=\
 module.exports.body += "\n<p>Review how principal and interest are credited with our <a href=\"/heloc/statement-errors/\">HELOC statement review worksheet</a>.</p>";
 
 module.exports.body += "<p>For a transaction-level estimate of accrued interest, use the <a href=\"/heloc/interest-calculation/\">HELOC daily-balance interest worksheet</a> and compare the result with the terms in your agreement.</p>";
+
+module.exports.body += "<p>Before opening a line for small staged expenses, compare the <a href=\"/heloc/minimum-draw/\">minimum draw and initial advance requirements</a> with your spending schedule.</p>";

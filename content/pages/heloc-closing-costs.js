@@ -111,3 +111,5 @@ module.exports.modified = '2026-12-17';
 module.exports.body += "\n<p>For a renovation, include financing fees in the <a href=\"/heloc/home-renovation/\">home improvement project budget</a> before signing a contractor agreement.</p>";
 
 module.exports.body += "<p>Before committing to the closing costs, understand the <a href=\"/heloc/right-of-rescission/\">HELOC right of rescission and cancellation timeline</a>.</p>";
+
+module.exports.body += "<p>Account-opening and inactivity fee conditions can interact with <a href=\"/heloc/minimum-draw/\">minimum draw and balance rules</a>; compare both over the same time horizon.</p>";

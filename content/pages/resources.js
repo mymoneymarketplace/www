@@ -158,3 +158,6 @@ module.exports.sections.find(s=>s.id==='business').items.unshift({"href": "/busi
 module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/joint-ownership/","title":"HELOC joint ownership and signatures","desc":"Separate credit applicants, property owners and collateral signatures.","image":"heloc-documents-checklist"});
 
 module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/real-estate-financing/environmental-due-diligence/","title":"Commercial property environmental due diligence","desc":"Plan environmental review milestones, contingency and financing timing.","image":"real-estate-financing"});
+
+module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/minimum-draw/","title":"HELOC minimum draw and balance rules","desc":"Compare planned expenses with advance minimums and unused-line fees.","image":"heloc-draw-period"});
+module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/real-estate-financing/construction-interest-reserve/","title":"Construction loan interest reserve","desc":"Project reserve depletion and test delay and rate scenarios.","image":"cc-construction-workers"});

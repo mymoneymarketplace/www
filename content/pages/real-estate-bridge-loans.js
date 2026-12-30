@@ -94,3 +94,5 @@ module.exports.body += "<p>For stabilized commercial mortgages with amortizing i
 module.exports.modified = '2026-12-23';
 
 module.exports.body += "<p>If an environmental report may delay a purchase or permanent financing, use our <a href=\"/real-estate-financing/environmental-due-diligence/\">environmental due diligence checklist</a> to budget the timing separately.</p>";
+
+module.exports.body += "<p>For a construction project using a funded interest allowance, estimate depletion with the <a href=\"/real-estate-financing/construction-interest-reserve/\">construction interest reserve worksheet</a>.</p>";
