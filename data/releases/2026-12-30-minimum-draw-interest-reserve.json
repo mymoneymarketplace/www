@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-30-minimum-draw-interest-reserve",
+  "publication_date": "2026-12-30",
+  "production_commit": "3c381f46244e57a9d8c75e620b34d1f190799e16",
+  "pull_request": "https://github.com/mymoneymarketplace/www/pull/35",
+  "preparation": {
+    "status": "success",
+    "run_id": "52787868865",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/52787868865",
+    "prepared_head": "87281d219b8210ca5471952448e92bd043fc3b9d",
+    "new_blocking_findings": 0
+  },
+  "deployment": {
+    "status": "success",
+    "run_id": "52829722485",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/52829722485"
+  },
+  "sitemap_count": 191,
+  "articles": [
+    {
+      "type": "article",
+      "path": "/heloc/minimum-draw/",
+      "url": "https://mymoneymarketplace.com/heloc/minimum-draw/",
+      "title": "HELOC Minimum Draw and Balance Rules: A Spending Worksheet",
+      "actual_publication_date": "2026-12-30",
+      "production_commit": "3c381f46244e57a9d8c75e620b34d1f190799e16",
+      "deployment": {
+        "status": "success",
+        "run_id": "52829722485",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/52829722485"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/minimum-draw/",
+        "verified_at": "2026-12-30T20:07:59.924042Z",
+        "fetched_at": "2026-12-30T20:07:59.924042Z",
+        "evidence": "Independent HTTPS GET 200 exact production Git blob 2e5529c2fb74ca532fd4f1e4ae001c09b2ff2bdd, 912 words in article/main, H1, Dec30 visible date, index/follow, canonical, Clarity markup verified. Actual hero /assets/img/heloc-draw-period-960.webp HTTP 200 decoded 960x640, exact Git blob 1f9e64c6033cc3dd1177de8336796c97ed908b5e. Public 191 unique sitemap entries exact blob d93debe273f400c9e5b3ad005a5c51607bbc862e, each new URL once and all prior 189 retained. Public inbound anchors /heloc/, /resources/, /heloc/closing-costs/, /heloc/draw-period/, /heloc/interest-calculation/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/35",
+      "target_query": "HELOC minimum draw and balance rules"
+    },
+    {
+      "type": "article",
+      "path": "/real-estate-financing/construction-interest-reserve/",
+      "url": "https://mymoneymarketplace.com/real-estate-financing/construction-interest-reserve/",
+      "title": "Construction Loan Interest Reserve: A Depletion Worksheet",
+      "actual_publication_date": "2026-12-30",
+      "production_commit": "3c381f46244e57a9d8c75e620b34d1f190799e16",
+      "deployment": {
+        "status": "success",
+        "run_id": "52829722485",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/52829722485"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/real-estate-financing/construction-interest-reserve/",
+        "verified_at": "2026-12-30T20:08:00.050830Z",
+        "fetched_at": "2026-12-30T20:08:00.050830Z",
+        "evidence": "Independent HTTPS GET 200 exact production Git blob af17da09683e1dfb46ec87988f252998b63847f9, 829 words in article/main, H1, Dec30 visible date, index/follow, canonical, Clarity markup verified. Actual hero /assets/img/cc-construction-workers-960.webp HTTP 200 decoded 960x639, exact Git blob 44587f076f12054cab7f87ae7358204e128bdeda. Public 191 unique sitemap entries exact blob d93debe273f400c9e5b3ad005a5c51607bbc862e, each new URL once and all prior 189 retained. Public inbound anchors /real-estate-financing/, /resources/, /real-estate-financing/balloon-payment/, /real-estate-financing/bridge-loans/, /real-estate-financing/construction-loans/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/35",
+      "target_query": "construction loan interest reserve"
+    }
+  ],
+  "maintenance": [],
+  "notes": [
+    "53 tests passed; protected design and calculator sources unchanged.",
+    "Existing two-batch local preflight trial concluded; not repeated. One preparation and one Pages deployment; actual charges unknown.",
+    "No full visual browser QA."
+  ]
+}
