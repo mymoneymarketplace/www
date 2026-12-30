@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-29-joint-ownership-environmental-review",
+  "request_id": "2026-12-30-minimum-draw-interest-reserve",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-29",
+  "publication_date": "2026-12-30",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 189,
+  "sitemap_count": 191,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,21 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/heloc/joint-ownership/",
+      "path": "/heloc/minimum-draw/",
       "hub": "/heloc/",
       "contextual_inbound": [
-        "/heloc/documents-checklist/",
-        "/heloc/requirements/",
-        "/heloc/right-of-rescission/"
+        "/heloc/closing-costs/",
+        "/heloc/draw-period/",
+        "/heloc/interest-calculation/"
       ]
     },
     {
-      "path": "/real-estate-financing/environmental-due-diligence/",
+      "path": "/real-estate-financing/construction-interest-reserve/",
       "hub": "/real-estate-financing/",
       "contextual_inbound": [
+        "/real-estate-financing/balloon-payment/",
         "/real-estate-financing/bridge-loans/",
-        "/real-estate-financing/debt-yield/",
-        "/real-estate-financing/rental-purchase-reserves/"
+        "/real-estate-financing/construction-loans/"
       ]
     }
   ]

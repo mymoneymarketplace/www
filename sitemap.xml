@@ -997,6 +997,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://mymoneymarketplace.com/heloc/minimum-draw/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://mymoneymarketplace.com/heloc/rates/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -1047,6 +1053,12 @@
   <url>
     <loc>https://mymoneymarketplace.com/real-estate-financing/cap-rate-vs-cash-on-cash/</loc>
     <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://mymoneymarketplace.com/real-estate-financing/construction-interest-reserve/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
