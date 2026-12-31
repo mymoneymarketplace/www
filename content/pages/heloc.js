@@ -199,3 +199,5 @@ module.exports.category.guides.unshift({"href": "/heloc/application-denied/", "t
 module.exports.category.guides.unshift({"href":"/heloc/joint-ownership/","title":"HELOC joint ownership and signatures","desc":"Separate credit applicants, property owners and collateral signatures.","image":"heloc-documents-checklist"});
 
 module.exports.category.guides.unshift({"href":"/heloc/minimum-draw/","title":"HELOC minimum draw and balance rules","desc":"Compare planned expenses with advance minimums and unused-line fees.","image":"heloc-draw-period"});
+
+module.exports.category.guides.unshift({"href":"/heloc/rate-caps/","title":"HELOC rate caps and adjustment limits","desc":"Compare rate paths and stress-test the contractual ceiling.","image":"heloc-draw-period"});

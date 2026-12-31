@@ -108,3 +108,5 @@ module.exports.body += "<p>A lower rate alone does not establish savings when pa
 module.exports.modified = '2026-12-18';
 
 module.exports.body += "\n<p>For discrepancies between expected interest and the actual bill, see the <a href=\"/heloc/statement-errors/\">HELOC statement reconciliation checklist</a>.</p>";
+
+module.exports.body += "<p>For a separate contract-level comparison, our <a href=\"/heloc/rate-caps/\">HELOC rate cap worksheet</a> models how periodic limits affect the timing of increases.</p>";

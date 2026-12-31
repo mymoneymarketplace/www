@@ -2027,7 +2027,8 @@
       "/heloc/debt-consolidation/",
       "/heloc/statement-errors/",
       "/heloc/interest-calculation/",
-      "/heloc/minimum-draw/"
+      "/heloc/minimum-draw/",
+      "/heloc/rate-caps/"
     ],
     "source": "openverse",
     "source_id": "cb251e7e-6a2c-4217-bc06-8afbaa5a1f7a",
@@ -3632,7 +3633,8 @@
     "pages": [
       "/working-capital/",
       "/business-loans/borrowing-base/",
-      "/business-loans/seasonal-working-capital/"
+      "/business-loans/seasonal-working-capital/",
+      "/business-loans/cash-conversion-cycle/"
     ],
     "source": "openverse",
     "source_id": "e0a538cd-fb82-4f82-943c-b9f718638c6f",

@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-30-minimum-draw-interest-reserve",
-  "publication_date": "2026-12-30",
+  "id": "2026-12-31-rate-caps-cash-cycle",
+  "publication_date": "2026-12-31",
   "articles": [
     {
-      "module": "content/pages/heloc-minimum-draw.js"
+      "module": "content/pages/heloc-rate-caps.js"
     },
     {
-      "module": "content/pages/real-estate-construction-interest-reserve.js"
+      "module": "content/pages/business-cash-conversion-cycle.js"
     }
   ],
   "trust_pages": []

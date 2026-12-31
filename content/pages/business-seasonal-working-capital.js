@@ -73,3 +73,5 @@ module.exports = {
 
 module.exports.body += "<p>Test the additional collected units necessary to cover fixed installments using the <a href=\"/business-loans/break-even-sales/\">business loan break-even sales worksheet</a>.</p>";
 module.exports.modified = '2026-12-27';
+
+module.exports.body += "<p>Use the <a href=\"/business-loans/cash-conversion-cycle/\">cash conversion cycle worksheet</a> to diagnose recurring operating timing; annual averages do not replace this seasonal forecast.</p>";

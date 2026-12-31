@@ -100,3 +100,5 @@ module.exports.body += "\n<p>Review how principal and interest are credited with
 module.exports.body += "<p>For a transaction-level estimate of accrued interest, use the <a href=\"/heloc/interest-calculation/\">HELOC daily-balance interest worksheet</a> and compare the result with the terms in your agreement.</p>";
 
 module.exports.body += "<p>Before opening a line for small staged expenses, compare the <a href=\"/heloc/minimum-draw/\">minimum draw and initial advance requirements</a> with your spending schedule.</p>";
+
+module.exports.body += "<p>During the draw period, use the <a href=\"/heloc/rate-caps/\">rate cap stress test</a> to estimate the interest charge under the contractual ceiling.</p>";

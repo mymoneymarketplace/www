@@ -161,3 +161,6 @@ module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/re
 
 module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/minimum-draw/","title":"HELOC minimum draw and balance rules","desc":"Compare planned expenses with advance minimums and unused-line fees.","image":"heloc-draw-period"});
 module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/real-estate-financing/construction-interest-reserve/","title":"Construction loan interest reserve","desc":"Project reserve depletion and test delay and rate scenarios.","image":"cc-construction-workers"});
+
+module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/rate-caps/","title":"HELOC rate caps and adjustment limits","desc":"Compare rate paths and stress-test the contractual ceiling.","image":"heloc-draw-period"});
+module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/cash-conversion-cycle/","title":"Business cash conversion cycle","desc":"Measure inventory, receivable and payable days and operating funds tied up.","image":"working-capital"});
