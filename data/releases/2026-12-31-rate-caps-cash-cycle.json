@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-31-rate-caps-cash-cycle",
+  "publication_date": "2026-12-31",
+  "production_commit": "6fc44ca39aeda17e7ded2c2f4b958ac2dcedf8c3",
+  "pull_request": "https://github.com/mymoneymarketplace/www/pull/36",
+  "preparation": {
+    "status": "success",
+    "run_id": "52996620950",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/52996620950",
+    "prepared_head": "0dffe3e57020f7146cdefe7b323184b486b3295b",
+    "new_blocking_findings": 0
+  },
+  "deployment": {
+    "status": "success",
+    "run_id": "52996796301",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/52996796301"
+  },
+  "sitemap_count": 193,
+  "articles": [
+    {
+      "type": "article",
+      "path": "/heloc/rate-caps/",
+      "url": "https://mymoneymarketplace.com/heloc/rate-caps/",
+      "title": "HELOC Rate Caps: A Contract and Payment Stress Test",
+      "actual_publication_date": "2026-12-31",
+      "production_commit": "6fc44ca39aeda17e7ded2c2f4b958ac2dcedf8c3",
+      "deployment": {
+        "status": "success",
+        "run_id": "52996796301",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/52996796301"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/heloc/rate-caps/",
+        "verified_at": "2026-12-31T16:10:41.529060+00:00",
+        "fetched_at": "2026-12-31T16:10:41.529060+00:00",
+        "evidence": "Independent HTTPS GET 200 Age 0, exact production Git blob 45e388f73dbad99a05eb409ecff08482ecd1ce6f, exact H1, canonical, visible December 31 date, index/follow, Clarity, example values $931.60, $700, $150. Hero /assets/img/heloc-draw-period-960.webp HTTP 200 image/webp decoded 960x640 exact Git blob 1f9e64c6033cc3dd1177de8336796c97ed908b5e. Public sitemap HTTP 200 Age 0 exact blob dcd10e5c42435a580b5ac26bc97cb19a484aa65e, 193 unique URLs, all 191 previous retained and both new present. Public contextual/hub links /heloc/, /resources/, /heloc/draw-period/, /heloc/interest-calculation/, /heloc/rates/; all HTTP 200, Age 0 and exact production Git blobs. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/36",
+      "target_query": "HELOC rate caps"
+    },
+    {
+      "type": "article",
+      "path": "/business-loans/cash-conversion-cycle/",
+      "url": "https://mymoneymarketplace.com/business-loans/cash-conversion-cycle/",
+      "title": "Business Cash Conversion Cycle: A Working Capital Days Worksheet",
+      "actual_publication_date": "2026-12-31",
+      "production_commit": "6fc44ca39aeda17e7ded2c2f4b958ac2dcedf8c3",
+      "deployment": {
+        "status": "success",
+        "run_id": "52996796301",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/52996796301"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/cash-conversion-cycle/",
+        "verified_at": "2026-12-31T16:10:41.582030+00:00",
+        "fetched_at": "2026-12-31T16:10:41.582030+00:00",
+        "evidence": "Independent HTTPS GET 200 Age 0, exact production Git blob 6b1696383a3d6dc01540c186512f62a47b265226, exact H1, canonical, visible December 31 date, index/follow, Clarity, example values $96,000, $116,000, $98,000. Hero /assets/img/working-capital-960.webp HTTP 200 image/webp decoded 960x640 exact Git blob ca606f598df1e515705c0fde4cb974cea41bb900. Public sitemap HTTP 200 Age 0 exact blob dcd10e5c42435a580b5ac26bc97cb19a484aa65e, 193 unique URLs, all 191 previous retained and both new present. Public contextual/hub links /business-loans/, /resources/, /business-loans/borrowing-base/, /business-loans/cash-flow-forecast/, /business-loans/seasonal-working-capital/; all HTTP 200, Age 0 and exact production Git blobs. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/36",
+      "target_query": "business cash conversion cycle"
+    }
+  ],
+  "maintenance": [],
+  "notes": [
+    "Hosted generation/validation, existing calculator and publication accounting tests, protected-source comparison and generated commit all passed. Full visual browser QA not performed.",
+    "One ordinary preparation and Pages deployment; actual charges unknown. Local clone DNS failed, native GitHub tree/commit path succeeded. Independent public HTTPS retrieval through existing runtime succeeded.",
+    "Optional AI discovery pilot deferred to a future ordinary safe release; current public /llms.txt independently HTTP 404 HTML, /robots.txt HTTP 200 plain text exact repo blob 2c8552078368dabd6ad2f2a30cee9f0c031ac303 with wildcard Allow /; no crawler policy change or article credit. No standalone release."
+  ]
+}
