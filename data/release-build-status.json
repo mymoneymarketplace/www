@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-30-minimum-draw-interest-reserve",
+  "request_id": "2026-12-31-rate-caps-cash-cycle",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-30",
+  "publication_date": "2026-12-31",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 191,
+  "sitemap_count": 193,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,21 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/heloc/minimum-draw/",
+      "path": "/heloc/rate-caps/",
       "hub": "/heloc/",
       "contextual_inbound": [
-        "/heloc/closing-costs/",
         "/heloc/draw-period/",
-        "/heloc/interest-calculation/"
+        "/heloc/interest-calculation/",
+        "/heloc/rates/"
       ]
     },
     {
-      "path": "/real-estate-financing/construction-interest-reserve/",
-      "hub": "/real-estate-financing/",
+      "path": "/business-loans/cash-conversion-cycle/",
+      "hub": "/business-loans/",
       "contextual_inbound": [
-        "/real-estate-financing/balloon-payment/",
-        "/real-estate-financing/bridge-loans/",
-        "/real-estate-financing/construction-loans/"
+        "/business-loans/borrowing-base/",
+        "/business-loans/cash-flow-forecast/",
+        "/business-loans/seasonal-working-capital/"
       ]
     }
   ]
