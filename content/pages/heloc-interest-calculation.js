@@ -78,3 +78,5 @@ module.exports = {
 };
 
 module.exports.body += "<p>When an agreement requires an initial advance larger than the planned expense, our <a href=\"/heloc/minimum-draw/\">minimum draw worksheet</a> compares the resulting balance and interest.</p>";
+
+module.exports.body += "<p>Before forecasting a new rate, compare the written <a href=\"/heloc/rate-caps/\">maximum rate and adjustment limits</a> with the assumed index movement.</p>";

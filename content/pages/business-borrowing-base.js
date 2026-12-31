@@ -78,3 +78,5 @@ module.exports = {
 module.exports.body += "\n<p>Track separate reporting obligations and financial tests using the <a href=\"/business-loans/loan-covenants/\">loan covenant calendar</a>.</p>";
 
 module.exports.body += "<p>When the need is driven by a busy selling season, use the <a href=\"/business-loans/seasonal-working-capital/\">seasonal working capital worksheet</a> to estimate the peak cash gap and test delayed receipts.</p>";
+
+module.exports.body += "<p>To understand why cash remains committed to operating assets, compare <a href=\"/business-loans/cash-conversion-cycle/\">inventory, receivable and payable days</a> separately from collateral eligibility.</p>";
