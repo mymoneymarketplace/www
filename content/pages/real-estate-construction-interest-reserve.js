@@ -70,3 +70,5 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>Do not confuse an interest reserve with withheld contractor or lender funds; compare the <a href=\"/real-estate-financing/construction-retainage/\">construction retainage reconciliation</a>.</p>";

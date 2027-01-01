@@ -70,3 +70,5 @@ module.exports = {
     }
   ]
 };
+
+module.exports.body += "<p>Before applying an agreement-defined covenant test, use the <a href=\"/business-loans/debt-service-coverage/\">operating cash flow and debt service worksheet</a> to identify the underlying records and assumptions.</p>";

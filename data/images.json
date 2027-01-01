@@ -442,7 +442,8 @@
     "pages": [
       "/credit-cards/construction-workers/",
       "/real-estate-financing/construction-loans/",
-      "/real-estate-financing/construction-interest-reserve/"
+      "/real-estate-financing/construction-interest-reserve/",
+      "/real-estate-financing/construction-retainage/"
     ],
     "source": "openverse",
     "source_id": "9a6347c1-097a-4e64-a48b-78843de33408",
@@ -3720,7 +3721,8 @@
       "/business-loans/prepayment-penalties/",
       "/business-loans/debt-schedule/",
       "/business-loans/break-even-sales/",
-      "/business-loans/bank-statement-reconciliation/"
+      "/business-loans/bank-statement-reconciliation/",
+      "/business-loans/debt-service-coverage/"
     ],
     "source": "openverse",
     "source_id": "1c027f30-cb9a-4c97-a4a9-32aaaacb7dd4",

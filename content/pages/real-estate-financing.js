@@ -134,3 +134,7 @@ module.exports.modified = '2026-12-29';
 module.exports.related.unshift({"href":"/real-estate-financing/construction-interest-reserve/","title":"Construction loan interest reserve","desc":"Project reserve depletion and test delay and rate scenarios.","image":"cc-construction-workers"});
 
 module.exports.body += "<p>Model the interest budget separately with our <a href=\"/real-estate-financing/construction-interest-reserve/\">construction interest reserve worksheet</a>.</p>";
+
+module.exports.related.unshift({"href":"/real-estate-financing/construction-retainage/","title":"Construction loan retainage","desc":"Reconcile lender holdbacks and contractor payment obligations.","image":"cc-construction-workers"});
+
+module.exports.body += "<p>Compare net draw advances with contractor payment obligations using the <a href=\"/real-estate-financing/construction-retainage/\">construction retainage worksheet</a>.</p>";

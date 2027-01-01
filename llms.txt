@@ -1,0 +1,18 @@
+# My Money Marketplace
+
+> Free financial education, information and comparison resources for individuals, homeowners, business owners and real estate investors. My Money Marketplace is not a lender, does not originate loans or make lending decisions, and receives no referral fees, affiliate commissions or other compensation from featured financial companies. Affiliated business relationships are disclosed. Guides and calculators are educational, not individualized financial advice or offers.
+
+## Educational resources
+- [Financial guides and calculators](https://mymoneymarketplace.com/resources/): Browse practical borrowing and financial education guides.
+- [Home equity and HELOCs](https://mymoneymarketplace.com/heloc/): Understand home equity borrowing, costs and risks.
+- [Business financing](https://mymoneymarketplace.com/business-loans/): Compare business financing structures and documentation.
+- [SBA loan education](https://mymoneymarketplace.com/sba-loans/): Learn about SBA financing programs and requirements.
+- [Real estate investor financing](https://mymoneymarketplace.com/real-estate-financing/): Explore rental, renovation, bridge and construction financing concepts.
+- [Credit card education](https://mymoneymarketplace.com/credit-cards/): Explore card features and costs.
+- [Financial calculators](https://mymoneymarketplace.com/calculators/): Illustrative calculations using user-supplied assumptions.
+
+## About and transparency
+- [About My Money Marketplace](https://mymoneymarketplace.com/about/): Educational mission and platform boundaries.
+- [Editorial standards](https://mymoneymarketplace.com/editorial-standards/): Sources, examples and technology-assisted publishing.
+- [Disclosures](https://mymoneymarketplace.com/disclosures/): Affiliated business relationships and no-compensation policy.
+- [Contact](https://mymoneymarketplace.com/contact/): General questions and correction reports.
