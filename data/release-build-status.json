@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "request_id": "2026-12-31-rate-caps-cash-cycle",
+  "request_id": "2027-01-01-business-coverage-construction-retainage",
   "request_file": "data/releases/current.json",
-  "publication_date": "2026-12-31",
+  "publication_date": "2027-01-01",
   "result": "passed",
   "article_count": 2,
   "calculator_count": 0,
   "trust_page_count": 0,
-  "sitemap_count": 193,
+  "sitemap_count": 195,
   "checks": [
     "request-and-source-validation",
     "build-editorial.js",
@@ -27,21 +27,21 @@
   },
   "discovery": [
     {
-      "path": "/heloc/rate-caps/",
-      "hub": "/heloc/",
+      "path": "/business-loans/debt-service-coverage/",
+      "hub": "/business-loans/",
       "contextual_inbound": [
-        "/heloc/draw-period/",
-        "/heloc/interest-calculation/",
-        "/heloc/rates/"
+        "/business-loans/cash-flow-forecast/",
+        "/business-loans/debt-schedule/",
+        "/business-loans/loan-covenants/"
       ]
     },
     {
-      "path": "/business-loans/cash-conversion-cycle/",
-      "hub": "/business-loans/",
+      "path": "/real-estate-financing/construction-retainage/",
+      "hub": "/real-estate-financing/",
       "contextual_inbound": [
-        "/business-loans/borrowing-base/",
-        "/business-loans/cash-flow-forecast/",
-        "/business-loans/seasonal-working-capital/"
+        "/real-estate-financing/construction-interest-reserve/",
+        "/real-estate-financing/construction-loans/",
+        "/real-estate-financing/fix-and-flip-loans/"
       ]
     }
   ]
