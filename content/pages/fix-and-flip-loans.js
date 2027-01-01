@@ -90,3 +90,5 @@ module.exports.modified = '2026-12-13';
 
 module.exports.body += "<p>A new build has different permit, site and completion risks from a renovation. Compare the <a href=\"/real-estate-financing/construction-loans/\">ground-up construction draw and budget guide</a>.</p>";
 module.exports.modified = '2026-12-15';
+
+module.exports.body += "<p>When payment applications include a holdback, the <a href=\"/real-estate-financing/construction-retainage/\">construction retainage worksheet</a> shows how to separate lender advances and contractor payments.</p>";

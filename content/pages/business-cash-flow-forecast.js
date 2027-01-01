@@ -114,3 +114,5 @@ module.exports.modified = '2026-12-27';
 module.exports.body += "\n<p><a href=\"/business-loans/bank-statement-reconciliation/\">Before forecasting receipts, reconcile bank deposits to documented collections.</a></p>";
 
 module.exports.body += "<p>For a balance-sheet diagnosis of recurring delays, calculate the <a href=\"/business-loans/cash-conversion-cycle/\">cash conversion cycle</a> separately from this dated forecast.</p>";
+
+module.exports.body += "<p>For an annual repayment-capacity comparison, reconcile earnings and cash uses with the <a href=\"/business-loans/debt-service-coverage/\">business debt service coverage worksheet</a>.</p>";

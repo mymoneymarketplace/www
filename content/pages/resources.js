@@ -164,3 +164,7 @@ module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/re
 
 module.exports.sections.find(s=>s.id==='home-equity').items.unshift({"href":"/heloc/rate-caps/","title":"HELOC rate caps and adjustment limits","desc":"Compare rate paths and stress-test the contractual ceiling.","image":"heloc-draw-period"});
 module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/cash-conversion-cycle/","title":"Business cash conversion cycle","desc":"Measure inventory, receivable and payable days and operating funds tied up.","image":"working-capital"});
+
+module.exports.sections.find(s=>s.id==='business').items.unshift({"href":"/business-loans/debt-service-coverage/","title":"Business debt service coverage","desc":"Reconcile operating cash and required payments.","image":"business-loan-documents-checklist"});
+
+module.exports.sections.find(s=>s.id==='real-estate').items.unshift({"href":"/real-estate-financing/construction-retainage/","title":"Construction loan retainage","desc":"Reconcile lender holdbacks and contractor payment obligations.","image":"cc-construction-workers"});

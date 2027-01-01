@@ -1,12 +1,12 @@
 {
-  "id": "2026-12-31-rate-caps-cash-cycle",
-  "publication_date": "2026-12-31",
+  "id": "2027-01-01-business-coverage-construction-retainage",
+  "publication_date": "2027-01-01",
   "articles": [
     {
-      "module": "content/pages/heloc-rate-caps.js"
+      "module": "content/pages/business-debt-service-coverage.js"
     },
     {
-      "module": "content/pages/business-cash-conversion-cycle.js"
+      "module": "content/pages/real-estate-construction-retainage.js"
     }
   ],
   "trust_pages": []

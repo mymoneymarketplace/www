@@ -83,3 +83,5 @@ module.exports.body += "<p>Once payments are listed, the <a href=\"/business-loa
 module.exports.modified = '2026-12-27';
 
 module.exports.body += "\n<p><a href=\"/business-loans/bank-statement-reconciliation/\">Trace new funding credits and internal transfers using the bank statement reconciliation worksheet.</a></p>";
+
+module.exports.body += "<p>Use these scheduled payments in the <a href=\"/business-loans/debt-service-coverage/\">business debt service coverage worksheet</a> to compare them with operating cash before debt service.</p>";

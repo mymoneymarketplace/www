@@ -79,3 +79,5 @@ module.exports.body += "<p>When comparing construction with acquisition of a com
 module.exports.modified = '2026-12-18';
 
 module.exports.body += "<p>Use the separate <a href=\"/real-estate-financing/construction-interest-reserve/\">interest reserve depletion worksheet</a> to model how long the allocated interest funds may last.</p>";
+
+module.exports.body += "<p>Reconcile the lender's holdback and the amount payable under the construction contract separately with the <a href=\"/real-estate-financing/construction-retainage/\">construction retainage worksheet</a>.</p>";
