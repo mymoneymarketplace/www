@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "2027-01-01-business-coverage-construction-retainage",
+  "publication_date": "2027-01-01",
+  "production_commit": "00772176596ca48b012faeb29d8da9e71d5652b0",
+  "pull_request": "https://github.com/mymoneymarketplace/www/pull/37",
+  "preparation": {
+    "status": "success",
+    "run_id": "53163391316",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/53163391316",
+    "prepared_head": "ebbe52fd9f13a48fea334f69ea05c49440592370",
+    "new_blocking_findings": 0,
+    "tests_passed": 53
+  },
+  "deployment": {
+    "status": "success",
+    "run_id": "53163546358",
+    "url": "https://github.com/mymoneymarketplace/www/actions/runs/53163546358"
+  },
+  "sitemap_count": 195,
+  "articles": [
+    {
+      "type": "article",
+      "path": "/business-loans/debt-service-coverage/",
+      "url": "https://mymoneymarketplace.com/business-loans/debt-service-coverage/",
+      "title": "Business Debt Service Coverage: An Operating Cash Flow Worksheet",
+      "actual_publication_date": "2027-01-01",
+      "production_commit": "00772176596ca48b012faeb29d8da9e71d5652b0",
+      "deployment": {
+        "status": "success",
+        "run_id": "53163546358",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/53163546358"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/business-loans/debt-service-coverage/",
+        "verified_at": "2027-01-01T16:09:18.228411+00:00",
+        "fetched_at": "2027-01-01T16:09:18.228411+00:00",
+        "evidence": "Independent HTTPS GET 200 Age 0 exact production Git blob f83c14df84640331efae1af7b714d58b1bc7e5db; exact H1, canonical, visible January 1, 2027 date, index/follow and existing Clarity markup. Hero /assets/img/sba-requirements-960.webp returned HTTP 200 image/webp, decoded 960x640, exact blob a8d55d4603e8af322eab3320b28559657b57c68e. Public sitemap HTTP 200 Age 0 exact Git blob d2d987f3c0b2b03e5542df9bc256f9ac9122fb2b, 195 unique URLs, both new and all 193 prior present. Public inbound links confirmed HTTP 200 exact production HTML and anchor at /business-loans/, /resources/, /business-loans/cash-flow-forecast/, /business-loans/debt-schedule/, /business-loans/loan-covenants/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/37",
+      "target_query": "business debt service coverage"
+    },
+    {
+      "type": "article",
+      "path": "/real-estate-financing/construction-retainage/",
+      "url": "https://mymoneymarketplace.com/real-estate-financing/construction-retainage/",
+      "title": "Construction Loan Retainage: A Draw Reconciliation Worksheet",
+      "actual_publication_date": "2027-01-01",
+      "production_commit": "00772176596ca48b012faeb29d8da9e71d5652b0",
+      "deployment": {
+        "status": "success",
+        "run_id": "53163546358",
+        "url": "https://github.com/mymoneymarketplace/www/actions/runs/53163546358"
+      },
+      "public_verification": {
+        "status": "verified",
+        "http_status": 200,
+        "canonical": "https://mymoneymarketplace.com/real-estate-financing/construction-retainage/",
+        "verified_at": "2027-01-01T16:09:18.153613+00:00",
+        "fetched_at": "2027-01-01T16:09:18.153613+00:00",
+        "evidence": "Independent HTTPS GET 200 Age 0 exact production Git blob 3b10054e29981126002015292fac4f32988060b9; exact H1, canonical, visible January 1, 2027 date, index/follow and existing Clarity markup. Hero /assets/img/cc-construction-workers-960.webp returned HTTP 200 image/webp, decoded 960x639, exact blob 44587f076f12054cab7f87ae7358204e128bdeda. Public sitemap HTTP 200 Age 0 exact Git blob d2d987f3c0b2b03e5542df9bc256f9ac9122fb2b, 195 unique URLs, both new and all 193 prior present. Public inbound links confirmed HTTP 200 exact production HTML and anchor at /real-estate-financing/, /resources/, /real-estate-financing/construction-loans/, /real-estate-financing/construction-interest-reserve/, /real-estate-financing/fix-and-flip-loans/. Full visual browser QA not performed."
+      },
+      "pull_request": "https://github.com/mymoneymarketplace/www/pull/37",
+      "target_query": "construction loan retainage"
+    }
+  ],
+  "maintenance": [
+    {
+      "type": "maintenance",
+      "path": "/llms.txt",
+      "url": "https://mymoneymarketplace.com/llms.txt",
+      "purpose": "Optional AI discovery pilot, zero article credit",
+      "status": "verified",
+      "production_commit": "00772176596ca48b012faeb29d8da9e71d5652b0",
+      "reference_pin": "52f69a377367f54b1bef5413b56a6496cd8e4353",
+      "baseline": "Independent pre-change HTTPS GET /llms.txt HTTP 404 text/html; /robots.txt HTTP 200 text/plain with wildcard Allow /.",
+      "public_verification": {
+        "http_status": 200,
+        "content_type": "text/plain; charset=utf-8",
+        "blob": "14227ac472bc397b138dbeeb87ac414965144e54",
+        "evidence": "Independent public HTTPS GET 200 Age 0 exact file bytes; 11 curated absolute canonical links individually returned HTTP 200 with exact canonicals; robots.txt HTTP 200 exact unchanged source with wildcard Allow /. Actual OAI-SearchBot IP/WAF fetch not independently tested."
+      },
+      "measurement": {
+        "launch_date": "2027-01-01",
+        "review_end": "2027-04-01",
+        "baseline_ai_referrals": "unavailable; not zero",
+        "baseline_prompt_citations": "unavailable; no fixed unpersonalized test session",
+        "causal_effect": "not established"
+      }
+    }
+  ],
+  "notes": [
+    "Hosted preparation, accounting/calculator tests (53/53), generated metadata/link audit, protected-source comparison and normal merge passed. No new blocking findings. Full visual browser QA not performed.",
+    "One normal preparation and one Pages deployment; actual charges unknown. Local DNS failed; native GitHub source commit and existing connected public HTTPS checks succeeded.",
+    "No private analytics in public repository; no new paid service or crawler policy changes. No additional article credit for llms.txt."
+  ]
+}
